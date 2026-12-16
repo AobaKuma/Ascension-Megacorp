@@ -68,8 +68,8 @@
   <USAC_Product_Gonk.label>XM3 "Gonk"</USAC_Product_Gonk.label>
   <!-- EN: An anti-infantry support platform for security operations in occupied urban zones. It is designed for urban combat against armored ambushers equipped with exoskeletons and heavy anti-tank weapons. With high survivability, it also mounts an experimental rapid-response laser weapon system. -->
   <USAC_Product_Gonk.description>An anti-infantry support platform for security operations in occupied urban zones. It is designed for urban combat against armored ambushers equipped with exoskeletons and heavy anti-tank weapons. With high survivability, it also mounts an experimental rapid-response laser weapon system.</USAC_Product_Gonk.description>
-  <!-- EN: ARTILLERY // Long-Range Barrage -->
-  <USAC_Product_Gonk.subLabel>ARTILLERY // Long-Range Barrage</USAC_Product_Gonk.subLabel>
+  <!-- EN: COUNTERINSURGENCY // Security Operations -->
+  <USAC_Product_Gonk.subLabel>COUNTERINSURGENCY // Security Operations</USAC_Product_Gonk.subLabel>
   
   <!-- EN: Heavy helmet -->
   <USAC_Product_HeavyHelmet.label>Heavy helmet</USAC_Product_HeavyHelmet.label>

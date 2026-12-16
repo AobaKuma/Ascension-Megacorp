@@ -3,13 +3,13 @@
   
   <!-- EN: M7 "Cobalt" order -->
   <USAC_MechOrder_Cobalt.label>M7 "Cobalt" order</USAC_MechOrder_Cobalt.label>
-  <!-- EN: A USAC military contract for one M7 "Cobalt" cargo mech. Once purchased, an inactive mech is delivered by drop pod. -->
-  <USAC_MechOrder_Cobalt.description>A USAC military contract for one M7 "Cobalt" cargo mech. Once purchased, an inactive mech is delivered by drop pod.</USAC_MechOrder_Cobalt.description>
+  <!-- EN: A USAC military contract for one M7 "Cobalt" medium support mech. Once purchased, an inactive mech is delivered by drop pod. -->
+  <USAC_MechOrder_Cobalt.description>A USAC military contract for one M7 "Cobalt" medium support mech. Once purchased, an inactive mech is delivered by drop pod.</USAC_MechOrder_Cobalt.description>
   
   <!-- EN: XM3 "Gonk" order -->
   <USAC_MechOrder_Gonk.label>XM3 "Gonk" order</USAC_MechOrder_Gonk.label>
-  <!-- EN: A USAC military contract for one XM3 "Gonk" heavy artillery mech. Once purchased, an inactive mech is delivered by drop pod. -->
-  <USAC_MechOrder_Gonk.description>A USAC military contract for one XM3 "Gonk" heavy artillery mech. Once purchased, an inactive mech is delivered by drop pod.</USAC_MechOrder_Gonk.description>
+  <!-- EN: A USAC military contract for one XM3 "Gonk" infantry support mech. Once purchased, an inactive mech is delivered by drop pod. -->
+  <USAC_MechOrder_Gonk.description>A USAC military contract for one XM3 "Gonk" infantry support mech. Once purchased, an inactive mech is delivered by drop pod.</USAC_MechOrder_Gonk.description>
   
   <!-- EN: M110 "Omaha" order -->
   <USAC_MechOrder_Omaha.label>M110 "Omaha" order</USAC_MechOrder_Omaha.label>
@@ -18,8 +18,8 @@
   
   <!-- EN: M939 "Paraman" order -->
   <USAC_MechOrder_Paraman.label>M939 "Paraman" order</USAC_MechOrder_Paraman.label>
-  <!-- EN: A USAC military contract for one M939 "Paraman" airborne unit. Once purchased, an inactive mech is delivered by drop pod. -->
-  <USAC_MechOrder_Paraman.description>A USAC military contract for one M939 "Paraman" airborne unit. Once purchased, an inactive mech is delivered by drop pod.</USAC_MechOrder_Paraman.description>
+  <!-- EN: A USAC military contract for one M939 "Paraman" humanoid mech. Once purchased, an inactive mech is delivered by drop pod. -->
+  <USAC_MechOrder_Paraman.description>A USAC military contract for one M939 "Paraman" humanoid mech. Once purchased, an inactive mech is delivered by drop pod.</USAC_MechOrder_Paraman.description>
   
   <!-- EN: M88 "Rocky" order -->
   <USAC_MechOrder_Rocky.label>M88 "Rocky" order</USAC_MechOrder_Rocky.label>

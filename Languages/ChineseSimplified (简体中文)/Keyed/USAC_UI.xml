@@ -17,6 +17,7 @@
   <USAC.UI.Products.Title>AUTHORIZED_PRODUCT_CATALOG//授权目录</USAC.UI.Products.Title>
   <USAC.UI.Products.Tab.Mech>机兵订单</USAC.UI.Products.Tab.Mech>
   <USAC.UI.Products.Tab.Weapon>战术武器</USAC.UI.Products.Tab.Weapon>
+  <USAC.UI.Products.Tab.Ammo>弹药</USAC.UI.Products.Tab.Ammo>
   <USAC.UI.Products.Tab.Apparel>战术装备</USAC.UI.Products.Tab.Apparel>
   <USAC.UI.Products.Tab.Supply>後勤配给</USAC.UI.Products.Tab.Supply>
   <USAC.UI.Detail.Title>PRODUCT_SPECIFICATION//产品规格</USAC.UI.Detail.Title>
@@ -25,6 +26,10 @@
   <USAC.UI.Stat.Identifier>IDENTIFIER</USAC.UI.Stat.Identifier>
   <USAC.UI.Stat.Category>CATEGORY</USAC.UI.Stat.Category>
   <USAC.UI.Stat.SubType>SUB_TYPE</USAC.UI.Stat.SubType>
+  <USAC.UI.Stat.MarketValue>MARKET_VALUE</USAC.UI.Stat.MarketValue>
+  <USAC.UI.Stat.MaxHitPoints>MAX_HIT_POINTS</USAC.UI.Stat.MaxHitPoints>
+  <USAC.UI.Stat.Flammability>FLAMMABILITY</USAC.UI.Stat.Flammability>
+  <USAC.UI.Stat.DeteriorationRate>DETERIORATION</USAC.UI.Stat.DeteriorationRate>
   <USAC.UI.Stat.MoveSpeed>MOVE_SPEED</USAC.UI.Stat.MoveSpeed>
   <USAC.UI.Stat.ArmorSharp>ARMOR_SHARP</USAC.UI.Stat.ArmorSharp>
   <USAC.UI.Stat.ArmorBlunt>ARMOR_BLUNT</USAC.UI.Stat.ArmorBlunt>
@@ -99,6 +104,8 @@
   <USAC.UI.Nav.Home>战略概览</USAC.UI.Nav.Home>
   <USAC.UI.Nav.Assets>资产终端</USAC.UI.Nav.Assets>
   <USAC.UI.Nav.Products>授权目录</USAC.UI.Nav.Products>
+  <USAC.UI.Nav.Orders>订单查询</USAC.UI.Nav.Orders>
+  <USAC.UI.Nav.Contracts>合约</USAC.UI.Nav.Contracts>
   <USAC.UI.Nav.Legal>法律合规</USAC.UI.Nav.Legal>
   <USAC.UI.Nav.Services>企业服务</USAC.UI.Nav.Services>
   <USAC.UI.StatusBar>● TUNNEL_ACTIVE//ENCRYPTION: SECURE</USAC.UI.StatusBar>
@@ -340,11 +347,11 @@ USAC网络的数据流似乎在这一刻陷入了短暂的停滞。债务管理�
   <USAC.Trade.Currency.Empty>轨道网络未检测到在该区域信标范围内的合法资产</USAC.Trade.Currency.Empty>
   
   <USAC_Currency_Breakdown>资产明细：</USAC_Currency_Breakdown>
-  <USAC_Currency_CorpseBagValue>尸体袋总值：₿{0}</USAC_Currency_CorpseBagValue>
+  <USAC_Currency_CorpseBagValue>尸体总值：₿{0}</USAC_Currency_CorpseBagValue>
   <USAC_Currency_BondValue>信用债券（{0}张）：₿{1}</USAC_Currency_BondValue>
   <USAC_Currency_TotalValue>可用支付额度：₿{0}</USAC_Currency_TotalValue>
-  <USAC_Currency_SmallestBag>最小尸体袋价值：₿{0}</USAC_Currency_SmallestBag>
-  <USAC_Currency_Desc>USAC优先使用尸体袋支付，除非你启用"优先使用债券支付"选项。注意：USAC不提供找零服务，多余价值会损失。</USAC_Currency_Desc>
+  <USAC_Currency_SmallestBag>价值最低的尸体：₿{0}</USAC_Currency_SmallestBag>
+  <USAC_Currency_Desc>USAC只接受信标范围内的尸体袋、仓储中的尸体，以及信用债券。\n\n默认先扣债券（每张₿1000），不足时再从价值最低的尸体开始扣。关闭“优先使用债券支付”则先扣尸体。\n\n付款以整张债券、整具尸体计算，USAC不找零，超出的价值会损失。\n\n卖出物品的盈余不会保留，请在成交前用来购买债券。</USAC_Currency_Desc>
   <USAC_Currency_LabelEmpty>USAC货币</USAC_Currency_LabelEmpty>
   
   <USAC.UI.Storage.Capacity>容量: {0}/{1}</USAC.UI.Storage.Capacity>
@@ -371,4 +378,108 @@ USAC网络的数据流似乎在这一刻陷入了短暂的停滞。债务管理�
   <USAC.Alert.SiteBatch.Label>USAC据点行动预警</USAC.Alert.SiteBatch.Label>
   <USAC.Alert.SiteBatch.LabelWithTime>计划行动：{0}天后</USAC.Alert.SiteBatch.LabelWithTime>
   <USAC.Alert.SiteBatch.Explanation>根据情报，USAC将在接下来的 {0} 内在您的定居点附近部署 1~2 个武装据点，用于强制资产清算。</USAC.Alert.SiteBatch.Explanation>
+
+  <!-- Mining raid -->
+  <USAC.Message.LeaseInvalidSpot>[USAC]钻机无法降落在该处，未扣除债券。</USAC.Message.LeaseInvalidSpot>
+  <USAC.MiningRaid.ReinforcementsCalled.Label>USAC增援已呼叫</USAC.MiningRaid.ReinforcementsCalled.Label>
+  <USAC.MiningRaid.ReinforcementsCalled.Text>钻机已向{0}请求增援，第一波将在{1}后抵达。\n\n在此之前摧毁钻机，增援就会取消。</USAC.MiningRaid.ReinforcementsCalled.Text>
+  <USAC.MiningRaid.ReinforcementsArrived.Label>USAC增援抵达</USAC.MiningRaid.ReinforcementsArrived.Label>
+  <USAC.MiningRaid.ReinforcementsArrived.Text>{0}的增援正在空降，前来保卫钻机。\n\n摧毁钻机可取消后续增援，但已落地的机兵仍会继续战斗。</USAC.MiningRaid.ReinforcementsArrived.Text>
+  <USAC.MiningRaid.ReinforcementsCancelled>USAC增援已取消。</USAC.MiningRaid.ReinforcementsCancelled>
+  <USAC.MiningRaid.Cargo>舱内物资箱: {0}</USAC.MiningRaid.Cargo>
+  <USAC.MiningRaid.ReinforcementsIn>增援抵达倒计时: {0}</USAC.MiningRaid.ReinforcementsIn>
+  <USAC.Alert.Reinforcements.Label>USAC增援: {0}</USAC.Alert.Reinforcements.Label>
+  <USAC.Alert.Reinforcements.Explanation>遭到攻击的USAC钻机已呼叫增援，将在{0}后抵达。\n\n在此之前摧毁钻机即可取消增援。</USAC.Alert.Reinforcements.Explanation>
+
+  <!-- Orders -->
+  <USAC.UI.Orders.Title>ORDER_TRACKING//订单查询</USAC.UI.Orders.Title>
+  <USAC.UI.Orders.Empty>目前没有订单。可在授权目录的产品页下单。</USAC.UI.Orders.Empty>
+  <USAC.UI.Orders.ETA>预计送达: {0}</USAC.UI.Orders.ETA>
+  <USAC.UI.Orders.Arriving>等待投放</USAC.UI.Orders.Arriving>
+  <USAC.UI.Orders.Held>已暂停: 与USAC敌对，恢复中立后送达</USAC.UI.Orders.Held>
+  <USAC.UI.Orders.Info>已付 {0} 张债券 | 目的地: {1}</USAC.UI.Orders.Info>
+  <USAC.UI.Orders.Cancel>取消订单</USAC.UI.Orders.Cancel>
+  <USAC.UI.Orders.CannotCancel>剩余不足12小时，或与USAC敌对时，无法取消。</USAC.UI.Orders.CannotCancel>
+  <USAC.UI.Orders.CancelConfirm>要取消{0}吗？\n\n将退还 {1} 张债券（已付 {2} 张）。</USAC.UI.Orders.CancelConfirm>
+  <USAC.UI.Order.Standard>标准规格</USAC.UI.Order.Standard>
+  <USAC.UI.Order.Material>选择材质</USAC.UI.Order.Material>
+  <USAC.UI.Order.Limit>单笔上限 {0}</USAC.UI.Order.Limit>
+  <USAC.UI.Order.Price>单价 ₿{0}  |  总价 ₿{1}</USAC.UI.Order.Price>
+  <USAC.UI.Order.Bonds>需 {0} 张债券（信标范围内 {1} 张）  |  交期 {2}</USAC.UI.Order.Bonds>
+  <USAC.UI.Order.Rush>加急</USAC.UI.Order.Rush>
+  <USAC.UI.Order.RushTip>加付25%费用，交期减半。</USAC.UI.Order.RushTip>
+  <USAC.UI.Order.Btn>提交订单</USAC.UI.Order.Btn>
+  <USAC.UI.Order.Confirm>订购{0}？\n\n费用: {1} 张债券，现在付清，不找零\n交期: {2}\n\n送达前取消只退还八成债券。</USAC.UI.Order.Confirm>
+  <USAC.Order.Reject.Hostile>与USAC敌对，无法订购。</USAC.Order.Reject.Hostile>
+  <USAC.Order.Reject.NotHome>只能从殖民地下单。</USAC.Order.Reject.NotHome>
+  <USAC.Order.Reject.Goodwill>需要与USAC的好感达到 {0}。</USAC.Order.Reject.Goodwill>
+  <USAC.Order.Placed>[USAC]订单已受理: {0}，预计{1}后送达。</USAC.Order.Placed>
+  <USAC.Order.Cancelled>[USAC]订单已取消: {0}，退还 {1} 张债券。</USAC.Order.Cancelled>
+  <USAC.Order.Held>[USAC]因双方敌对，订单暂停交付: {0}。恢复中立后将继续送达。</USAC.Order.Held>
+  <USAC.Order.Delivered.Label>USAC订单送达</USAC.Order.Delivered.Label>
+  <USAC.Order.Delivered.Text>你向USAC订购的货物正以空投舱送达:\n\n{0}</USAC.Order.Delivered.Text>
+  <USAC.Order.Unavailable.Label>USAC订单退款</USAC.Order.Unavailable.Label>
+  <USAC.Order.Unavailable.Text>USAC已停产你订购的货物:\n\n{0}\n\n已全额退还 {1} 张债券。</USAC.Order.Unavailable.Text>
+
+  <!-- Contracts -->
+  <USAC.UI.Contracts.Title>CONTRACT_BOARD//合约</USAC.UI.Contracts.Title>
+  <USAC.UI.Contracts.Available>可接合约</USAC.UI.Contracts.Available>
+  <USAC.UI.Contracts.Active>进行中的USAC任务</USAC.UI.Contracts.Active>
+  <USAC.UI.Contracts.NoOffers>目前没有合约，下次更新后再来查看。</USAC.UI.Contracts.NoOffers>
+  <USAC.UI.Contracts.NoActive>没有进行中的任务。</USAC.UI.Contracts.NoActive>
+  <USAC.UI.Contracts.HostileNote>你与USAC处于敌对状态，只能承接和解合约。</USAC.UI.Contracts.HostileNote>
+  <USAC.UI.Contracts.NextRefresh>下次更新: {0}</USAC.UI.Contracts.NextRefresh>
+  <USAC.UI.Contracts.Refresh>立即更新（{0} 张债券）</USAC.UI.Contracts.Refresh>
+  <USAC.UI.Contracts.Requirement>要求: {0}</USAC.UI.Contracts.Requirement>
+  <USAC.UI.Contracts.Reward>报酬: {0}</USAC.UI.Contracts.Reward>
+  <USAC.UI.Contracts.Goodwill>好感 {0}</USAC.UI.Contracts.Goodwill>
+  <USAC.UI.Contracts.Accept>接下合约</USAC.UI.Contracts.Accept>
+  <USAC.UI.Contracts.Request>索取任务</USAC.UI.Contracts.Request>
+  <USAC.UI.Contracts.Details>任务详情</USAC.UI.Contracts.Details>
+  <USAC.UI.Contracts.Deliver>交付</USAC.UI.Contracts.Deliver>
+  <USAC.UI.Contracts.AwaitingAcceptance>待你在任务页接受</USAC.UI.Contracts.AwaitingAcceptance>
+  <USAC.UI.Contracts.Ongoing>进行中</USAC.UI.Contracts.Ongoing>
+  <USAC.UI.Contracts.Progress>{0}: 贸易信标范围内 {1} / {2}</USAC.UI.Contracts.Progress>
+  <USAC.Contract.Accepted>[USAC] 已接下合约: {0}</USAC.Contract.Accepted>
+  <USAC.Contract.Unavailable>[USAC] 目前无法开始这份合约。</USAC.Contract.Unavailable>
+  <USAC.Contract.TimeLeft>剩余时间: {0}</USAC.Contract.TimeLeft>
+  <USAC.Contract.FreshCorpses>新鲜人类遗体</USAC.Contract.FreshCorpses>
+  <USAC.Contract.GoodwillBonus>完成后另外获得与{1}的 {0} 点好感。</USAC.Contract.GoodwillBonus>
+  <USAC.Contract.Requirement.SeeQuest>详见任务页</USAC.Contract.Requirement.SeeQuest>
+  <USAC.Contract.Requirement.Deliver>{1} 天内交付{0}</USAC.Contract.Requirement.Deliver>
+  <USAC.Contract.Requirement.Corpses>{1} 天内交付 {0} 具新鲜人类遗体</USAC.Contract.Requirement.Corpses>
+  <USAC.Contract.Requirement.Mining>保护采矿机 {0} 天</USAC.Contract.Requirement.Mining>
+  <USAC.Contract.Reward.SeeQuest>详见任务页</USAC.Contract.Reward.SeeQuest>
+  <USAC.Contract.Reward.Bonds>债券 x{0}</USAC.Contract.Reward.Bonds>
+  <USAC.Contract.Reward.Reconcile>结束敌对</USAC.Contract.Reward.Reconcile>
+  <USAC.Contract.Reward.Mining>所采矿物的 {0}</USAC.Contract.Reward.Mining>
+  <USAC.Contract.Supply.HowTo>将全部物资放在通电的轨道贸易信标范围内，再到USAC门户的合约页按“交付”。</USAC.Contract.Supply.HowTo>
+  <USAC.Contract.Supply.HowToCorpses>将遗体装入尸体袋或尸体储存设施，并放在通电的轨道贸易信标范围内，再到USAC门户的合约页按“交付”。腐败的遗体不计入。</USAC.Contract.Supply.HowToCorpses>
+  <USAC.Contract.Supply.Insufficient>[USAC] 贸易信标范围内的物资不足。</USAC.Contract.Supply.Insufficient>
+  <USAC.Contract.Mining.Arriving>[USAC] 授权采矿机正在降落。</USAC.Contract.Mining.Arriving>
+  <USAC.Contract.Mining.Attacked>[USAC] {0}正冲着采矿机而来。</USAC.Contract.Mining.Attacked>
+  <USAC.Contract.Failed.Hostile>[USAC] 双方已转为敌对，合约作废: {0}</USAC.Contract.Failed.Hostile>
+  <USAC.Contract.Failed.Deadline>[USAC] 逾期未交付: {0}</USAC.Contract.Failed.Deadline>
+  <USAC.Contract.Failed.Unavailable>[USAC] 要求的物资已不存在: {0}</USAC.Contract.Failed.Unavailable>
+  <USAC.Contract.Failed.RigLost>[USAC] 授权采矿机已损失: {0}</USAC.Contract.Failed.RigLost>
+
+  <!-- Reputation -->
+  <USAC.UI.Reputation.Title>与USAC的关系</USAC.UI.Reputation.Title>
+  <USAC.UI.Reputation.Next>下一个门槛: {0}（还差 {1}）</USAC.UI.Reputation.Next>
+  <USAC.UI.Reputation.Max>已解锁全部优惠</USAC.UI.Reputation.Max>
+  <USAC.UI.Reputation.Locked>{0}（未解锁）</USAC.UI.Reputation.Locked>
+  <USAC.UI.Reputation.Perk.Neutral>一般交易、订购良好与极佳品质</USAC.UI.Reputation.Perk.Neutral>
+  <USAC.UI.Reputation.Perk.Priority>订购交期缩短25%、合约多一份可选</USAC.UI.Reputation.Perk.Priority>
+  <USAC.UI.Reputation.Perk.Partner>订购大师级品质、呼叫商船半价</USAC.UI.Reputation.Perk.Partner>
+  <USAC.UI.Reputation.BondPrice>债券买入价: 每张 ₿{0}，好感越高越便宜</USAC.UI.Reputation.BondPrice>
+  <USAC.UI.Reputation.HowTo>如何提升好感</USAC.UI.Reputation.HowTo>
+  <USAC.UI.Reputation.HowTo.Contracts>・完成USAC的合约与任务。</USAC.UI.Reputation.HowTo.Contracts>
+  <USAC.UI.Reputation.HowTo.Business>・向USAC消费: 每 ₿{0} 好感 +1，每季最多 +{1}。目前累积 ₿{2}，本季已得 {3}。</USAC.UI.Reputation.HowTo.Business>
+  <USAC.UI.Reputation.HowTo.Ineffective>赠礼、释放俘虏等示好行为无效。公司只认合约与营收。</USAC.UI.Reputation.HowTo.Ineffective>
+  <USAC.UI.Reputation.HowTo.Decay>好感高于 50 时会随时间缓慢下降。</USAC.UI.Reputation.HowTo.Decay>
+  <USAC.UI.Reputation.Recent>近期变动</USAC.UI.Reputation.Recent>
+  <USAC.UI.Reputation.NoRecent>尚无记录。</USAC.UI.Reputation.NoRecent>
+  <USAC.UI.Reputation.Ago>{0}前</USAC.UI.Reputation.Ago>
+  <USAC.UI.Reputation.UnknownReason>未注明原因</USAC.UI.Reputation.UnknownReason>
+
 </LanguageData>

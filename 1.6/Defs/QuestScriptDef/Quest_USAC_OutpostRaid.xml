@@ -4,6 +4,8 @@
     <!-- USAC 据点清缴任务 -->
     <QuestScriptDef>
         <defName>USAC_OpportunitySite_OutpostRaid</defName>
+        <label>outpost clearance</label>
+        <description>Assault a site that stands in the company's way. Request the assignment to see the target and choose your payment.</description>
         <rootSelectionWeight>1</rootSelectionWeight>
         <rootMinPoints>400</rootMinPoints>
         <expireDaysRange>4~8</expireDaysRange>
@@ -248,6 +250,9 @@
                                 <customLetterLabel TKey="USAC_LetterLabelPayment">USAC payment arrived</customLetterLabel>
                                 <customLetterText TKey="USAC_LetterTextPayment">You have eliminated the target outpost!\n\nUSAC has sent the agreed compensation from [asker_faction_name].</customLetterText>
                             </li>
+                            <li Class="USAC.QuestNode_USAC_GoodwillReward">
+                                <change>12</change>
+                            </li>
                         </nodes>
                     </node>
                 </li>
@@ -259,6 +264,11 @@
                 </li>
             </nodes>
         </root>
+        <modExtensions>
+            <li Class="USAC.ModExtension_USACContract">
+                <goodwill>12~12</goodwill>
+            </li>
+        </modExtensions>
     </QuestScriptDef>
 
 </Defs>

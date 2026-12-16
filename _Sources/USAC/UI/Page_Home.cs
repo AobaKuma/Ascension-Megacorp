@@ -17,7 +17,7 @@ namespace USAC.InternalUI
 
         public void Draw(Rect rect, Dialog_USACPortal parent)
         {
-            Widgets.BeginScrollView(rect, ref scrollPos, new Rect(0, 0, rect.width - 20, 850));
+            Widgets.BeginScrollView(rect, ref scrollPos, new Rect(0, 0, rect.width - 20, 850 + ReputationCard.Height + 15));
             float y = 0;
             float w = rect.width - 20;
 
@@ -55,6 +55,10 @@ namespace USAC.InternalUI
             float gap = 15f;
             float margin = 12f;
             float ew = w - margin * 2;
+
+            // 声望卡
+            ReputationCard.Draw(new Rect(margin, gridY, ew, ReputationCard.Height), parent);
+            gridY += ReputationCard.Height + gap;
 
             // Row1企业服务与资产
             float r1H = 220f;

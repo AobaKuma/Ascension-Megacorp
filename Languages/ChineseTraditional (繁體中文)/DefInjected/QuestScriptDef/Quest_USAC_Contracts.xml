@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <!-- EN: supply contract -->
+  <USAC_Contract_Supply.label>物資供應</USAC_Contract_Supply.label>
+  <!-- EN: A regional depot is running short. Deliver the listed goods before the deadline and USAC pays slightly above market value. -->
+  <USAC_Contract_Supply.description>區域倉儲庫存告急。在期限前交付指定物資，USAC會以略高於市價的金額支付報酬。</USAC_Contract_Supply.description>
+
+  <!-- EN:
+    <li>questName->Supply Order</li>
+    <li>questName->Depot Restock</li>
+    <li>questName->Priority Shipment</li>
+  -->
+  <USAC_Contract_Supply.questNameRules.rulesStrings>
+    <li>questName->物資供應合約</li>
+    <li>questName->倉儲補貨單</li>
+    <li>questName->優先出貨單</li>
+  </USAC_Contract_Supply.questNameRules.rulesStrings>
+
+  <!-- EN:
+    <li>questDescription->A logistics officer of [askerFaction_name] has confirmed your supply contract.\n\nRequirement: [requirement]\n\nPayment is dropped by pod as soon as the goods are collected.</li>
+  -->
+  <USAC_Contract_Supply.questDescriptionRules.rulesStrings>
+    <li>questDescription->[askerFaction_name]的物流專員已確認你的供應合約。\n\n要求：[requirement]\n\n收取物資後，報酬會立即以空投艙送達。</li>
+  </USAC_Contract_Supply.questDescriptionRules.rulesStrings>
+
+  <!-- EN: remains supply contract -->
+  <USAC_Contract_Corpses.label>遺體供應</USAC_Contract_Corpses.label>
+  <!-- EN: The biomaterials department is accepting fresh human remains. Keep them in body bags or a corpse storage unit; rotten remains are refused. -->
+  <USAC_Contract_Corpses.description>生物材料部門正在收購新鮮人類遺體。請裝入屍體袋或屍體儲存設施，腐敗的遺體恕不受理。</USAC_Contract_Corpses.description>
+
+  <!-- EN:
+    <li>questName->Remains Procurement</li>
+    <li>questName->Biomaterial Order</li>
+    <li>questName->Cold Chain Contract</li>
+  -->
+  <USAC_Contract_Corpses.questNameRules.rulesStrings>
+    <li>questName->遺體採購合約</li>
+    <li>questName->生物材料訂單</li>
+    <li>questName->冷鏈供應合約</li>
+  </USAC_Contract_Corpses.questNameRules.rulesStrings>
+
+  <!-- EN:
+    <li>questDescription->The biomaterials department of [askerFaction_name] has confirmed your contract. It does not ask where the remains come from.\n\nRequirement: [requirement]\n\nPayment is dropped by pod as soon as the remains are collected.</li>
+  -->
+  <USAC_Contract_Corpses.questDescriptionRules.rulesStrings>
+    <li>questDescription->[askerFaction_name]的生物材料部門已確認你的合約。他們不過問遺體的來源。\n\n要求：[requirement]\n\n收取遺體後，報酬會立即以空投艙送達。</li>
+  </USAC_Contract_Corpses.questDescriptionRules.rulesStrings>
+
+  <!-- EN: mining license -->
+  <USAC_Contract_Mining.label>採礦授權</USAC_Contract_Mining.label>
+  <!-- EN: Let a heavy mining rig drill a deep deposit you have located with a ground-penetrating scanner. It pollutes its surroundings and attracts raiders; keep it standing until the license ends. -->
+  <USAC_Contract_Mining.description>允許重型採礦機開採你已用地質掃描器探明的深層礦脈。作業會污染周邊並引來襲擊者，請保護它直到授權期滿。</USAC_Contract_Mining.description>
+
+  <!-- EN:
+    <li>questName->Mining License</li>
+    <li>questName->Deep Drilling Permit</li>
+    <li>questName->Extraction Agreement</li>
+  -->
+  <USAC_Contract_Mining.questNameRules.rulesStrings>
+    <li>questName->採礦授權</li>
+    <li>questName->深層鑽探許可</li>
+    <li>questName->開採協議</li>
+  </USAC_Contract_Mining.questNameRules.rulesStrings>
+
+  <!-- EN:
+    <li>questDescription->[askerFaction_name] is sending a heavy mining rig to a deep deposit on your land.\n\nRequirement: [requirement]\n\nThe operation will attract attention, and raiders will go straight for the rig. Stray shots from your own people do not count against you. If the rig is destroyed, the contract fails and nothing it mined is left behind.\n\nWhen the license ends, the rig leaves you the following before it departs: [rewardText].</li>
+  -->
+  <USAC_Contract_Mining.questDescriptionRules.rulesStrings>
+    <li>questDescription->[askerFaction_name]正派遣一台重型採礦機，前往你土地上的深層礦脈。\n\n要求：[requirement]\n\n作業會引來注意，襲擊者會直接攻擊採礦機。己方人員的誤傷不予計較。採礦機若被摧毀，合約即告失敗，已採的礦物也不會留下。\n\n授權期滿時，採礦機會在撤離前留下：[rewardText]。</li>
+  </USAC_Contract_Mining.questDescriptionRules.rulesStrings>
+
+  <!-- EN: reconciliation contract -->
+  <USAC_Contract_Reconciliation.label>和解合約</USAC_Contract_Reconciliation.label>
+  <!-- EN: The company is willing to overlook recent events, for a price. Deliver the listed goods and hostilities end at once. -->
+  <USAC_Contract_Reconciliation.description>公司願意對近期的事既往不咎，但需要代價。交付指定物資後立即結束敵對。</USAC_Contract_Reconciliation.description>
+
+  <!-- EN:
+    <li>questName->Reconciliation Contract</li>
+    <li>questName->Goodwill Settlement</li>
+  -->
+
+  <USAC_Contract_Reconciliation.questNameRules.rulesStrings>
+    <li>questName->和解合約</li>
+    <li>questName->糾紛清償協議</li>
+  </USAC_Contract_Reconciliation.questNameRules.rulesStrings>
+
+  <!-- EN:
+    <li>questDescription->The legal department of [askerFaction_name] has drawn up a settlement. Deliver the goods and your record is cleared.\n\nRequirement: [requirement]\n\nThere is no payment beyond the end of hostilities.</li>
+  -->
+  <USAC_Contract_Reconciliation.questDescriptionRules.rulesStrings>
+    <li>questDescription->[askerFaction_name]的法務部門擬定了一份和解書。交付物資後，你的不良紀錄就會註銷。\n\n要求：[requirement]\n\n除了結束敵對，沒有其他報酬。</li>
+  </USAC_Contract_Reconciliation.questDescriptionRules.rulesStrings>
+
+</LanguageData>

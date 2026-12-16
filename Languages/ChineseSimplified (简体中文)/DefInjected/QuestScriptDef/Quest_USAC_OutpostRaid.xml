@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
+
+  <!-- EN: outpost clearance -->
+  <USAC_OpportunitySite_OutpostRaid.label>据点清剿</USAC_OpportunitySite_OutpostRaid.label>
+  <!-- EN: Assault a site that stands in the company's way. Request the assignment to see the target and choose your payment. -->
+  <USAC_OpportunitySite_OutpostRaid.description>攻击一处妨碍公司业务的据点。索取任务后可查看目标并选择报酬。</USAC_OpportunitySite_OutpostRaid.description>
+
   
   <!-- EN: questDescription(usacRelation==neutral)->A low-level liaison of [asker_faction_name] has contacted you via encrypted channel. A hostile outpost belonging to [siteFaction_name] has been identified near your position. Their [siteFaction_pawnsPlural] have been [hostileAction] [asker_faction_name]'s [targetAsset] in the region.\n\n[asker_faction_name] demands you to assault and eliminate all hostiles at the site. In return, they will provide compensation for the operation. According to recon data, [sitePart0_description]. -->
   <USAC_OpportunitySite_OutpostRaid.questDescriptionRules.rulesStrings.0>questDescription(usacRelation==neutral)->[asker_faction_name]的低级联络员透过加密频道联系了你。在你的阵地附近发现了一处隶属於[siteFaction_name]的前哨站。他们的[siteFaction_pawnsPlural]一直在[hostileAction][asker_faction_name]在该区域的[targetAsset]。\n\n[asker_faction_name]要求你突击并消灭该据点的所有敌人。作为回报，他们将为此次行动提供报酬。根据侦察数据，[sitePart0_description]。</USAC_OpportunitySite_OutpostRaid.questDescriptionRules.rulesStrings.0>

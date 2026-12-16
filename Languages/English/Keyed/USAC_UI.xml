@@ -19,6 +19,7 @@
   <USAC.UI.Products.Title>AUTHORIZED_PRODUCT_CATALOG // Authorized catalog</USAC.UI.Products.Title>
   <USAC.UI.Products.Tab.Mech>Mech orders</USAC.UI.Products.Tab.Mech>
   <USAC.UI.Products.Tab.Weapon>Tactical weapons</USAC.UI.Products.Tab.Weapon>
+  <USAC.UI.Products.Tab.Ammo>Ammunition</USAC.UI.Products.Tab.Ammo>
   <USAC.UI.Products.Tab.Apparel>Tactical gear</USAC.UI.Products.Tab.Apparel>
   <USAC.UI.Products.Tab.Supply>Logistics supplies</USAC.UI.Products.Tab.Supply>
   <USAC.UI.Detail.Title>PRODUCT_SPECIFICATION // Product specification</USAC.UI.Detail.Title>
@@ -27,6 +28,10 @@
   <USAC.UI.Stat.Identifier>IDENTIFIER</USAC.UI.Stat.Identifier>
   <USAC.UI.Stat.Category>CATEGORY</USAC.UI.Stat.Category>
   <USAC.UI.Stat.SubType>SUB_TYPE</USAC.UI.Stat.SubType>
+  <USAC.UI.Stat.MarketValue>MARKET_VALUE</USAC.UI.Stat.MarketValue>
+  <USAC.UI.Stat.MaxHitPoints>MAX_HIT_POINTS</USAC.UI.Stat.MaxHitPoints>
+  <USAC.UI.Stat.Flammability>FLAMMABILITY</USAC.UI.Stat.Flammability>
+  <USAC.UI.Stat.DeteriorationRate>DETERIORATION</USAC.UI.Stat.DeteriorationRate>
   <USAC.UI.Stat.MoveSpeed>MOVE_SPEED</USAC.UI.Stat.MoveSpeed>
   <USAC.UI.Stat.ArmorSharp>ARMOR_SHARP</USAC.UI.Stat.ArmorSharp>
   <USAC.UI.Stat.ArmorBlunt>ARMOR_BLUNT</USAC.UI.Stat.ArmorBlunt>
@@ -100,6 +105,8 @@
   <USAC.UI.Nav.Home>Strategic overview</USAC.UI.Nav.Home>
   <USAC.UI.Nav.Assets>Asset terminal</USAC.UI.Nav.Assets>
   <USAC.UI.Nav.Products>Authorized catalog</USAC.UI.Nav.Products>
+  <USAC.UI.Nav.Orders>Order tracking</USAC.UI.Nav.Orders>
+  <USAC.UI.Nav.Contracts>Contracts</USAC.UI.Nav.Contracts>
   <USAC.UI.Nav.Legal>Legal compliance</USAC.UI.Nav.Legal>
   <USAC.UI.Nav.Services>Corporate services</USAC.UI.Nav.Services>
   <USAC.UI.StatusBar>● TUNNEL_ACTIVE // ENCRYPTION: SECURE</USAC.UI.StatusBar>
@@ -337,11 +344,11 @@ When the countdown ends, this faction will launch an unlimited forced seizure. M
   <USAC.Trade.Currency.Empty>The orbital network detected no valid assets within this area's trade beacon range.</USAC.Trade.Currency.Empty>
 
   <USAC_Currency_Breakdown>Asset details:</USAC_Currency_Breakdown>
-  <USAC_Currency_CorpseBagValue>Body bag value: ₿{0}</USAC_Currency_CorpseBagValue>
+  <USAC_Currency_CorpseBagValue>Total body value: ₿{0}</USAC_Currency_CorpseBagValue>
   <USAC_Currency_BondValue>Credit bonds ({0}): ₿{1}</USAC_Currency_BondValue>
   <USAC_Currency_TotalValue>Available to spend: ₿{0}</USAC_Currency_TotalValue>
-  <USAC_Currency_SmallestBag>Least valuable body bag: ₿{0}</USAC_Currency_SmallestBag>
-  <USAC_Currency_Desc>USAC spends body bags first unless you enable "Prioritize payment using bonds". Note that USAC gives no change - any excess value is lost.</USAC_Currency_Desc>
+  <USAC_Currency_SmallestBag>Least valuable body: ₿{0}</USAC_Currency_SmallestBag>
+  <USAC_Currency_Desc>USAC accepts only body bags, stored bodies and credit bonds within range of your trade beacons.\n\nBonds (₿1000 each) are spent first by default. If they run out, bodies are taken starting with the least valuable. Turn off "Prioritize payment using bonds" to spend bodies first.\n\nPayment is made in whole bonds and whole bodies. USAC gives no change, so any excess value is lost.\n\nSurplus from goods you sell is not kept. Use it to buy bonds before closing the deal.</USAC_Currency_Desc>
   <USAC_Currency_LabelEmpty>USAC currency</USAC_Currency_LabelEmpty>
 
   <USAC.UI.Storage.Capacity>Capacity: {0}/{1}</USAC.UI.Storage.Capacity>
@@ -362,4 +369,108 @@ When the countdown ends, this faction will launch an unlimited forced seizure. M
   <USAC.Trade.CannotLandOnBuilding>Cannot land on an existing building</USAC.Trade.CannotLandOnBuilding>
 
   <USAC.Trade.NotEnoughCurrency>Payment failed: there is not enough currency (body bags or bonds) within trade beacon range to settle this bill.</USAC.Trade.NotEnoughCurrency>
+
+  <!-- Mining raid -->
+  <USAC.Message.LeaseInvalidSpot>[USAC] The rig cannot land there. No bonds were charged.</USAC.Message.LeaseInvalidSpot>
+  <USAC.MiningRaid.ReinforcementsCalled.Label>USAC reinforcements called</USAC.MiningRaid.ReinforcementsCalled.Label>
+  <USAC.MiningRaid.ReinforcementsCalled.Text>The mining rig has signalled {0} for reinforcements. The first wave will land in {1}.\n\nDestroy the rig before then and the reinforcements will be called off.</USAC.MiningRaid.ReinforcementsCalled.Text>
+  <USAC.MiningRaid.ReinforcementsArrived.Label>USAC reinforcements</USAC.MiningRaid.ReinforcementsArrived.Label>
+  <USAC.MiningRaid.ReinforcementsArrived.Text>{0} reinforcements are landing to defend the mining rig.\n\nDestroying the rig will call off any further wave, but mechs already on the ground will keep fighting.</USAC.MiningRaid.ReinforcementsArrived.Text>
+  <USAC.MiningRaid.ReinforcementsCancelled>USAC reinforcements have been called off.</USAC.MiningRaid.ReinforcementsCancelled>
+  <USAC.MiningRaid.Cargo>Supply crates on board: {0}</USAC.MiningRaid.Cargo>
+  <USAC.MiningRaid.ReinforcementsIn>Reinforcements arrive in: {0}</USAC.MiningRaid.ReinforcementsIn>
+  <USAC.Alert.Reinforcements.Label>USAC reinforcements: {0}</USAC.Alert.Reinforcements.Label>
+  <USAC.Alert.Reinforcements.Explanation>The USAC mining rig under attack has called for reinforcements, arriving in {0}.\n\nDestroy the rig before then to call them off.</USAC.Alert.Reinforcements.Explanation>
+
+  <!-- Orders -->
+  <USAC.UI.Orders.Title>ORDER_TRACKING</USAC.UI.Orders.Title>
+  <USAC.UI.Orders.Empty>No orders placed. Orders can be placed from the product pages in the authorized catalog.</USAC.UI.Orders.Empty>
+  <USAC.UI.Orders.ETA>Arrives in: {0}</USAC.UI.Orders.ETA>
+  <USAC.UI.Orders.Arriving>Awaiting drop</USAC.UI.Orders.Arriving>
+  <USAC.UI.Orders.Held>On hold: you are hostile to USAC. Ships once relations return to neutral</USAC.UI.Orders.Held>
+  <USAC.UI.Orders.Info>Paid: {0} bonds | Destination: {1}</USAC.UI.Orders.Info>
+  <USAC.UI.Orders.Cancel>Cancel order</USAC.UI.Orders.Cancel>
+  <USAC.UI.Orders.CannotCancel>Orders cannot be canceled with less than 12 hours left, or while you are hostile to USAC.</USAC.UI.Orders.CannotCancel>
+  <USAC.UI.Orders.CancelConfirm>Cancel {0}?\n\n{1} of the {2} bonds paid will be refunded.</USAC.UI.Orders.CancelConfirm>
+  <USAC.UI.Order.Standard>Standard specification</USAC.UI.Order.Standard>
+  <USAC.UI.Order.Material>Choose the material</USAC.UI.Order.Material>
+  <USAC.UI.Order.Limit>Max {0}</USAC.UI.Order.Limit>
+  <USAC.UI.Order.Price>Unit ₿{0}  |  Total ₿{1}</USAC.UI.Order.Price>
+  <USAC.UI.Order.Bonds>Cost: {0} bonds ({1} in beacon range)  |  Lead time: {2}</USAC.UI.Order.Bonds>
+  <USAC.UI.Order.Rush>Rush</USAC.UI.Order.Rush>
+  <USAC.UI.Order.RushTip>Pay 25% more to halve the lead time.</USAC.UI.Order.RushTip>
+  <USAC.UI.Order.Btn>Place order</USAC.UI.Order.Btn>
+  <USAC.UI.Order.Confirm>Order {0}?\n\nCost: {1} bonds, paid now, no change given\nLead time: {2}\n\nCanceling before delivery refunds only 80% of the bonds.</USAC.UI.Order.Confirm>
+  <USAC.Order.Reject.Hostile>USAC does not take orders from hostile parties.</USAC.Order.Reject.Hostile>
+  <USAC.Order.Reject.NotHome>Orders can only be placed from a colony map.</USAC.Order.Reject.NotHome>
+  <USAC.Order.Reject.Goodwill>Requires {0} goodwill with USAC.</USAC.Order.Reject.Goodwill>
+  <USAC.Order.Placed>[USAC] Order accepted: {0}. Arrives in {1}.</USAC.Order.Placed>
+  <USAC.Order.Cancelled>[USAC] Order canceled: {0}. Bonds refunded: {1}.</USAC.Order.Cancelled>
+  <USAC.Order.Held>[USAC] Delivery on hold due to hostilities: {0}. It will ship once relations return to neutral.</USAC.Order.Held>
+  <USAC.Order.Delivered.Label>USAC order delivered</USAC.Order.Delivered.Label>
+  <USAC.Order.Delivered.Text>Your USAC order is arriving by drop pod:\n\n{0}</USAC.Order.Delivered.Text>
+  <USAC.Order.Unavailable.Label>USAC order refunded</USAC.Order.Unavailable.Label>
+  <USAC.Order.Unavailable.Text>USAC no longer produces the goods you ordered:\n\n{0}\n\nBonds refunded in full: {1}.</USAC.Order.Unavailable.Text>
+
+  <!-- Contracts -->
+  <USAC.UI.Contracts.Title>CONTRACT_BOARD//Contracts</USAC.UI.Contracts.Title>
+  <USAC.UI.Contracts.Available>Available contracts</USAC.UI.Contracts.Available>
+  <USAC.UI.Contracts.Active>Active USAC assignments</USAC.UI.Contracts.Active>
+  <USAC.UI.Contracts.NoOffers>No contracts right now. Check back after the next refresh.</USAC.UI.Contracts.NoOffers>
+  <USAC.UI.Contracts.NoActive>No active assignments.</USAC.UI.Contracts.NoActive>
+  <USAC.UI.Contracts.HostileNote>You are hostile to USAC. Only a reconciliation contract is available.</USAC.UI.Contracts.HostileNote>
+  <USAC.UI.Contracts.NextRefresh>Next refresh: {0}</USAC.UI.Contracts.NextRefresh>
+  <USAC.UI.Contracts.Refresh>Refresh now (bonds: {0})</USAC.UI.Contracts.Refresh>
+  <USAC.UI.Contracts.Requirement>Requirement: {0}</USAC.UI.Contracts.Requirement>
+  <USAC.UI.Contracts.Reward>Payment: {0}</USAC.UI.Contracts.Reward>
+  <USAC.UI.Contracts.Goodwill>Goodwill {0}</USAC.UI.Contracts.Goodwill>
+  <USAC.UI.Contracts.Accept>Accept</USAC.UI.Contracts.Accept>
+  <USAC.UI.Contracts.Request>Request</USAC.UI.Contracts.Request>
+  <USAC.UI.Contracts.Details>Details</USAC.UI.Contracts.Details>
+  <USAC.UI.Contracts.Deliver>Deliver</USAC.UI.Contracts.Deliver>
+  <USAC.UI.Contracts.AwaitingAcceptance>Waiting for you to accept it in the quest tab</USAC.UI.Contracts.AwaitingAcceptance>
+  <USAC.UI.Contracts.Ongoing>In progress</USAC.UI.Contracts.Ongoing>
+  <USAC.UI.Contracts.Progress>{0}: {1} / {2} in trade beacon range</USAC.UI.Contracts.Progress>
+  <USAC.Contract.Accepted>[USAC] Contract accepted: {0}</USAC.Contract.Accepted>
+  <USAC.Contract.Unavailable>[USAC] This contract cannot be started right now.</USAC.Contract.Unavailable>
+  <USAC.Contract.TimeLeft>Time left: {0}</USAC.Contract.TimeLeft>
+  <USAC.Contract.FreshCorpses>Fresh human remains</USAC.Contract.FreshCorpses>
+  <USAC.Contract.GoodwillBonus>Completing this assignment also gives {0} goodwill with {1}.</USAC.Contract.GoodwillBonus>
+  <USAC.Contract.Requirement.SeeQuest>shown in the quest tab</USAC.Contract.Requirement.SeeQuest>
+  <USAC.Contract.Requirement.Deliver>deliver {0} within {1} days</USAC.Contract.Requirement.Deliver>
+  <USAC.Contract.Requirement.Corpses>deliver {0} fresh human remains within {1} days</USAC.Contract.Requirement.Corpses>
+  <USAC.Contract.Requirement.Mining>protect the mining rig for {0} days</USAC.Contract.Requirement.Mining>
+  <USAC.Contract.Reward.SeeQuest>shown in the quest tab</USAC.Contract.Reward.SeeQuest>
+  <USAC.Contract.Reward.Bonds>bonds x{0}</USAC.Contract.Reward.Bonds>
+  <USAC.Contract.Reward.Reconcile>hostilities end</USAC.Contract.Reward.Reconcile>
+  <USAC.Contract.Reward.Mining>{0} of the minerals mined</USAC.Contract.Reward.Mining>
+  <USAC.Contract.Supply.HowTo>Place everything within range of a powered orbital trade beacon, then press Deliver on the contracts page of the USAC portal.</USAC.Contract.Supply.HowTo>
+  <USAC.Contract.Supply.HowToCorpses>Store the remains in body bags or a corpse storage unit within range of a powered orbital trade beacon, then press Deliver on the contracts page of the USAC portal. Rotten remains do not count.</USAC.Contract.Supply.HowToCorpses>
+  <USAC.Contract.Supply.Insufficient>[USAC] Not enough goods within trade beacon range.</USAC.Contract.Supply.Insufficient>
+  <USAC.Contract.Mining.Arriving>[USAC] The licensed mining rig is landing.</USAC.Contract.Mining.Arriving>
+  <USAC.Contract.Mining.Attacked>[USAC] {0} is heading for the mining rig.</USAC.Contract.Mining.Attacked>
+  <USAC.Contract.Failed.Hostile>[USAC] Contract void, relations have turned hostile: {0}</USAC.Contract.Failed.Hostile>
+  <USAC.Contract.Failed.Deadline>[USAC] Delivery deadline missed: {0}</USAC.Contract.Failed.Deadline>
+  <USAC.Contract.Failed.Unavailable>[USAC] The requested goods no longer exist: {0}</USAC.Contract.Failed.Unavailable>
+  <USAC.Contract.Failed.RigLost>[USAC] The licensed mining rig was lost: {0}</USAC.Contract.Failed.RigLost>
+
+  <!-- Reputation -->
+  <USAC.UI.Reputation.Title>Standing with USAC</USAC.UI.Reputation.Title>
+  <USAC.UI.Reputation.Next>Next threshold: {0} ({1} more)</USAC.UI.Reputation.Next>
+  <USAC.UI.Reputation.Max>All perks unlocked</USAC.UI.Reputation.Max>
+  <USAC.UI.Reputation.Locked>{0} (locked)</USAC.UI.Reputation.Locked>
+  <USAC.UI.Reputation.Perk.Neutral>Trade, orders of good and excellent quality</USAC.UI.Reputation.Perk.Neutral>
+  <USAC.UI.Reputation.Perk.Priority>Orders arrive 25% sooner, one more contract on offer</USAC.UI.Reputation.Perk.Priority>
+  <USAC.UI.Reputation.Perk.Partner>Masterwork orders, half price for calling a trade ship</USAC.UI.Reputation.Perk.Partner>
+  <USAC.UI.Reputation.BondPrice>Bond price: ₿{0} each, lower at higher goodwill</USAC.UI.Reputation.BondPrice>
+  <USAC.UI.Reputation.HowTo>How to raise goodwill</USAC.UI.Reputation.HowTo>
+  <USAC.UI.Reputation.HowTo.Contracts>- Complete USAC contracts and quests.</USAC.UI.Reputation.HowTo.Contracts>
+  <USAC.UI.Reputation.HowTo.Business>- Spend with USAC: +1 per ₿{0}, up to +{1} per season. Progress ₿{2}, earned this season: {3}.</USAC.UI.Reputation.HowTo.Business>
+  <USAC.UI.Reputation.HowTo.Ineffective>Gifts, released prisoners and other favors have no effect. The company only recognizes contracts and revenue.</USAC.UI.Reputation.HowTo.Ineffective>
+  <USAC.UI.Reputation.HowTo.Decay>Goodwill above 50 slowly fades over time.</USAC.UI.Reputation.HowTo.Decay>
+  <USAC.UI.Reputation.Recent>Recent changes</USAC.UI.Reputation.Recent>
+  <USAC.UI.Reputation.NoRecent>No changes recorded yet.</USAC.UI.Reputation.NoRecent>
+  <USAC.UI.Reputation.Ago>{0} ago</USAC.UI.Reputation.Ago>
+  <USAC.UI.Reputation.UnknownReason>Unspecified</USAC.UI.Reputation.UnknownReason>
+
 </LanguageData>

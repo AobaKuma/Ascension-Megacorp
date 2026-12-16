@@ -33,7 +33,7 @@
     <label>XM3 "Gonk"</label>
     <thingDef>USAC_MechOrder_Gonk</thingDef>
     <category>MECH</category>
-    <subLabel>ARTILLERY // Long-Range Barrage</subLabel>
+    <subLabel>COUNTERINSURGENCY // Security Operations</subLabel>
     <description>An anti-infantry support platform for security operations in occupied urban zones. It is designed for urban combat against armored ambushers equipped with exoskeletons and heavy anti-tank weapons. With high survivability, it also mounts an experimental rapid-response laser weapon system.</description>
   </USAC.USACProductDef>
 
@@ -54,6 +54,7 @@
     <category>WEAPON</category>
     <subLabel>RIFLE // Infantry Light</subLabel>
     <description>An advanced automatic rifle. Standard issue for USAC infantry, it strikes what marketing calls the perfect "corporate balance" between accuracy, firepower and weight.</description>
+    <orderable>true</orderable>
   </USAC.USACProductDef>
 
   <USAC.USACProductDef>
@@ -63,6 +64,7 @@
     <category>WEAPON</category>
     <subLabel>LMG // Squad Suppression</subLabel>
     <description>An advanced light machine gun. Its air-cooled barrel and belt feed provide sustained suppressive fire, making it a prime choice for area denial.</description>
+    <orderable>true</orderable>
   </USAC.USACProductDef>
 
   <USAC.USACProductDef>
@@ -72,6 +74,7 @@
     <category>WEAPON</category>
     <subLabel>DMR // Long-Range Precision</subLabel>
     <description>An advanced designated marksman rifle. Designed for rapid follow-up fire at long range, it uses full-power ammunition and can effectively penetrate standard ballistic protection.</description>
+    <orderable>true</orderable>
   </USAC.USACProductDef>
 
   <USAC.USACProductDef>
@@ -81,6 +84,7 @@
     <category>WEAPON</category>
     <subLabel>OICW // Composite System</subLabel>
     <description>A modular integrated rifle system. It combines a high-precision rifle with a 20mm grenade launcher, enabling engagement of threats at multiple ranges and behind cover.</description>
+    <orderable>true</orderable>
   </USAC.USACProductDef>
 
   <USAC.USACProductDef>
@@ -90,6 +94,7 @@
     <category>WEAPON</category>
     <subLabel>AUTOCANNON // Suppression Cannon</subLabel>
     <description>The Cobra autocannon. Commonly mounted on mech infantry or heavy exoskeletons, delivering devastating sustained area fire.</description>
+    <orderable>true</orderable>
   </USAC.USACProductDef>
 
   <USAC.USACProductDef>
@@ -99,6 +104,7 @@
     <category>WEAPON</category>
     <subLabel>AMR // Anti-Materiel Interdiction</subLabel>
     <description>The Viper long-range anti-materiel weapon. It uses 35mm autocannon ammunition and is purpose-built for precise long-range destruction of enemy armor and electronic equipment.</description>
+    <orderable>true</orderable>
   </USAC.USACProductDef>
 
   <USAC.USACProductDef>
@@ -108,6 +114,7 @@
     <category>WEAPON</category>
     <subLabel>CHAIN-CANNON // Chain Cannon</subLabel>
     <description>A large-caliber chain cannon. Core armament for USAC air platforms and heavy units, capable of penetrating even light ship armor.</description>
+    <orderable>true</orderable>
   </USAC.USACProductDef>
 
   <USAC.USACProductDef>
@@ -117,6 +124,7 @@
     <category>WEAPON</category>
     <subLabel>RECOILLESS // Anti-Armor Assault</subLabel>
     <description>The Torchwood recoilless rifle. With exceptional armor penetration and structural destruction capability, it is the ultimate tool for breaching and anti-armor operations.</description>
+    <orderable>true</orderable>
   </USAC.USACProductDef>
 
   <USAC.USACProductDef>
@@ -126,6 +134,7 @@
     <category>WEAPON</category>
     <subLabel>SGL // Sniper Grenades</subLabel>
     <description>M109 "Payload" sniper grenade launcher. A precision-strike weapon designed for exoskeleton infantry, capable of firing shaped-charge grenades to accurately destroy target surface armor and external sensors.</description>
+    <orderable>true</orderable>
   </USAC.USACProductDef>
 
   <USAC.USACProductDef>
@@ -135,6 +144,7 @@
     <category>WEAPON</category>
     <subLabel>AGL // Automatic Grenades</subLabel>
     <description>M307 "Terminator" light automatic grenade launcher. It combines a high rate of fire with portability, enabling sustained fragmentation bombardment against enemy infantry formations and serving as a core area-denial weapon on the battlefield.</description>
+    <orderable>true</orderable>
   </USAC.USACProductDef>
 
   <!-- ========================== MISC ========================== -->
@@ -154,6 +164,8 @@
     <category>SUPPLY</category>
     <subLabel>PHARMACEUTICAL // Neural Regulation</subLabel>
     <description>A neural enhancement drug (Neuro Augment Serum). Embedded nanomachines improve neural activity and rational cognition, making it a common performance enhancer for USAC technical workers and military personnel. As nanomachines gradually deactivate over time, users may experience agitation and emotional instability, and in rare susceptible individuals, low nanomachine activity has been known to trigger unexplained anaphylactic shock. After first use, regular continued dosing is required to maintain nanomachine activity.</description>
+    <orderable>true</orderable>
+    <maxOrderCount>75</maxOrderCount>
   </USAC.USACProductDef>
 
   <USAC.USACProductDef MayRequire="ludeon.rimworld.biotech">
@@ -163,6 +175,8 @@
     <category>SUPPLY</category>
     <subLabel>SYSTEM // Key Protocol</subLabel>
     <description>A neural enhancement drug (Neuro Augment Serum). Its neural nanomachines form a direct brain interface and open psychic communication with the USAC orbital satellite network. It provides mech control and bandwidth VPN proxy services through a quarterly subscription model. Additional doses can extend service duration during active coverage, but if the user's brain activity ceases, mech-control services terminate immediately and all remaining subscription time is cleared.</description>
+    <orderable>true</orderable>
+    <maxOrderCount>10</maxOrderCount>
   </USAC.USACProductDef>
 
   <USAC.USACProductDef>
@@ -172,6 +186,7 @@
     <category>SUPPLY</category>
     <subLabel>ELECTRONICS // Power Module</subLabel>
     <description>A round single-use battery that can rapidly fully charge mechanized units. To prevent users from illegally modifying and reusing charging hardware, it is designed to short-circuit and self-destruct after discharge.</description>
+    <orderable>true</orderable>
   </USAC.USACProductDef>
 
   <USAC.USACProductDef>
@@ -181,6 +196,7 @@
     <category>SUPPLY</category>
     <subLabel>CONSUMABLES // Nano Repair</subLabel>
     <description>A square nano-storage container that releases nanomachines to automatically analyze target structures and repair damaged sections. To prevent unsafe user modifications, this tool is designed for single use.</description>
+    <orderable>true</orderable>
   </USAC.USACProductDef>
 
   <USAC.USACProductDef>
@@ -190,6 +206,7 @@
     <category>APPAREL</category>
     <subLabel>EXO-SKELETON // Powered Frame</subLabel>
     <description>An exoskeleton unit that can mount plasteel inserts for defense, though its protection falls off as the inserts wear down. This motor-driven powered frame allows personnel to lift and operate heavy weapon systems.</description>
+    <orderable>true</orderable>
   </USAC.USACProductDef>
 
   <USAC.USACProductDef>
@@ -199,6 +216,11 @@
     <category>APPAREL</category>
     <subLabel>HEADWEAR // Close-Quarters</subLabel>
     <description>A tactical helmet for indoor operations equipped with ballistic goggles that protect the eyes from fragments and burns. Reflections off the visor can hamper aiming slightly, but at close quarters the eye protection is excellent.</description>
+    <orderable>true</orderable>
+    <allowedStuffs>
+      <li>Steel</li>
+      <li>Plasteel</li>
+    </allowedStuffs>
   </USAC.USACProductDef>
 
   <USAC.USACProductDef>
@@ -208,6 +230,11 @@
     <category>APPAREL</category>
     <subLabel>HEADWEAR // Infantry Standard</subLabel>
     <description>A light tactical helmet with a composite plasteel shell. In addition to integrated ear protection, it can be fitted with optional attachments such as flashlights as needed.</description>
+    <orderable>true</orderable>
+    <allowedStuffs>
+      <li>Steel</li>
+      <li>Plasteel</li>
+    </allowedStuffs>
   </USAC.USACProductDef>
 
   <USAC.USACProductDef>
@@ -217,6 +244,11 @@
     <category>APPAREL</category>
     <subLabel>HEADWEAR // Heavy Defense</subLabel>
     <description>A full-coverage composite plasteel protective helmet with enhanced frontal fragment protection, widely used by machine gunners and heavy infantry operating in high-intensity frontline engagements.</description>
+    <orderable>true</orderable>
+    <allowedStuffs>
+      <li>Steel</li>
+      <li>Plasteel</li>
+    </allowedStuffs>
   </USAC.USACProductDef>
 
   <USAC.USACProductDef>
@@ -226,6 +258,11 @@
     <category>APPAREL</category>
     <subLabel>HEADWEAR // Night Ops</subLabel>
     <description>A light tactical helmet with a quad-eye night vision array, significantly improving nighttime firing capability and accuracy. Its front-heavy balance slows close-combat reactions a little, but in darkness the advantage it gives is overwhelming.</description>
+    <orderable>true</orderable>
+    <allowedStuffs>
+      <li>Steel</li>
+      <li>Plasteel</li>
+    </allowedStuffs>
   </USAC.USACProductDef>
 
   <USAC.USACProductDef>
@@ -235,6 +272,8 @@
     <category>SUPPLY</category>
     <subLabel>RATIONS // Field Supply</subLabel>
     <description>A grade-B field ration pack. Its extremely long shelf life and built-in slow-release analgesics markedly improve a soldier's endurance in harsh conditions.</description>
+    <orderable>true</orderable>
+    <maxOrderCount>500</maxOrderCount>
   </USAC.USACProductDef>
 
 </Defs>

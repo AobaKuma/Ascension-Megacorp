@@ -7,4 +7,10 @@
   <!-- EN: Cover-up failed: identity exposed -->
   <USAC_Exposure.label>Cover-up failed: identity exposed</USAC_Exposure.label>
   
+  <!-- EN: periodic hostility reset -->
+  <USAC_HostilityReset.label>periodic hostility reset</USAC_HostilityReset.label>
+  
+  <!-- EN: business volume -->
+  <USAC_BusinessVolume.label>business volume</USAC_BusinessVolume.label>
+  
 </LanguageData>

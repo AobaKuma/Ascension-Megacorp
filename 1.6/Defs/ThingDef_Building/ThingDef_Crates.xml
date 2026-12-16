@@ -355,6 +355,59 @@
                             </li>
                         </items>
                     </li>
+                    <!-- 權重 0.2：2~4 高級零件 -->
+                    <li>
+                        <chance>0.2</chance>
+                        <items>
+                            <li>
+                                <thingDef>ComponentSpacer</thingDef>
+                                <minCount>2</minCount>
+                                <maxCount>4</maxCount>
+                            </li>
+                        </items>
+                    </li>
+                    <!-- 權重 0.2：1~2 把 USAC 步兵武器，良好以上 -->
+                    <li>
+                        <chance>0.2</chance>
+                        <items>
+                            <li>
+                                <thingDef>USAC_Gun_AssaultRifle</thingDef>
+                                <minCount>1</minCount>
+                                <maxCount>2</maxCount>
+                                <minQuality>Good</minQuality>
+                            </li>
+                            <li>
+                                <thingDef>USAC_Gun_LightMachinegun</thingDef>
+                                <minCount>1</minCount>
+                                <maxCount>2</maxCount>
+                                <minQuality>Good</minQuality>
+                            </li>
+                            <li>
+                                <thingDef>USAC_Gun_MarksmanRifle</thingDef>
+                                <minCount>1</minCount>
+                                <maxCount>2</maxCount>
+                                <minQuality>Good</minQuality>
+                            </li>
+                            <li>
+                                <thingDef>USAC_Gun_BattleRifle</thingDef>
+                                <minCount>1</minCount>
+                                <maxCount>2</maxCount>
+                                <minQuality>Good</minQuality>
+                            </li>
+                            <li>
+                                <thingDef>USAC_Gun_OSW</thingDef>
+                                <minCount>1</minCount>
+                                <maxCount>2</maxCount>
+                                <minQuality>Good</minQuality>
+                            </li>
+                            <li>
+                                <thingDef>USAC_Gun_ACSW</thingDef>
+                                <minCount>1</minCount>
+                                <maxCount>2</maxCount>
+                                <minQuality>Good</minQuality>
+                            </li>
+                        </items>
+                    </li>
                     <!-- 10% 1~2 短號 導彈 (古機聯動: DMSAC_StugnaATGM) -->
                     <li MayRequire="DMS.DeadManSwitch.AncientCorps">
                         <chance>0.1</chance>

@@ -3,7 +3,12 @@
 
   <HistoryEventDef>
     <defName>USAC_HostilityReset</defName>
-    <label>Hostilityresetbysystem_label</label>
+    <label>periodic hostility reset</label>
+  </HistoryEventDef>
+
+  <HistoryEventDef>
+    <defName>USAC_BusinessVolume</defName>
+    <label>business volume</label>
   </HistoryEventDef>
 
 </Defs>

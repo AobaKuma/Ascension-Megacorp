@@ -51,6 +51,14 @@ namespace USAC
                 USAC_Debug.Log($"[USAC] Notify_MemberTookDamage: {member?.LabelShort} attacked by {attackerFaction?.Name}, blocking relation change");
                 return false;
             }
+
+            // 关系结算后才判断敌对，避免误伤也召来增援
+            [HarmonyPostfix]
+            public static void Postfix(Pawn member, DamageInfo dinfo)
+            {
+                if (dinfo.Instigator?.Faction != Faction.OfPlayer) return;
+                GetMiningGuardJob(member)?.TargetRig?.Notify_AttackedByPlayer();
+            }
         }
 
         // 拦截致死诱发的派系关系变动

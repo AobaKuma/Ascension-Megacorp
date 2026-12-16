@@ -71,6 +71,8 @@ namespace USAC
             pageCache["usac://internal/legal"] = new Page_Legal();
             pageCache["usac://internal/product"] = new Page_ProductDetail();
             pageCache["usac://internal/services"] = new Page_Services();
+            pageCache[Page_Orders.Url] = new Page_Orders();
+            pageCache[Page_Contracts.Url] = new Page_Contracts();
         }
 
         #region 核心绘制
@@ -101,6 +103,8 @@ namespace USAC
             DrawBookmarkItem(ref curY, 240, "USAC.UI.Nav.Home".Translate(), "usac://internal/home");
             DrawBookmarkItem(ref curY, 240, "USAC.UI.Nav.Services".Translate(), "usac://internal/services");
             DrawBookmarkItem(ref curY, 240, "USAC.UI.Nav.Products".Translate(), "usac://internal/products");
+            DrawBookmarkItem(ref curY, 240, "USAC.UI.Nav.Orders".Translate(), Page_Orders.Url);
+            DrawBookmarkItem(ref curY, 240, "USAC.UI.Nav.Contracts".Translate(), Page_Contracts.Url);
             DrawBookmarkItem(ref curY, 240, "USAC.UI.Nav.Assets".Translate(), "usac://internal/assets");
             DrawBookmarkItem(ref curY, 240, "USAC.UI.Nav.Legal".Translate(), "usac://internal/legal");
 

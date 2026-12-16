@@ -131,16 +131,16 @@
   <USAC_Currency_Label>USAC货币</USAC_Currency_Label>
 
     <!-- EN: Lower Bag: {0} (Including Bonds x{1}) -->
-  <USAC_Currency_LabelFull>距下袋: {0} (含债券x{1})</USAC_Currency_LabelFull>
+  <USAC_Currency_LabelFull>尸体 x{0}，债券 x{1}</USAC_Currency_LabelFull>
 
     <!-- EN: Bonds x{0} -->
   <USAC_Currency_LabelBondOnly>债券 x{0}</USAC_Currency_LabelBondOnly>
 
     <!-- EN: Lower Bag: {0} -->
-  <USAC_Currency_LabelCorpseBagOnly>距下袋: {0}</USAC_Currency_LabelCorpseBagOnly>
+  <USAC_Currency_LabelCorpseBagOnly>尸体 x{0}</USAC_Currency_LabelCorpseBagOnly>
 
     <!-- EN: Available Until Next Bag: {0} -->
-  <USAC_Currency_UntilNextBag>距下袋可用: {0}</USAC_Currency_UntilNextBag>
+  <USAC_Currency_UntilNextBag>最低单具: ₿{0}</USAC_Currency_UntilNextBag>
 
 
     <!-- Consumable Interaction -->

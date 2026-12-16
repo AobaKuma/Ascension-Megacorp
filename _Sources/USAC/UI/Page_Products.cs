@@ -2,6 +2,7 @@ using UnityEngine;
 using Verse;
 using System.Collections.Generic;
 using System.Globalization;
+using System.Linq;
 using static USAC.InternalUI.PortalUIUtility;
 
 namespace USAC.InternalUI
@@ -11,9 +12,19 @@ namespace USAC.InternalUI
     {
         public string Title => "USAC.UI.Products.Title".Translate();
         private Vector2 scrollPos;
-        private string activeCategory = "MECH";
+        private string activeCategory;
+
+        private static readonly (string id, string labelKey)[] Categories =
+        {
+            ("MECH", "USAC.UI.Products.Tab.Mech"),
+            ("WEAPON", "USAC.UI.Products.Tab.Weapon"),
+            ("AMMO", "USAC.UI.Products.Tab.Ammo"),
+            ("APPAREL", "USAC.UI.Products.Tab.Apparel"),
+            ("SUPPLY", "USAC.UI.Products.Tab.Supply")
+        };
 
         #region 缓存
+        private List<(string id, string labelKey)> visibleCategories;
         private List<USACProductDef> cachedProducts;
         private string lastCategory;
 
@@ -21,7 +32,7 @@ namespace USAC.InternalUI
         {
             if (cachedProducts != null && lastCategory == activeCategory) return;
             cachedProducts = DefDatabase<USACProductDef>.AllDefsListForReading
-                .FindAll(p => p.category == activeCategory);
+                .FindAll(p => p.category == activeCategory && p.VisibleInCatalog);
             lastCategory = activeCategory;
         }
         #endregion
@@ -127,11 +138,14 @@ namespace USAC.InternalUI
 
         private void DrawCategoryTabs(ref float y, float width)
         {
-            float tabW = 100;
-            DrawTab(new Rect(0, y, tabW, 35), "MECH", "USAC.UI.Products.Tab.Mech".Translate());
-            DrawTab(new Rect(tabW + 10, y, tabW, 35), "WEAPON", "USAC.UI.Products.Tab.Weapon".Translate());
-            DrawTab(new Rect((tabW + 10) * 2, y, tabW, 35), "APPAREL", "USAC.UI.Products.Tab.Apparel".Translate());
-            DrawTab(new Rect((tabW + 10) * 3, y, tabW, 35), "SUPPLY", "USAC.UI.Products.Tab.Supply".Translate());
+            // 没有产品的分类不显示
+            visibleCategories ??= Categories.Where(c => DefDatabase<USACProductDef>.AllDefsListForReading
+                .Any(p => p.category == c.id && p.VisibleInCatalog)).ToList();
+            activeCategory ??= visibleCategories.Count > 0 ? visibleCategories[0].id : "";
+
+            const float tabW = 100;
+            for (int i = 0; i < visibleCategories.Count; i++)
+                DrawTab(new Rect((tabW + 10) * i, y, tabW, 35), visibleCategories[i].id, visibleCategories[i].labelKey.Translate());
             y += 50;
         }
 

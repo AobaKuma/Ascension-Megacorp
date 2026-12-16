@@ -13,4 +13,7 @@
   <!-- EN: waiting for resupply. -->
   <USAC_WaitForResupply.reportString>等待整备</USAC_WaitForResupply.reportString>
   
+  <!-- EN: opening TargetA. -->
+  <USAC_OpenCrate.reportString>正在打开TargetA。</USAC_OpenCrate.reportString>
+  
 </LanguageData>

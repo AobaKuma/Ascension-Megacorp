@@ -86,6 +86,7 @@ namespace USAC
             if (debtComp != null && debtComp.GetBondCountNearBeacons(pawn.Map) >= 4)
             {
                 debtComp.ConsumeBondsNearBeacons(pawn.Map, 4);
+                GameComponent_USACReputation.RecordBondSpending(4);
                 comp.ticksToDisappear += 1800000;
                 Messages.Message("USAC.Message.AutoRenewed".Translate(pawn.LabelShort), pawn, MessageTypeDefOf.PositiveEvent);
             }

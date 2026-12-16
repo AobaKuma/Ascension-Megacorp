@@ -7,4 +7,10 @@
   <!-- EN: Coverup failed: Identity exposed -->
   <USAC_Exposure.label>掩蓋失敗:特徵暴露</USAC_Exposure.label>
   
+  <!-- EN: periodic hostility reset -->
+  <USAC_HostilityReset.label>定期關係重置</USAC_HostilityReset.label>
+  
+  <!-- EN: business volume -->
+  <USAC_BusinessVolume.label>商業往來</USAC_BusinessVolume.label>
+  
 </LanguageData>

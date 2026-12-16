@@ -21,6 +21,8 @@ namespace USAC
 
         public override bool AddFleeToil => false;
 
+        public Building_HeavyMiningRig TargetRig => targetRig;
+
         #endregion
 
         #region 构造函数

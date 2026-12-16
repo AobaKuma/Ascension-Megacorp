@@ -2,7 +2,7 @@
 <LanguageData>
   
   <!-- EN: resupplying {0} with {1}. -->
-  <USAC_ResupplyMech.reportString>正在用{1}整備{0}</USAC_ResupplyMech.reportString>
+  <USAC_ResupplyMech.reportString>正在使用{1}整備{0}</USAC_ResupplyMech.reportString>
   
   <!-- EN: using {0} on {1}. -->
   <USAC_UseItemOnTarget.reportString>正在使用 {0} 於 {1}。</USAC_UseItemOnTarget.reportString>
@@ -12,5 +12,8 @@
   
   <!-- EN: waiting for resupply. -->
   <USAC_WaitForResupply.reportString>等待整備</USAC_WaitForResupply.reportString>
+  
+  <!-- EN: opening TargetA. -->
+  <USAC_OpenCrate.reportString>正在打開TargetA。</USAC_OpenCrate.reportString>
   
 </LanguageData>

@@ -114,7 +114,7 @@
 			<li Class="PatchOperationReplace">
 				<xpath>Defs/ThingDef[defName="USAC_Mech_Gonk"]/statBases/ArmorRating_Blunt</xpath>
 				<value>
-					<ArmorRating_Blunt>80</ArmorRating_Blunt>
+					<ArmorRating_Blunt>65</ArmorRating_Blunt>
 				</value>
 			</li>
 			<li Class="PatchOperationReplace">

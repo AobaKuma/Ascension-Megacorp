@@ -8,6 +8,7 @@ namespace USAC
     {
         public static HistoryEventDef USAC_Coverup;
         public static HistoryEventDef USAC_HostilityReset;
+        public static HistoryEventDef USAC_BusinessVolume;
 
         static USAC_HistoryEventDefOf()
         {

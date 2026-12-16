@@ -93,27 +93,13 @@
 
     <USAC_Currency_Label>USAC currency</USAC_Currency_Label>
 
-    <USAC_Currency_LabelFull>Body bag value: {0} (including {1} bonds)</USAC_Currency_LabelFull>
+    <USAC_Currency_LabelFull>Bodies x{0}, bonds x{1}</USAC_Currency_LabelFull>
 
     <USAC_Currency_LabelBondOnly>Bonds x{0}</USAC_Currency_LabelBondOnly>
 
-    <USAC_Currency_LabelCorpseBagOnly>Body bag value: {0}</USAC_Currency_LabelCorpseBagOnly>
+    <USAC_Currency_LabelCorpseBagOnly>Bodies x{0}</USAC_Currency_LabelCorpseBagOnly>
 
-    <USAC_Currency_LabelEmpty>USAC currency</USAC_Currency_LabelEmpty>
-
-    <USAC_Currency_Desc>The total value you can spend with USAC merchants, counting both body bags and credit bonds. USAC traders accept nothing else as payment. Bonds are spent first; body bags are only used once the bonds run out, starting with the least valuable bag.</USAC_Currency_Desc>
-
-    <USAC_Currency_Breakdown>--- Value details ---</USAC_Currency_Breakdown>
-
-    <USAC_Currency_CorpseBagValue>Total body bag value: {0}</USAC_Currency_CorpseBagValue>
-
-    <USAC_Currency_BondValue>Credit bonds: {0} (worth {1})</USAC_Currency_BondValue>
-
-    <USAC_Currency_TotalValue>Total currency: {0}</USAC_Currency_TotalValue>
-
-    <USAC_Currency_SmallestBag>Least valuable body bag: {0}</USAC_Currency_SmallestBag>
-
-    <USAC_Currency_UntilNextBag>Spendable before the next bag is used: {0}</USAC_Currency_UntilNextBag>
+    <USAC_Currency_UntilNextBag>lowest body: ₿{0}</USAC_Currency_UntilNextBag>
 
     <!-- Consumable Interaction -->
     <MessageTargetMustBeMechanoid>The target must be a mechanoid.</MessageTargetMustBeMechanoid>

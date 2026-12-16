@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <USAC_Contract_Supply.label>supply contract</USAC_Contract_Supply.label>
+  <USAC_Contract_Supply.description>A regional depot is running short. Deliver the listed goods before the deadline and USAC pays slightly above market value.</USAC_Contract_Supply.description>
+
+  <USAC_Contract_Supply.questNameRules.rulesStrings>
+    <li>questName->Supply Order</li>
+    <li>questName->Depot Restock</li>
+    <li>questName->Priority Shipment</li>
+  </USAC_Contract_Supply.questNameRules.rulesStrings>
+
+  <USAC_Contract_Supply.questDescriptionRules.rulesStrings>
+    <li>questDescription->A logistics officer of [askerFaction_name] has confirmed your supply contract.\n\nRequirement: [requirement]\n\nPayment is dropped by pod as soon as the goods are collected.</li>
+  </USAC_Contract_Supply.questDescriptionRules.rulesStrings>
+
+  <USAC_Contract_Corpses.label>remains supply contract</USAC_Contract_Corpses.label>
+  <USAC_Contract_Corpses.description>The biomaterials department is accepting fresh human remains. Keep them in body bags or a corpse storage unit; rotten remains are refused.</USAC_Contract_Corpses.description>
+
+  <USAC_Contract_Corpses.questNameRules.rulesStrings>
+    <li>questName->Remains Procurement</li>
+    <li>questName->Biomaterial Order</li>
+    <li>questName->Cold Chain Contract</li>
+  </USAC_Contract_Corpses.questNameRules.rulesStrings>
+
+  <USAC_Contract_Corpses.questDescriptionRules.rulesStrings>
+    <li>questDescription->The biomaterials department of [askerFaction_name] has confirmed your contract. It does not ask where the remains come from.\n\nRequirement: [requirement]\n\nPayment is dropped by pod as soon as the remains are collected.</li>
+  </USAC_Contract_Corpses.questDescriptionRules.rulesStrings>
+
+  <USAC_Contract_Mining.label>mining license</USAC_Contract_Mining.label>
+  <USAC_Contract_Mining.description>Let a heavy mining rig drill a deep deposit you have located with a ground-penetrating scanner. It pollutes its surroundings and attracts raiders; keep it standing until the license ends.</USAC_Contract_Mining.description>
+
+  <USAC_Contract_Mining.questNameRules.rulesStrings>
+    <li>questName->Mining License</li>
+    <li>questName->Deep Drilling Permit</li>
+    <li>questName->Extraction Agreement</li>
+  </USAC_Contract_Mining.questNameRules.rulesStrings>
+
+  <USAC_Contract_Mining.questDescriptionRules.rulesStrings>
+    <li>questDescription->[askerFaction_name] is sending a heavy mining rig to a deep deposit on your land.\n\nRequirement: [requirement]\n\nThe operation will attract attention, and raiders will go straight for the rig. Stray shots from your own people do not count against you. If the rig is destroyed, the contract fails and nothing it mined is left behind.\n\nWhen the license ends, the rig leaves you the following before it departs: [rewardText].</li>
+  </USAC_Contract_Mining.questDescriptionRules.rulesStrings>
+
+  <USAC_Contract_Reconciliation.label>reconciliation contract</USAC_Contract_Reconciliation.label>
+  <USAC_Contract_Reconciliation.description>The company is willing to overlook recent events, for a price. Deliver the listed goods and hostilities end at once.</USAC_Contract_Reconciliation.description>
+
+  <USAC_Contract_Reconciliation.questNameRules.rulesStrings>
+    <li>questName->Reconciliation Contract</li>
+    <li>questName->Goodwill Settlement</li>
+  </USAC_Contract_Reconciliation.questNameRules.rulesStrings>
+
+  <USAC_Contract_Reconciliation.questDescriptionRules.rulesStrings>
+    <li>questDescription->The legal department of [askerFaction_name] has drawn up a settlement. Deliver the goods and your record is cleared.\n\nRequirement: [requirement]\n\nThere is no payment beyond the end of hostilities.</li>
+  </USAC_Contract_Reconciliation.questDescriptionRules.rulesStrings>
+
+</LanguageData>

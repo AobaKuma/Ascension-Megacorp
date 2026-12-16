@@ -131,16 +131,16 @@
   <USAC_Currency_Label>USAC貨幣</USAC_Currency_Label>
 
     <!-- EN: Lower Bag: {0} (Including Bonds x{1}) -->
-  <USAC_Currency_LabelFull>距下袋: {0} (含債券x{1})</USAC_Currency_LabelFull>
+  <USAC_Currency_LabelFull>屍體 x{0}，債券 x{1}</USAC_Currency_LabelFull>
 
     <!-- EN: Bonds x{0} -->
   <USAC_Currency_LabelBondOnly>債券 x{0}</USAC_Currency_LabelBondOnly>
 
     <!-- EN: Lower Bag: {0} -->
-  <USAC_Currency_LabelCorpseBagOnly>距下袋: {0}</USAC_Currency_LabelCorpseBagOnly>
+  <USAC_Currency_LabelCorpseBagOnly>屍體 x{0}</USAC_Currency_LabelCorpseBagOnly>
 
     <!-- EN: Available Until Next Bag: {0} -->
-  <USAC_Currency_UntilNextBag>距下袋可用: {0}</USAC_Currency_UntilNextBag>
+  <USAC_Currency_UntilNextBag>最低單具: ₿{0}</USAC_Currency_UntilNextBag>
 
 
     <!-- Consumable Interaction -->
@@ -195,7 +195,7 @@
   <!-- EN: The emergency siren cuts through reentry. USAC has already written this loss off as acceptable risk.
 
 You are four survivors from different contract chains: debt inheritance, automation layoffs, penal security work, and frontier hazard labor. Supplies are limited, support is gone, and every promise now depends on what you can build and defend on this rimworld. -->
-  <USAC_FourPersonStart_GameStartDialog>重返大氣層的警報聲撕裂艙體，債務管理部門已將此次載具損失核銷為不可抗力風險。\n\n你們四人來自不同的契約鏈：繼承債務者、被自動機兵取代的技工、做過懲戒看守的武裝人員，你們都是簽下整份免責條款的邊疆計畫參與者。補給有限、支援中斷，從現在起，所有承諾都只取決於你們能在這顆邊緣世界上建立並守住什麼。\n\n以及記得維持每個結算週期的信用記錄。</USAC_FourPersonStart_GameStartDialog>
+  <USAC_FourPersonStart_GameStartDialog>重返大氣層的警報聲撕裂艙體，債務管理部門已將此次意外核銷為不可抗力風險，並拒絕提供報險理賠。\n\n你們四人來自不同的契約鏈：繼承債務者、被自動機兵取代的技工、做過懲戒看守的武裝人員，你們都是簽下整份免責條款的邊疆計畫參與者。補給有限、支援中斷，從現在起，所有承諾都只取決於你們能在這顆邊緣世界上建立並守住什麼。\n\n以及記得維持每個結算週期的信用記錄。</USAC_FourPersonStart_GameStartDialog>
 
   <!-- 債務據點預警與襲擊相關 -->
   <USAC_DebtSite_CommercialRaid>USAC 資產保障行動</USAC_DebtSite_CommercialRaid>

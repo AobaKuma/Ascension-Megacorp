@@ -10,6 +10,8 @@ namespace USAC.InternalUI
     {
         public string Title => "USAC.UI.Detail.Title".Translate();
 
+        private readonly ProductOrderPanel orderPanel = new();
+
         public void Draw(Rect rect, Dialog_USACPortal parent)
         {
             // 过渡中获取活跃参数
@@ -133,6 +135,10 @@ namespace USAC.InternalUI
             if (animAlpha >= 1f)
             {
                 DrawEntityPreview(leftSide, product);
+
+                // 预览下方的订购面板
+                if (product.CanOrder)
+                    orderPanel.Draw(new Rect(0, leftSide.yMax + 10, leftPanelWidth, 175), product, parent);
             }
 
             // 右侧规格列表
@@ -194,7 +200,7 @@ namespace USAC.InternalUI
                 // 市场价值
                 float marketValue = orderItemDef.GetStatValueAbstract(StatDefOf.MarketValue);
                 if (marketValue > 0)
-                    DrawRow("USAC.UI.Stat.MarketValue".Translate(), "$" + marketValue.ToString("F0"));
+                    DrawRow("USAC.UI.Stat.MarketValue".Translate(), "$" + marketValue.ToString(marketValue < 10f ? "F2" : "F0"));
 
                 // 最大生命值
                 float maxHp = orderItemDef.GetStatValueAbstract(StatDefOf.MaxHitPoints);

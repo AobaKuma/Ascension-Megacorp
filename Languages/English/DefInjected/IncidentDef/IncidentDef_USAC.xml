@@ -14,9 +14,7 @@ Use the comms console to contact them.</USAC_MechSupplierArrival.letterText>
   <USAC_MiningRaid.label>USAC mining raid</USAC_MiningRaid.label>
   <!-- EN: USAC mining raid -->
   <USAC_MiningRaid.letterLabel>USAC mining raid</USAC_MiningRaid.letterLabel>
-  <!-- EN: USAC has detected valuable deep resources on your map. They are deploying a mining rig with mech escorts to extract them.\n\nDestroy the assault rig and eliminate the escorts to stop the operation. -->
-  <USAC_MiningRaid.letterText>USAC has detected valuable deep resources on your map. They are deploying a mining rig with mech escorts to extract them.
-
-Destroy the assault rig and eliminate the escorts to stop the operation.</USAC_MiningRaid.letterText>
+  <!-- EN: USAC has detected valuable deep resources on your map and is sending an assault mining rig to extract them, with a light mech escort on board.\n\nLeft alone, the rig will fly off once the vein is exhausted. If you attack it or its escort, it will call for reinforcements, which arrive in two waves. Destroying the rig cancels any wave that has not yet landed, and the supply crates on board are yours. -->
+  <USAC_MiningRaid.letterText>USAC has detected valuable deep resources on your map and is sending an assault mining rig to extract them, with a light mech escort on board.\n\nLeft alone, the rig will fly off once the vein is exhausted. If you attack it or its escort, it will call for reinforcements, which arrive in two waves. Destroying the rig cancels any wave that has not yet landed, and the supply crates on board are yours.</USAC_MiningRaid.letterText>
   
 </LanguageData>

@@ -3,8 +3,8 @@
   
   <!-- EN: M939 "Paraman" -->
   <USAC_Mech_Paraman.label>M939 "Paraman"</USAC_Mech_Paraman.label>
-  <!-- EN: A medium mechanized airborne unit built for rapid deployment, trading firepower for mobility. Built on the battle frame chassis. -->
-  <USAC_Mech_Paraman.description>A medium mechanized airborne unit built for rapid deployment, trading firepower for mobility. Built on the battle frame chassis.</USAC_Mech_Paraman.description>
+  <!-- EN: A large humanoid mech, originally fielded on Earth as the unmanned exoskeleton wingman of mechanized exoskeleton airborne formations. As warfare on Earth grew more mechanized, it largely replaced the army's paratroopers after the Third World War, in which they had suffered extremely high attrition, and went on to serve as the main combat mech of the North American front in the next generation of wars. -->
+  <USAC_Mech_Paraman.description>A large humanoid mech, originally fielded on Earth as the unmanned exoskeleton wingman of mechanized exoskeleton airborne formations. As warfare on Earth grew more mechanized, it largely replaced the army's paratroopers after the Third World War, in which they had suffered extremely high attrition, and went on to serve as the main combat mech of the North American front in the next generation of wars.</USAC_Mech_Paraman.description>
   <!-- EN: head -->
   <USAC_Mech_Paraman.tools.head.label>head</USAC_Mech_Paraman.tools.head.label>
   <!-- EN: left fist -->

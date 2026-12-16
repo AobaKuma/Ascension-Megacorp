@@ -12,7 +12,7 @@
   <USAC_MiningRaid.label>突击钻机</USAC_MiningRaid.label>
   <!-- EN: USAC mining raid -->
   <USAC_MiningRaid.letterLabel>轨道突击钻机</USAC_MiningRaid.letterLabel>
-  <!-- EN: USAC has detected valuable deep resources on your map. They are deploying a mining rig with mech escorts to extract them.\n\nDestroy the assault rig and eliminate the escorts to stop the operation. -->
-  <USAC_MiningRaid.letterText>USAC已侦测到你的地图上存在宝贵的深层资源。他们正在部署采矿钻机与机械体护卫队来开采这些资源。\n\n摧毁采矿钻机或消灭护卫队以停止此次行动。</USAC_MiningRaid.letterText>
+  <!-- EN: USAC has detected valuable deep resources on your map and is sending an assault mining rig to extract them, with a light mech escort on board.\n\nLeft alone, the rig will fly off once the vein is exhausted. If you attack it or its escort, it will call for reinforcements, which arrive in two waves. Destroying the rig cancels any wave that has not yet landed, and the supply crates on board are yours. -->
+  <USAC_MiningRaid.letterText>USAC侦测到你的地图上有珍贵的深层资源，派出突击钻机前来开采，机上载有少量机兵护卫。\n\n若置之不理，钻机会在矿脉采尽后自行撤离。一旦攻击钻机或护卫，它就会呼叫增援，增援将分两波抵达。摧毁钻机可取消尚未抵达的增援，机上的物资箱也归你所有。</USAC_MiningRaid.letterText>
   
 </LanguageData>

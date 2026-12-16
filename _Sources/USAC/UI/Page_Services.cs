@@ -216,14 +216,14 @@ namespace USAC.InternalUI
             var debtComp = GameComponent_USACDebt.Instance;
             if (debtComp == null) return;
 
-            if (debtComp.GetBondCountNearBeacons(Find.CurrentMap) < leaseDays)
+            Map map = Find.CurrentMap;
+            int days = leaseDays;
+            if (debtComp.GetBondCountNearBeacons(map) < days)
             {
                 Messages.Message("USAC.Message.InsufficientBondsForLease".Translate(), MessageTypeDefOf.RejectInput);
                 return;
             }
 
-            debtComp.ConsumeBondsNearBeacons(Find.CurrentMap, leaseDays);
-            int ticks = leaseDays * 60000;
             bool auto = leaseAutoRenew;
             parent.Close();
 
@@ -231,14 +231,26 @@ namespace USAC.InternalUI
                 new TargetingParameters { canTargetLocations = true },
                 delegate (LocalTargetInfo target)
                 {
-                    if (target.Cell.InBounds(Find.CurrentMap))
+                    ThingDef incomingDef = DefDatabase<ThingDef>.GetNamed("USAC_MiningRigIncoming");
+                    if (Find.CurrentMap != map || !GenAdj.OccupiedRect(target.Cell, Rot4.North, incomingDef.size).InBounds(map))
                     {
-                        ThingDef incomingDef = DefDatabase<ThingDef>.GetNamed("USAC_MiningRigIncoming");
-                        var skyfaller = (Skyfaller_MiningRigIncoming)ThingMaker.MakeThing(incomingDef);
-                        skyfaller.SetLease(ticks, auto);
-                        skyfaller.SetGuards(null, Faction.OfPlayer);
-                        GenSpawn.Spawn(skyfaller, target.Cell, Find.CurrentMap);
+                        Messages.Message("USAC.Message.LeaseInvalidSpot".Translate(), MessageTypeDefOf.RejectInput, false);
+                        return;
                     }
+
+                    // 选点期间债券可能被取走，确认落点后才检查并扣款
+                    if (debtComp.GetBondCountNearBeacons(map) < days)
+                    {
+                        Messages.Message("USAC.Message.InsufficientBondsForLease".Translate(), MessageTypeDefOf.RejectInput);
+                        return;
+                    }
+                    debtComp.ConsumeBondsNearBeacons(map, days);
+                    GameComponent_USACReputation.RecordBondSpending(days);
+
+                    var skyfaller = (Skyfaller_MiningRigIncoming)ThingMaker.MakeThing(incomingDef);
+                    skyfaller.SetLease(days * GenDate.TicksPerDay, auto);
+                    skyfaller.SetGuards(null, Faction.OfPlayer);
+                    GenSpawn.Spawn(skyfaller, target.Cell, map);
                 },
                 null,
                 null,
@@ -304,6 +316,7 @@ namespace USAC.InternalUI
                         if (debtComp != null && debtComp.GetBondCountNearBeacons(pawn.Map) >= 4)
                         {
                             debtComp.ConsumeBondsNearBeacons(pawn.Map, 4);
+                            GameComponent_USACReputation.RecordBondSpending(4);
                             var disappear = hediff.TryGetComp<HediffComp_Disappears>();
                             if (disappear != null) disappear.ticksToDisappear += 1800000;
                             Messages.Message("USAC.Message.Renewed".Translate(pawn.LabelShort), pawn, MessageTypeDefOf.PositiveEvent);
@@ -335,7 +348,7 @@ namespace USAC.InternalUI
 
                 // 绘制定价标签
                 DrawColoredLabel(new Rect(inner.xMax - 165, inner.yMax - 70, 160, 20),
-                    "₿4 BONDS", ColTextMuted, GameFont.Tiny, TextAnchor.LowerRight);
+                    $"₿{GoodwillPerks.TraderCallCost} BONDS", ColTextMuted, GameFont.Tiny, TextAnchor.LowerRight);
 
                 // 执行按鈕
                 bool blocked = hasPending;
@@ -387,13 +400,15 @@ namespace USAC.InternalUI
             var debtComp = GameComponent_USACDebt.Instance;
             if (debtComp == null) return;
 
-            if (debtComp.GetBondCountNearBeacons(Find.CurrentMap) < 4)
+            int cost = GoodwillPerks.TraderCallCost;
+            if (debtComp.GetBondCountNearBeacons(Find.CurrentMap) < cost)
             {
                 Messages.Message("USAC.Message.InsufficientBonds".Translate(), MessageTypeDefOf.RejectInput);
                 return;
             }
 
-            debtComp.ConsumeBondsNearBeacons(Find.CurrentMap, 4);
+            debtComp.ConsumeBondsNearBeacons(Find.CurrentMap, cost);
+            GameComponent_USACReputation.RecordBondSpending(cost);
             comp.traderArrivalTick = Find.TickManager.TicksGame + 2500;
             comp.traderTargetMapId = Find.CurrentMap.uniqueID;
             Messages.Message("USAC.Message.TraderCalled".Translate(), MessageTypeDefOf.NeutralEvent);

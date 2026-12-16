@@ -32,4 +32,11 @@
     <casualInterruptible>false</casualInterruptible>
   </JobDef>
 
+  <JobDef>
+    <defName>USAC_OpenCrate</defName>
+    <driverClass>USAC.JobDriver_OpenCrate</driverClass>
+    <reportString>opening TargetA.</reportString>
+    <allowOpportunisticPrefix>true</allowOpportunisticPrefix>
+  </JobDef>
+
 </Defs>

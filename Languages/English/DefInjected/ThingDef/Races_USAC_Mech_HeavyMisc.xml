@@ -3,8 +3,8 @@
   
   <!-- EN: XM3 "Gonk" -->
   <USAC_Mech_Gonk.label>XM3 "Gonk"</USAC_Mech_Gonk.label>
-  <!-- EN: A heavy self-propelled artillery mech: tank-grade armor, extreme long-range firepower, and almost no speed at all. Built on the geochelone chassis. -->
-  <USAC_Mech_Gonk.description>A heavy self-propelled artillery mech: tank-grade armor, extreme long-range firepower, and almost no speed at all. Built on the geochelone chassis.</USAC_Mech_Gonk.description>
+  <!-- EN: An anti-infantry support platform used for security operations in occupied cities on the old North American battlefields of Earth, where heavy urbanization met large numbers of mechanized infantry on both sides. It is designed to fight armed ambushers who wear exoskeletons and carry heavy anti-tank weapons in street combat. It is extremely survivable and mounts an experimental laser weapon system with rapid-response capability. -->
+  <USAC_Mech_Gonk.description>An anti-infantry support platform used for security operations in occupied cities on the old North American battlefields of Earth, where heavy urbanization met large numbers of mechanized infantry on both sides. It is designed to fight armed ambushers who wear exoskeletons and carry heavy anti-tank weapons in street combat. It is extremely survivable and mounts an experimental laser weapon system with rapid-response capability.</USAC_Mech_Gonk.description>
   <!-- EN: head -->
   <USAC_Mech_Gonk.tools.head.label>head</USAC_Mech_Gonk.tools.head.label>
   

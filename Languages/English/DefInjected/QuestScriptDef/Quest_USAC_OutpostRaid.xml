@@ -1,5 +1,9 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
+
+  <USAC_OpportunitySite_OutpostRaid.label>outpost clearance</USAC_OpportunitySite_OutpostRaid.label>
+  <USAC_OpportunitySite_OutpostRaid.description>Assault a site that stands in the company's way. Request the assignment to see the target and choose your payment.</USAC_OpportunitySite_OutpostRaid.description>
+
   
   <!-- EN:
     <li>questDescription(usacRelation==neutral)->A junior liaison from [asker_faction_name] has contacted you over an encrypted channel. A hostile outpost belonging to [siteFaction_name] has been identified near your position. Their [siteFaction_pawnsPlural] have been [hostileAction] [asker_faction_name]'s [targetAsset] in the region.\n\n[asker_faction_name] demands that you assault the site and eliminate every hostile there. In return, they will compensate you for the operation. Recon reports that [sitePart0_description].</li>

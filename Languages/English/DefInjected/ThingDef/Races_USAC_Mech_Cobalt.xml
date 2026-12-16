@@ -3,8 +3,8 @@
   
   <!-- EN: M7 "Cobalt" -->
   <USAC_Mech_Cobalt.label>M7 "Cobalt"</USAC_Mech_Cobalt.label>
-  <!-- EN: A medium quadruped cargo mech with an integrated machine gun. Its armor plating shrugs off shotgun fire, it hauls cargo, and it carries a smoke grenade dispenser. -->
-  <USAC_Mech_Cobalt.description>A medium quadruped cargo mech with an integrated machine gun. Its armor plating shrugs off shotgun fire, it hauls cargo, and it carries a smoke grenade dispenser.</USAC_Mech_Cobalt.description>
+  <!-- EN: A medium quadruped mech platform that carries heavy firepower in urban combat, supporting infantry advances and clearing out firing positions. It is usually fitted with an automatic grenade launcher or a high-precision autocannon to knock out fixed positions on the upper floors of buildings. Back on Earth, its shell ignored incendiaries while it suppressed rioters in the streets, and the menace of a machine walking on unmoved while fully ablaze earned it the nickname "hellhound." -->
+  <USAC_Mech_Cobalt.description>A medium quadruped mech platform that carries heavy firepower in urban combat, supporting infantry advances and clearing out firing positions. It is usually fitted with an automatic grenade launcher or a high-precision autocannon to knock out fixed positions on the upper floors of buildings. Back on Earth, its shell ignored incendiaries while it suppressed rioters in the streets, and the menace of a machine walking on unmoved while fully ablaze earned it the nickname "hellhound."</USAC_Mech_Cobalt.description>
   <!-- EN: head -->
   <USAC_Mech_Cobalt.tools.head.label>head</USAC_Mech_Cobalt.tools.head.label>
   

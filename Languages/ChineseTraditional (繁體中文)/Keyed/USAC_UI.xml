@@ -17,6 +17,7 @@
   <USAC.UI.Products.Title>AUTHORIZED_PRODUCT_CATALOG//授權目錄</USAC.UI.Products.Title>
   <USAC.UI.Products.Tab.Mech>機兵訂單</USAC.UI.Products.Tab.Mech>
   <USAC.UI.Products.Tab.Weapon>戰術武器</USAC.UI.Products.Tab.Weapon>
+  <USAC.UI.Products.Tab.Ammo>彈藥</USAC.UI.Products.Tab.Ammo>
   <USAC.UI.Products.Tab.Apparel>戰術裝備</USAC.UI.Products.Tab.Apparel>
   <USAC.UI.Products.Tab.Supply>後勤配給</USAC.UI.Products.Tab.Supply>
   <USAC.UI.Detail.Title>PRODUCT_SPECIFICATION//產品規格</USAC.UI.Detail.Title>
@@ -25,6 +26,10 @@
   <USAC.UI.Stat.Identifier>IDENTIFIER</USAC.UI.Stat.Identifier>
   <USAC.UI.Stat.Category>CATEGORY</USAC.UI.Stat.Category>
   <USAC.UI.Stat.SubType>SUB_TYPE</USAC.UI.Stat.SubType>
+  <USAC.UI.Stat.MarketValue>MARKET_VALUE</USAC.UI.Stat.MarketValue>
+  <USAC.UI.Stat.MaxHitPoints>MAX_HIT_POINTS</USAC.UI.Stat.MaxHitPoints>
+  <USAC.UI.Stat.Flammability>FLAMMABILITY</USAC.UI.Stat.Flammability>
+  <USAC.UI.Stat.DeteriorationRate>DETERIORATION</USAC.UI.Stat.DeteriorationRate>
   <USAC.UI.Stat.MoveSpeed>MOVE_SPEED</USAC.UI.Stat.MoveSpeed>
   <USAC.UI.Stat.ArmorSharp>ARMOR_SHARP</USAC.UI.Stat.ArmorSharp>
   <USAC.UI.Stat.ArmorBlunt>ARMOR_BLUNT</USAC.UI.Stat.ArmorBlunt>
@@ -98,6 +103,8 @@
   <USAC.UI.Nav.Home>戰略概覽</USAC.UI.Nav.Home>
   <USAC.UI.Nav.Assets>資產終端</USAC.UI.Nav.Assets>
   <USAC.UI.Nav.Products>授權目錄</USAC.UI.Nav.Products>
+  <USAC.UI.Nav.Orders>訂單查詢</USAC.UI.Nav.Orders>
+  <USAC.UI.Nav.Contracts>合約</USAC.UI.Nav.Contracts>
   <USAC.UI.Nav.Legal>法律合規</USAC.UI.Nav.Legal>
   <USAC.UI.Nav.Services>企業服務</USAC.UI.Nav.Services>
   <USAC.UI.StatusBar>● TUNNEL_ACTIVE//ENCRYPTION: SECURE</USAC.UI.StatusBar>
@@ -339,11 +346,11 @@
   <USAC.Trade.Currency.Empty>軌道網絡未檢測到在該區域信標範圍內的合法資產</USAC.Trade.Currency.Empty>
 
   <USAC_Currency_Breakdown>資產明細：</USAC_Currency_Breakdown>
-  <USAC_Currency_CorpseBagValue>屍體袋總值：₿{0}</USAC_Currency_CorpseBagValue>
+  <USAC_Currency_CorpseBagValue>屍體總值：₿{0}</USAC_Currency_CorpseBagValue>
   <USAC_Currency_BondValue>信用債券（{0}張）：₿{1}</USAC_Currency_BondValue>
   <USAC_Currency_TotalValue>可用支付額度：₿{0}</USAC_Currency_TotalValue>
-  <USAC_Currency_SmallestBag>最小屍體袋價值：₿{0}</USAC_Currency_SmallestBag>
-  <USAC_Currency_Desc>USAC優先使用屍體袋支付，除非你啟用「優先使用債券支付」選項。注意：USAC不提供找零服務，多餘價值會損失。</USAC_Currency_Desc>
+  <USAC_Currency_SmallestBag>價值最低的屍體：₿{0}</USAC_Currency_SmallestBag>
+  <USAC_Currency_Desc>USAC只接受信標範圍內的屍體袋、倉儲中的屍體，以及信用債券。\n\n預設先扣債券（每張₿1000），不足時再從價值最低的屍體開始扣。關閉「優先使用債券支付」則先扣屍體。\n\n付款以整張債券、整具屍體計算，USAC不找零，超出的價值會損失。\n\n賣出物品的盈餘不會保留，請在成交前用來購買債券。</USAC_Currency_Desc>
   <USAC_Currency_LabelEmpty>USAC貨幣</USAC_Currency_LabelEmpty>
 
   <USAC.UI.Storage.Capacity>容量: {0}/{1}</USAC.UI.Storage.Capacity>
@@ -364,4 +371,108 @@
   <USAC.Trade.CannotLandOnBuilding>無法降落在現有建築上</USAC.Trade.CannotLandOnBuilding>
 
   <USAC.Trade.NotEnoughCurrency>支付失敗：您的信標範圍內沒有足夠的貨幣（屍體袋或債券）來結清此賬單。</USAC.Trade.NotEnoughCurrency>
+
+  <!-- Mining raid -->
+  <USAC.Message.LeaseInvalidSpot>[USAC]鑽機無法降落在該處，未扣除債券。</USAC.Message.LeaseInvalidSpot>
+  <USAC.MiningRaid.ReinforcementsCalled.Label>USAC增援已呼叫</USAC.MiningRaid.ReinforcementsCalled.Label>
+  <USAC.MiningRaid.ReinforcementsCalled.Text>鑽機已向{0}請求增援，第一波將在{1}後抵達。\n\n在此之前摧毀鑽機，增援就會取消。</USAC.MiningRaid.ReinforcementsCalled.Text>
+  <USAC.MiningRaid.ReinforcementsArrived.Label>USAC增援抵達</USAC.MiningRaid.ReinforcementsArrived.Label>
+  <USAC.MiningRaid.ReinforcementsArrived.Text>{0}的增援正在空降，前來保衛鑽機。\n\n摧毀鑽機可取消後續增援，但已落地的機兵仍會繼續戰鬥。</USAC.MiningRaid.ReinforcementsArrived.Text>
+  <USAC.MiningRaid.ReinforcementsCancelled>USAC增援已取消。</USAC.MiningRaid.ReinforcementsCancelled>
+  <USAC.MiningRaid.Cargo>艙內物資箱: {0}</USAC.MiningRaid.Cargo>
+  <USAC.MiningRaid.ReinforcementsIn>增援抵達倒計時: {0}</USAC.MiningRaid.ReinforcementsIn>
+  <USAC.Alert.Reinforcements.Label>USAC增援: {0}</USAC.Alert.Reinforcements.Label>
+  <USAC.Alert.Reinforcements.Explanation>遭到攻擊的USAC鑽機已呼叫增援，將在{0}後抵達。\n\n在此之前摧毀鑽機即可取消增援。</USAC.Alert.Reinforcements.Explanation>
+
+  <!-- Orders -->
+  <USAC.UI.Orders.Title>ORDER_TRACKING//訂單查詢</USAC.UI.Orders.Title>
+  <USAC.UI.Orders.Empty>目前沒有訂單。可在授權目錄的產品頁下單。</USAC.UI.Orders.Empty>
+  <USAC.UI.Orders.ETA>預計送達: {0}</USAC.UI.Orders.ETA>
+  <USAC.UI.Orders.Arriving>等待投放</USAC.UI.Orders.Arriving>
+  <USAC.UI.Orders.Held>已暫停: 與USAC敵對，恢復中立後送達</USAC.UI.Orders.Held>
+  <USAC.UI.Orders.Info>已付 {0} 張債券 | 目的地: {1}</USAC.UI.Orders.Info>
+  <USAC.UI.Orders.Cancel>取消訂單</USAC.UI.Orders.Cancel>
+  <USAC.UI.Orders.CannotCancel>剩餘不足12小時，或與USAC敵對時，無法取消。</USAC.UI.Orders.CannotCancel>
+  <USAC.UI.Orders.CancelConfirm>要取消{0}嗎？\n\n將退還 {1} 張債券（已付 {2} 張）。</USAC.UI.Orders.CancelConfirm>
+  <USAC.UI.Order.Standard>標準規格</USAC.UI.Order.Standard>
+  <USAC.UI.Order.Material>選擇材質</USAC.UI.Order.Material>
+  <USAC.UI.Order.Limit>單筆上限 {0}</USAC.UI.Order.Limit>
+  <USAC.UI.Order.Price>單價 ₿{0}  |  總價 ₿{1}</USAC.UI.Order.Price>
+  <USAC.UI.Order.Bonds>需 {0} 張債券（信標範圍內 {1} 張）  |  交期 {2}</USAC.UI.Order.Bonds>
+  <USAC.UI.Order.Rush>加急</USAC.UI.Order.Rush>
+  <USAC.UI.Order.RushTip>加付25%費用，交期減半。</USAC.UI.Order.RushTip>
+  <USAC.UI.Order.Btn>送出訂單</USAC.UI.Order.Btn>
+  <USAC.UI.Order.Confirm>訂購{0}？\n\n費用: {1} 張債券，現在付清，不找零\n交期: {2}\n\n送達前取消只退還八成債券。</USAC.UI.Order.Confirm>
+  <USAC.Order.Reject.Hostile>與USAC敵對，無法訂購。</USAC.Order.Reject.Hostile>
+  <USAC.Order.Reject.NotHome>只能從殖民地下單。</USAC.Order.Reject.NotHome>
+  <USAC.Order.Reject.Goodwill>需要與USAC的好感達到 {0}。</USAC.Order.Reject.Goodwill>
+  <USAC.Order.Placed>[USAC]訂單已受理: {0}，預計{1}後送達。</USAC.Order.Placed>
+  <USAC.Order.Cancelled>[USAC]訂單已取消: {0}，退還 {1} 張債券。</USAC.Order.Cancelled>
+  <USAC.Order.Held>[USAC]因雙方敵對，訂單暫停交付: {0}。恢復中立後將繼續送達。</USAC.Order.Held>
+  <USAC.Order.Delivered.Label>USAC訂單送達</USAC.Order.Delivered.Label>
+  <USAC.Order.Delivered.Text>你向USAC訂購的貨物正以空投艙送達:\n\n{0}</USAC.Order.Delivered.Text>
+  <USAC.Order.Unavailable.Label>USAC訂單退款</USAC.Order.Unavailable.Label>
+  <USAC.Order.Unavailable.Text>USAC已停產你訂購的貨物:\n\n{0}\n\n已全額退還 {1} 張債券。</USAC.Order.Unavailable.Text>
+
+  <!-- Contracts -->
+  <USAC.UI.Contracts.Title>CONTRACT_BOARD//合約</USAC.UI.Contracts.Title>
+  <USAC.UI.Contracts.Available>可接合約</USAC.UI.Contracts.Available>
+  <USAC.UI.Contracts.Active>進行中的USAC任務</USAC.UI.Contracts.Active>
+  <USAC.UI.Contracts.NoOffers>目前沒有合約，下次更新後再來查看。</USAC.UI.Contracts.NoOffers>
+  <USAC.UI.Contracts.NoActive>沒有進行中的任務。</USAC.UI.Contracts.NoActive>
+  <USAC.UI.Contracts.HostileNote>你與USAC處於敵對狀態，只能承接和解合約。</USAC.UI.Contracts.HostileNote>
+  <USAC.UI.Contracts.NextRefresh>下次更新: {0}</USAC.UI.Contracts.NextRefresh>
+  <USAC.UI.Contracts.Refresh>立即更新（{0} 張債券）</USAC.UI.Contracts.Refresh>
+  <USAC.UI.Contracts.Requirement>要求: {0}</USAC.UI.Contracts.Requirement>
+  <USAC.UI.Contracts.Reward>報酬: {0}</USAC.UI.Contracts.Reward>
+  <USAC.UI.Contracts.Goodwill>好感 {0}</USAC.UI.Contracts.Goodwill>
+  <USAC.UI.Contracts.Accept>接下合約</USAC.UI.Contracts.Accept>
+  <USAC.UI.Contracts.Request>索取任務</USAC.UI.Contracts.Request>
+  <USAC.UI.Contracts.Details>任務詳情</USAC.UI.Contracts.Details>
+  <USAC.UI.Contracts.Deliver>交付</USAC.UI.Contracts.Deliver>
+  <USAC.UI.Contracts.AwaitingAcceptance>待你在任務頁接受</USAC.UI.Contracts.AwaitingAcceptance>
+  <USAC.UI.Contracts.Ongoing>進行中</USAC.UI.Contracts.Ongoing>
+  <USAC.UI.Contracts.Progress>{0}: 貿易信標範圍內 {1} / {2}</USAC.UI.Contracts.Progress>
+  <USAC.Contract.Accepted>[USAC] 已接下合約: {0}</USAC.Contract.Accepted>
+  <USAC.Contract.Unavailable>[USAC] 目前無法開始這份合約。</USAC.Contract.Unavailable>
+  <USAC.Contract.TimeLeft>剩餘時間: {0}</USAC.Contract.TimeLeft>
+  <USAC.Contract.FreshCorpses>新鮮人類遺體</USAC.Contract.FreshCorpses>
+  <USAC.Contract.GoodwillBonus>完成後另外獲得與{1}的 {0} 點好感。</USAC.Contract.GoodwillBonus>
+  <USAC.Contract.Requirement.SeeQuest>詳見任務頁</USAC.Contract.Requirement.SeeQuest>
+  <USAC.Contract.Requirement.Deliver>{1} 天內交付{0}</USAC.Contract.Requirement.Deliver>
+  <USAC.Contract.Requirement.Corpses>{1} 天內交付 {0} 具新鮮人類遺體</USAC.Contract.Requirement.Corpses>
+  <USAC.Contract.Requirement.Mining>保護採礦機 {0} 天</USAC.Contract.Requirement.Mining>
+  <USAC.Contract.Reward.SeeQuest>詳見任務頁</USAC.Contract.Reward.SeeQuest>
+  <USAC.Contract.Reward.Bonds>債券 x{0}</USAC.Contract.Reward.Bonds>
+  <USAC.Contract.Reward.Reconcile>結束敵對</USAC.Contract.Reward.Reconcile>
+  <USAC.Contract.Reward.Mining>所採礦物的 {0}</USAC.Contract.Reward.Mining>
+  <USAC.Contract.Supply.HowTo>將全部物資放在通電的軌道貿易信標範圍內，再到USAC門戶的合約頁按「交付」。</USAC.Contract.Supply.HowTo>
+  <USAC.Contract.Supply.HowToCorpses>將遺體裝入屍體袋或屍體儲存設施，並放在通電的軌道貿易信標範圍內，再到USAC門戶的合約頁按「交付」。腐敗的遺體不計入。</USAC.Contract.Supply.HowToCorpses>
+  <USAC.Contract.Supply.Insufficient>[USAC] 貿易信標範圍內的物資不足。</USAC.Contract.Supply.Insufficient>
+  <USAC.Contract.Mining.Arriving>[USAC] 授權採礦機正在降落。</USAC.Contract.Mining.Arriving>
+  <USAC.Contract.Mining.Attacked>[USAC] {0}正衝著採礦機而來。</USAC.Contract.Mining.Attacked>
+  <USAC.Contract.Failed.Hostile>[USAC] 雙方已轉為敵對，合約作廢: {0}</USAC.Contract.Failed.Hostile>
+  <USAC.Contract.Failed.Deadline>[USAC] 逾期未交付: {0}</USAC.Contract.Failed.Deadline>
+  <USAC.Contract.Failed.Unavailable>[USAC] 要求的物資已不存在: {0}</USAC.Contract.Failed.Unavailable>
+  <USAC.Contract.Failed.RigLost>[USAC] 授權採礦機已損失: {0}</USAC.Contract.Failed.RigLost>
+
+  <!-- Reputation -->
+  <USAC.UI.Reputation.Title>與USAC的關係</USAC.UI.Reputation.Title>
+  <USAC.UI.Reputation.Next>下一個門檻: {0}（還差 {1}）</USAC.UI.Reputation.Next>
+  <USAC.UI.Reputation.Max>已解鎖全部優惠</USAC.UI.Reputation.Max>
+  <USAC.UI.Reputation.Locked>{0}（未解鎖）</USAC.UI.Reputation.Locked>
+  <USAC.UI.Reputation.Perk.Neutral>一般交易、訂購良好與極佳品質</USAC.UI.Reputation.Perk.Neutral>
+  <USAC.UI.Reputation.Perk.Priority>訂購交期縮短25%、合約多一份可選</USAC.UI.Reputation.Perk.Priority>
+  <USAC.UI.Reputation.Perk.Partner>訂購大師級品質、呼叫商船半價</USAC.UI.Reputation.Perk.Partner>
+  <USAC.UI.Reputation.BondPrice>債券買入價: 每張 ₿{0}，好感越高越便宜</USAC.UI.Reputation.BondPrice>
+  <USAC.UI.Reputation.HowTo>如何提升好感</USAC.UI.Reputation.HowTo>
+  <USAC.UI.Reputation.HowTo.Contracts>・完成USAC的合約與任務。</USAC.UI.Reputation.HowTo.Contracts>
+  <USAC.UI.Reputation.HowTo.Business>・向USAC消費: 每 ₿{0} 好感 +1，每季最多 +{1}。目前累積 ₿{2}，本季已得 {3}。</USAC.UI.Reputation.HowTo.Business>
+  <USAC.UI.Reputation.HowTo.Ineffective>贈禮、釋放俘虜等示好行為無效。公司只認合約與營收。</USAC.UI.Reputation.HowTo.Ineffective>
+  <USAC.UI.Reputation.HowTo.Decay>好感高於 50 時會隨時間緩慢下降。</USAC.UI.Reputation.HowTo.Decay>
+  <USAC.UI.Reputation.Recent>近期變動</USAC.UI.Reputation.Recent>
+  <USAC.UI.Reputation.NoRecent>尚無紀錄。</USAC.UI.Reputation.NoRecent>
+  <USAC.UI.Reputation.Ago>{0}前</USAC.UI.Reputation.Ago>
+  <USAC.UI.Reputation.UnknownReason>未註明原因</USAC.UI.Reputation.UnknownReason>
+
 </LanguageData>

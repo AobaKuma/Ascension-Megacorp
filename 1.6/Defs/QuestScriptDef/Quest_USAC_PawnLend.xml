@@ -4,6 +4,8 @@
     <!-- 運輸船起降需要皇權 -->
   <QuestScriptDef MayRequire="ludeon.rimworld.royalty">
     <defName>USAC_PawnLend</defName>
+    <label>labor dispatch</label>
+    <description>Lend colonists to the company for a fixed period. Request the assignment to see how many people are needed and for how long.</description>
     <rootSelectionWeight>1</rootSelectionWeight>
     <expireDaysRange>4~8</expireDaysRange>
     <questNameRules>
@@ -234,6 +236,9 @@
                 <text>$returnLetterText</text>
                 <letterDef>PositiveEvent</letterDef>
               </li>
+              <li Class="USAC.QuestNode_USAC_GoodwillReward">
+                <change>8</change>
+              </li>
               <li Class="QuestNode_End">
                 <outcome>Success</outcome>
               </li>
@@ -257,6 +262,11 @@
 
       </nodes>
     </root>
+    <modExtensions>
+      <li Class="USAC.ModExtension_USACContract">
+        <goodwill>8~8</goodwill>
+      </li>
+    </modExtensions>
   </QuestScriptDef>
 
 </Defs>

@@ -7,7 +7,7 @@ namespace USAC
     public class GameComponent_USACHostilityReset : GameComponent
     {
         private int lastResetTick = -1;
-        private const int TicksPerReset = 60000 * 10;
+        private const int TicksPerReset = 60000 * 30;
 
         public GameComponent_USACHostilityReset(Game game) : base()
         {

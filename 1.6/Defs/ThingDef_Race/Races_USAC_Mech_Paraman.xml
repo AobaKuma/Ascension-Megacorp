@@ -6,11 +6,11 @@
   <ThingDef ParentName="USAC_BaseHumanoidMech">
     <defName>USAC_Mech_Paraman</defName>
     <label>M939 "Paraman"</label>
-    <description>A medium mechanized airborne unit built for rapid deployment, trading firepower for mobility. Built on the battle frame chassis.</description>
+    <description>A large humanoid mech, originally fielded on Earth as the unmanned exoskeleton wingman of mechanized exoskeleton airborne formations. As warfare on Earth grew more mechanized, it largely replaced the army's paratroopers after the Third World War, in which they had suffered extremely high attrition, and went on to serve as the main combat mech of the North American front in the next generation of wars.</description>
     <statBases>
       <MoveSpeed>3.7</MoveSpeed>
-      <ArmorRating_Sharp>0.55</ArmorRating_Sharp>
-      <ArmorRating_Blunt>0.2</ArmorRating_Blunt>
+      <ArmorRating_Sharp>0.85</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.5</ArmorRating_Blunt>
       <ArmorRating_Heat>1.0</ArmorRating_Heat>
       <StaggerDurationFactor>0.35</StaggerDurationFactor>
       <AimingDelayFactor>1.3</AimingDelayFactor>
@@ -21,7 +21,7 @@
     <race>
       <body>USAC_Humanoid_Soldat</body>
       <baseBodySize>1.3</baseBodySize>
-      <baseHealthScale>1.5</baseHealthScale>
+      <baseHealthScale>2.2</baseHealthScale>
       <renderTree>USAC_LargeMech</renderTree>
       <mechWeightClass>Heavy</mechWeightClass>
       <mechEnabledWorkTypes>
@@ -55,7 +55,7 @@
     <defName>USAC_Mech_Paraman</defName>
     <label>M939 Paraman</label>
     <race>USAC_Mech_Paraman</race>
-    <combatPower>160</combatPower>
+    <combatPower>190</combatPower>
     <aiAvoidCover>true</aiAvoidCover>
     <lifeStages>
       <li>

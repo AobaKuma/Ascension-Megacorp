@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<!-- 訂購用彈藥：只列 USAC 武器使用的口徑。名稱與說明留空，沿用彈藥本身的文字 -->
+	<USAC.USACProductDef Name="USAC_ProductAmmoBase" Abstract="True">
+		<category>AMMO</category>
+		<orderable>true</orderable>
+	</USAC.USACProductDef>
+
+	<!-- .277 Fury -->
+	<USAC.USACProductDef ParentName="USAC_ProductAmmoBase">
+		<defName>USAC_Product_Ammo_277Fury_FMJ</defName>
+		<thingDef>Ammo_277Fury_FMJ</thingDef>
+		<subLabel>AMMUNITION // .277 Fury</subLabel>
+		<maxOrderCount>20000</maxOrderCount>
+	</USAC.USACProductDef>
+	<USAC.USACProductDef ParentName="USAC_ProductAmmoBase">
+		<defName>USAC_Product_Ammo_277Fury_AP</defName>
+		<thingDef>Ammo_277Fury_AP</thingDef>
+		<subLabel>AMMUNITION // .277 Fury</subLabel>
+		<maxOrderCount>20000</maxOrderCount>
+	</USAC.USACProductDef>
+	<USAC.USACProductDef ParentName="USAC_ProductAmmoBase">
+		<defName>USAC_Product_Ammo_277Fury_HP</defName>
+		<thingDef>Ammo_277Fury_HP</thingDef>
+		<subLabel>AMMUNITION // .277 Fury</subLabel>
+		<maxOrderCount>20000</maxOrderCount>
+	</USAC.USACProductDef>
+	<USAC.USACProductDef ParentName="USAC_ProductAmmoBase">
+		<defName>USAC_Product_Ammo_277Fury_DU</defName>
+		<thingDef>USAC_Ammo_277Fury_DU</thingDef>
+		<subLabel>AMMUNITION // .277 Fury</subLabel>
+		<maxOrderCount>20000</maxOrderCount>
+	</USAC.USACProductDef>
+
+	<!-- 25x59mm -->
+	<USAC.USACProductDef ParentName="USAC_ProductAmmoBase">
+		<defName>USAC_Product_Ammo_25x59mmGrenade_HE</defName>
+		<thingDef>Ammo_25x59mmGrenade_HE</thingDef>
+		<subLabel>AMMUNITION // 25x59mm</subLabel>
+		<maxOrderCount>5000</maxOrderCount>
+	</USAC.USACProductDef>
+	<USAC.USACProductDef ParentName="USAC_ProductAmmoBase">
+		<defName>USAC_Product_Ammo_25x59mmGrenade_HE_TFuzed</defName>
+		<thingDef>Ammo_25x59mmGrenade_HE_TFuzed</thingDef>
+		<subLabel>AMMUNITION // 25x59mm</subLabel>
+		<maxOrderCount>5000</maxOrderCount>
+	</USAC.USACProductDef>
+	<USAC.USACProductDef ParentName="USAC_ProductAmmoBase">
+		<defName>USAC_Product_Ammo_25x59mmGrenade_HEDP</defName>
+		<thingDef>Ammo_25x59mmGrenade_HEDP</thingDef>
+		<subLabel>AMMUNITION // 25x59mm</subLabel>
+		<maxOrderCount>5000</maxOrderCount>
+	</USAC.USACProductDef>
+	<USAC.USACProductDef ParentName="USAC_ProductAmmoBase">
+		<defName>USAC_Product_Ammo_25x59mmGrenade_EMP</defName>
+		<thingDef>Ammo_25x59mmGrenade_EMP</thingDef>
+		<subLabel>AMMUNITION // 25x59mm</subLabel>
+		<maxOrderCount>5000</maxOrderCount>
+	</USAC.USACProductDef>
+	<USAC.USACProductDef ParentName="USAC_ProductAmmoBase">
+		<defName>USAC_Product_Ammo_25x59mmGrenade_Smoke</defName>
+		<thingDef>Ammo_25x59mmGrenade_Smoke</thingDef>
+		<subLabel>AMMUNITION // 25x59mm</subLabel>
+		<maxOrderCount>5000</maxOrderCount>
+	</USAC.USACProductDef>
+
+	<!-- 20x102mm NATO -->
+	<USAC.USACProductDef ParentName="USAC_ProductAmmoBase">
+		<defName>USAC_Product_Ammo_20x102mmNATO_AP</defName>
+		<thingDef>Ammo_20x102mmNATO_AP</thingDef>
+		<subLabel>AMMUNITION // 20x102mm NATO</subLabel>
+		<maxOrderCount>5000</maxOrderCount>
+	</USAC.USACProductDef>
+	<USAC.USACProductDef ParentName="USAC_ProductAmmoBase">
+		<defName>USAC_Product_Ammo_20x102mmNATO_Incendiary</defName>
+		<thingDef>Ammo_20x102mmNATO_Incendiary</thingDef>
+		<subLabel>AMMUNITION // 20x102mm NATO</subLabel>
+		<maxOrderCount>5000</maxOrderCount>
+	</USAC.USACProductDef>
+	<USAC.USACProductDef ParentName="USAC_ProductAmmoBase">
+		<defName>USAC_Product_Ammo_20x102mmNATO_HE</defName>
+		<thingDef>Ammo_20x102mmNATO_HE</thingDef>
+		<subLabel>AMMUNITION // 20x102mm NATO</subLabel>
+		<maxOrderCount>5000</maxOrderCount>
+	</USAC.USACProductDef>
+	<USAC.USACProductDef ParentName="USAC_ProductAmmoBase">
+		<defName>USAC_Product_Ammo_20x102mmNATO_DU</defName>
+		<thingDef>USAC_Ammo_20x102mmNATO_DU</thingDef>
+		<subLabel>AMMUNITION // 20x102mm NATO</subLabel>
+		<maxOrderCount>5000</maxOrderCount>
+	</USAC.USACProductDef>
+
+	<!-- 35x228mm NATO -->
+	<USAC.USACProductDef ParentName="USAC_ProductAmmoBase">
+		<defName>USAC_Product_Ammo_35x228mmNATO_AP</defName>
+		<thingDef>Ammo_35x228mmNATO_AP</thingDef>
+		<subLabel>AMMUNITION // 35x228mm NATO</subLabel>
+		<maxOrderCount>2000</maxOrderCount>
+	</USAC.USACProductDef>
+	<USAC.USACProductDef ParentName="USAC_ProductAmmoBase">
+		<defName>USAC_Product_Ammo_35x228mmNATO_Incendiary</defName>
+		<thingDef>Ammo_35x228mmNATO_Incendiary</thingDef>
+		<subLabel>AMMUNITION // 35x228mm NATO</subLabel>
+		<maxOrderCount>2000</maxOrderCount>
+	</USAC.USACProductDef>
+	<USAC.USACProductDef ParentName="USAC_ProductAmmoBase">
+		<defName>USAC_Product_Ammo_35x228mmNATO_HE</defName>
+		<thingDef>Ammo_35x228mmNATO_HE</thingDef>
+		<subLabel>AMMUNITION // 35x228mm NATO</subLabel>
+		<maxOrderCount>2000</maxOrderCount>
+	</USAC.USACProductDef>
+	<USAC.USACProductDef ParentName="USAC_ProductAmmoBase">
+		<defName>USAC_Product_Ammo_35x228mmNATO_DU</defName>
+		<thingDef>USAC_Ammo_35x228mmNATO_DU</thingDef>
+		<subLabel>AMMUNITION // 35x228mm NATO</subLabel>
+		<maxOrderCount>2000</maxOrderCount>
+	</USAC.USACProductDef>
+
+	<!-- 105x607mmR -->
+	<USAC.USACProductDef ParentName="USAC_ProductAmmoBase">
+		<defName>USAC_Product_Ammo_105x607mmRShell_HEAT</defName>
+		<thingDef>Ammo_105x607mmRShell_HEAT</thingDef>
+		<subLabel>AMMUNITION // 105x607mmR</subLabel>
+		<maxOrderCount>200</maxOrderCount>
+	</USAC.USACProductDef>
+	<USAC.USACProductDef ParentName="USAC_ProductAmmoBase">
+		<defName>USAC_Product_Ammo_105x607mmRShell_HE</defName>
+		<thingDef>Ammo_105x607mmRShell_HE</thingDef>
+		<subLabel>AMMUNITION // 105x607mmR</subLabel>
+		<maxOrderCount>200</maxOrderCount>
+	</USAC.USACProductDef>
+</Defs>

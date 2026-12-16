@@ -13,6 +13,7 @@
     </costList>
     <tradeTags>
       <li>USAC_Armor</li>
+      <li>USAC_Exosuit</li>
     </tradeTags>
     <graphicData>
       <texPath>Things/Apparel/HardimanSuit/Icon</texPath>

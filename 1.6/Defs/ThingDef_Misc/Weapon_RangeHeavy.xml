@@ -85,9 +85,11 @@
     <projectile>
       <speed>80</speed>
       <damageDef>Bomb</damageDef>
-      <damageAmountBase>55</damageAmountBase>
-      <armorPenetrationBase>0</armorPenetrationBase>
-      <stoppingPower>1.5</stoppingPower>
+      <damageAmountBase>150</damageAmountBase>
+      <armorPenetrationBase>1.0</armorPenetrationBase>
+      <explosionRadius>1.5</explosionRadius>
+      <applyDamageToExplosionCellsNeighbors>true</applyDamageToExplosionCellsNeighbors>
+      <stoppingPower>2.5</stoppingPower>
       <ai_IsIncendiary>false</ai_IsIncendiary>
       <soundExplode>Explosion_Rocket</soundExplode>
       <shadowSize>0.6</shadowSize>
@@ -95,11 +97,11 @@
     <modExtensions>
       <li Class="Fortified.ExplosiveExtension">
         <damage>Bullet</damage>
-        <damageAmount>60</damageAmount>
-        <armorPen>0</armorPen>
+        <damageAmount>20</damageAmount>
+        <armorPen>0.15</armorPen>
         <preExplosionOffset>2</preExplosionOffset>
-        <range>10</range>
-        <swayAngle>120</swayAngle>
+        <range>7</range>
+        <swayAngle>60</swayAngle>
         <doVisualEffects>false</doVisualEffects>
         <effecterDef>USAC_ConeExplosion</effecterDef>
       </li>
@@ -196,6 +198,7 @@
     </weaponTags>
     <tradeTags>
       <li>USAC_WeaponRanged</li>
+      <li>USAC_WeaponHeavy</li>
     </tradeTags>
     <graphicData>
       <graphicClass>Graphic_Single</graphicClass>
@@ -466,11 +469,15 @@
         <hasStandardCommand>true</hasStandardCommand>
         <defaultProjectile>USAC_Bullet_TorchwoodRound</defaultProjectile>
         <warmupTime>2</warmupTime>
-        <forcedMissRadius>3</forcedMissRadius>
+        <minRange>6.9</minRange>
         <range>46.9</range>
         <soundCast>USAC_105mmRR_Shot</soundCast>
         <soundCastTail>GunTail_Heavy</soundCastTail>
-        <muzzleFlashScale>14</muzzleFlashScale>
+        <muzzleFlashScale>25</muzzleFlashScale>
+        <targetParams>
+          <canTargetLocations>true</canTargetLocations>
+        </targetParams>
+        <ai_AvoidFriendlyFireRadius>5</ai_AvoidFriendlyFireRadius>
       </li>
     </verbs>
     <weaponTags>

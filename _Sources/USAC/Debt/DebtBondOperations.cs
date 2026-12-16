@@ -1,4 +1,5 @@
 using System;
+using System.Collections.Generic;
 using RimWorld;
 using Verse;
 
@@ -13,16 +14,8 @@ namespace USAC
         {
             if (map == null) return 0;
             int count = 0;
-            var buildings = map.listerBuildings.allBuildingsColonist;
-            for (int i = 0; i < buildings.Count; i++)
-            {
-                if (buildings[i] is not Building_OrbitalTradeBeacon beacon) continue;
-                foreach (IntVec3 c in beacon.TradeableCells)
-                {
-                    var bond = c.GetFirstThing(map, USAC_DefOf.USAC_Bond);
-                    if (bond != null) count += bond.stackCount;
-                }
-            }
+            foreach (Thing bond in BondsNearPoweredBeacons(map))
+                count += bond.stackCount;
             return count;
         }
 
@@ -30,20 +23,28 @@ namespace USAC
         public static void ConsumeBondsNearBeacons(Map map, int count)
         {
             int remaining = count;
-            var buildings = map.listerBuildings.allBuildingsColonist;
-            for (int i = 0; i < buildings.Count; i++)
+            foreach (Thing bond in BondsNearPoweredBeacons(map))
             {
-                if (buildings[i] is not Building_OrbitalTradeBeacon beacon) continue;
+                if (remaining <= 0) return;
+                int take = Math.Min(remaining, bond.stackCount);
+                bond.SplitOff(take).Destroy();
+                remaining -= take;
+            }
+        }
+
+        // 与交易界面一致：只算通电信标，重叠范围不重复
+        private static HashSet<Thing> BondsNearPoweredBeacons(Map map)
+        {
+            var bonds = new HashSet<Thing>();
+            foreach (var beacon in Building_OrbitalTradeBeacon.AllPowered(map))
+            {
                 foreach (IntVec3 c in beacon.TradeableCells)
                 {
                     var bond = c.GetFirstThing(map, USAC_DefOf.USAC_Bond);
-                    if (bond == null) continue;
-                    int take = Math.Min(remaining, bond.stackCount);
-                    bond.SplitOff(take).Destroy();
-                    remaining -= take;
-                    if (remaining <= 0) return;
+                    if (bond != null) bonds.Add(bond);
                 }
             }
+            return bonds;
         }
 
         // 获取地图上所有债券数量

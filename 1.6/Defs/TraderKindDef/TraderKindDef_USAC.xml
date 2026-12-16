@@ -15,6 +15,11 @@
                 <useCorpseBagCurrency>true</useCorpseBagCurrency>
                 <corpseBagDefName>USAC_CorpseBag</corpseBagDefName>
             </li>
+            <li Class="USAC.ModExtension_USACStockQuality">
+                <standardQuality>Good</standardQuality>
+                <premiumQuality>Excellent</premiumQuality>
+                <premiumChance>0.15</premiumChance>
+            </li>
         </modExtensions>
         <stockGenerators>
             <!-- 出售：机兵订单 -->
@@ -96,19 +101,43 @@
                 <thingDef>Neutroamine</thingDef>
             </li>
 
-            <li Class="StockGenerator_MarketValue">
-                <tradeTag>USAC_Armor</tradeTag>
-                <countRange>7~12</countRange>
-            </li>
-
-            <li Class="StockGenerator_MarketValue">
-                <tradeTag>USAC_Ammunition</tradeTag>
-                <countRange>1000~3000</countRange>
-            </li>
-
-            <li Class="StockGenerator_MarketValue">
+            <!-- 出售：步兵武器 -->
+            <li Class="USAC.StockGenerator_USACGear">
                 <tradeTag>USAC_WeaponRanged</tradeTag>
-                <countRange>5~10</countRange>
+                <excludeTag>USAC_WeaponHeavy</excludeTag>
+                <kindCountRange>4~6</kindCountRange>
+                <countRange>4~10</countRange>
+            </li>
+            <!-- 出售：重型武器 -->
+            <li Class="USAC.StockGenerator_USACGear">
+                <tradeTag>USAC_WeaponRanged</tradeTag>
+                <onlyTag>USAC_WeaponHeavy</onlyTag>
+                <kindCountRange>1~3</kindCountRange>
+                <countRange>1~2</countRange>
+            </li>
+            <!-- 出售：头盔与携行具 -->
+            <li Class="USAC.StockGenerator_USACGear">
+                <tradeTag>USAC_Armor</tradeTag>
+                <excludeTag>USAC_Exosuit</excludeTag>
+                <allowedStuffs>
+                    <li>Steel</li>
+                    <li>Plasteel</li>
+                </allowedStuffs>
+                <kindCountRange>3~4</kindCountRange>
+                <countRange>4~8</countRange>
+            </li>
+            <!-- 出售：外骨骼 -->
+            <li Class="USAC.StockGenerator_USACGear">
+                <tradeTag>USAC_Armor</tradeTag>
+                <onlyTag>USAC_Exosuit</onlyTag>
+                <kindCountRange>1</kindCountRange>
+                <countRange>1~3</countRange>
+            </li>
+            <!-- 出售：贫铀弹药（仅 CE） -->
+            <li Class="USAC.StockGenerator_USACGear">
+                <tradeTag>USAC_Ammunition</tradeTag>
+                <kindCountRange>3~5</kindCountRange>
+                <countRange>500~2000</countRange>
             </li>
 
             <!-- 出售：信用债券 -->
@@ -176,6 +205,11 @@
             <li Class="USAC.ModExtension_CorpseBagTrader">
                 <useCorpseBagCurrency>true</useCorpseBagCurrency>
                 <corpseBagDefName>USAC_CorpseBag</corpseBagDefName>
+            </li>
+            <li Class="USAC.ModExtension_USACStockQuality">
+                <standardQuality>Good</standardQuality>
+                <premiumQuality>Excellent</premiumQuality>
+                <premiumChance>0.15</premiumChance>
             </li>
         </modExtensions>
         <stockGenerators>
@@ -254,17 +288,43 @@
                 <tradeTag>USAC_Consumable</tradeTag>
                 <countRange>7~12</countRange>
             </li>
-            <li Class="StockGenerator_MarketValue">
-                <tradeTag>USAC_Armor</tradeTag>
-                <countRange>7~12</countRange>
-            </li>
-            <li Class="StockGenerator_MarketValue">
+            <!-- 出售：步兵武器 -->
+            <li Class="USAC.StockGenerator_USACGear">
                 <tradeTag>USAC_WeaponRanged</tradeTag>
-                <countRange>5~10</countRange>
+                <excludeTag>USAC_WeaponHeavy</excludeTag>
+                <kindCountRange>2~4</kindCountRange>
+                <countRange>2~5</countRange>
             </li>
-            <li Class="StockGenerator_MarketValue">
+            <!-- 出售：重型武器 -->
+            <li Class="USAC.StockGenerator_USACGear">
+                <tradeTag>USAC_WeaponRanged</tradeTag>
+                <onlyTag>USAC_WeaponHeavy</onlyTag>
+                <kindCountRange>1~2</kindCountRange>
+                <countRange>1</countRange>
+            </li>
+            <!-- 出售：头盔与携行具 -->
+            <li Class="USAC.StockGenerator_USACGear">
+                <tradeTag>USAC_Armor</tradeTag>
+                <excludeTag>USAC_Exosuit</excludeTag>
+                <allowedStuffs>
+                    <li>Steel</li>
+                    <li>Plasteel</li>
+                </allowedStuffs>
+                <kindCountRange>2~3</kindCountRange>
+                <countRange>2~4</countRange>
+            </li>
+            <!-- 出售：外骨骼 -->
+            <li Class="USAC.StockGenerator_USACGear">
+                <tradeTag>USAC_Armor</tradeTag>
+                <onlyTag>USAC_Exosuit</onlyTag>
+                <kindCountRange>1</kindCountRange>
+                <countRange>1~2</countRange>
+            </li>
+            <!-- 出售：贫铀弹药（仅 CE） -->
+            <li Class="USAC.StockGenerator_USACGear">
                 <tradeTag>USAC_Ammunition</tradeTag>
-                <countRange>1000~3000</countRange>
+                <kindCountRange>2~3</kindCountRange>
+                <countRange>300~1000</countRange>
             </li>
 
             <!-- 出售：信用债券 -->

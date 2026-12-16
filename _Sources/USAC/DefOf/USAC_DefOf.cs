@@ -32,6 +32,12 @@ namespace USAC
 
         public static JobDef USAC_WaitDetonate;
 
+        // 引用打开物资箱作业定义
+        public static JobDef USAC_OpenCrate;
+
+        // 引用重型采矿机定义
+        public static ThingDef USAC_HeavyMiningRig;
+
         // 引用机兵整备作业定义
         public static JobDef USAC_ResupplyMech;
 

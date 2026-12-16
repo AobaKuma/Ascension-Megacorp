@@ -33,10 +33,90 @@ Use the comms console to contact them.</letterText>
         <minThreatPoints>300</minThreatPoints>
         <requireColonistsPresent>true</requireColonistsPresent>
         <letterLabel>USAC mining raid</letterLabel>
-        <letterText>USAC has detected valuable deep resources on your map. They are deploying a mining rig with mech escorts to extract them.
+        <letterText>USAC has detected valuable deep resources on your map and is sending an assault mining rig to extract them, with a light mech escort on board.
 
-Destroy the assault rig and eliminate the escorts to stop the operation.</letterText>
+Left alone, the rig will fly off once the vein is exhausted. If you attack it or its escort, it will call for reinforcements, which arrive in two waves. Destroying the rig cancels any wave that has not yet landed, and the supply crates on board are yours.</letterText>
         <letterDef>ThreatBig</letterDef>
+        <modExtensions>
+            <li Class="USAC.ModExtension_MiningRaid">
+                <!-- 初始護衛：襲擊點數 × 0.2，限制在 160~800 -->
+                <guardPointsFactor>0.2</guardPointsFactor>
+                <guardPointsRange>160~800</guardPointsRange>
+                <guardOptions>
+                    <USAC_Mech_Rocky>10</USAC_Mech_Rocky>
+                    <USAC_Mech_Cobalt>6</USAC_Mech_Cobalt>
+                    <USAC_Mech_Paraman>3</USAC_Mech_Paraman>
+                </guardOptions>
+                <!-- 玩家首次攻擊後開始倒數，第二波從第一波到達時起算 -->
+                <reinforcements>
+                    <li>
+                        <delayTicks>5000</delayTicks>
+                        <pointsFactor>0.25</pointsFactor>
+                        <options>
+                            <USAC_Mech_Rocky>10</USAC_Mech_Rocky>
+                            <USAC_Mech_Cobalt>6</USAC_Mech_Cobalt>
+                            <USAC_Mech_Paraman>6</USAC_Mech_Paraman>
+                        </options>
+                    </li>
+                    <li>
+                        <delayTicks>7500</delayTicks>
+                        <pointsFactor>0.25</pointsFactor>
+                        <options>
+                            <USAC_Mech_Rocky>10</USAC_Mech_Rocky>
+                            <USAC_Mech_Cobalt>6</USAC_Mech_Cobalt>
+                            <USAC_Mech_Paraman>6</USAC_Mech_Paraman>
+                            <USAC_Mech_Gonk>2</USAC_Mech_Gonk>
+                            <USAC_Mech_Omaha>2</USAC_Mech_Omaha>
+                        </options>
+                    </li>
+                </reinforcements>
+                <!-- 艙內貨箱，摧毀採礦機時彈出 -->
+                <cargo>
+                    <li>
+                        <minPoints>0</minPoints>
+                        <crates>
+                            <USAC_Crate_Medium>1</USAC_Crate_Medium>
+                        </crates>
+                    </li>
+                    <li>
+                        <minPoints>1500</minPoints>
+                        <crates>
+                            <USAC_Crate_Large>1</USAC_Crate_Large>
+                            <USAC_Crate_Medium>1</USAC_Crate_Medium>
+                        </crates>
+                    </li>
+                    <li>
+                        <minPoints>4000</minPoints>
+                        <crates>
+                            <USAC_Crate_Large>2</USAC_Crate_Large>
+                            <USAC_Crate_Medium>1</USAC_Crate_Medium>
+                            <USAC_Crate_Small>1</USAC_Crate_Small>
+                        </crates>
+                    </li>
+                </cargo>
+                <!-- 敵對採礦機被摧毀時的額外掉落，租賃的採礦機沒有，避免拆解套利 -->
+                <hostileLeavings>
+                    <Plasteel>75</Plasteel>
+                    <ComponentIndustrial>10</ComponentIndustrial>
+                    <ComponentSpacer>4</ComponentSpacer>
+                </hostileLeavings>
+                <!-- 好感換箱：襲擊點數 × 好感比例 ÷ pointsPerCrate，數值對應改動前的平均箱數 -->
+                <goodwillCrates>
+                    <li>
+                        <crate>USAC_Crate_Large</crate>
+                        <pointsPerCrate>1800</pointsPerCrate>
+                    </li>
+                    <li>
+                        <crate>USAC_Crate_Medium</crate>
+                        <pointsPerCrate>1600</pointsPerCrate>
+                    </li>
+                    <li>
+                        <crate>USAC_Crate_Small</crate>
+                        <pointsPerCrate>1350</pointsPerCrate>
+                    </li>
+                </goodwillCrates>
+            </li>
+        </modExtensions>
     </IncidentDef>
 
     <!-- <IncidentDef ParentName="GiveQuestBase">

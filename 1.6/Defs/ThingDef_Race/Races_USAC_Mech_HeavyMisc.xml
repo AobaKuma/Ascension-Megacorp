@@ -4,11 +4,11 @@
   <ThingDef ParentName="USAC_BaseQuadMech">
     <defName>USAC_Mech_Gonk</defName>
     <label>XM3 "Gonk"</label>
-    <description>A heavy self-propelled artillery mech: tank-grade armor, extreme long-range firepower, and almost no speed at all. Built on the geochelone chassis.</description>
+    <description>An anti-infantry support platform used for security operations in occupied cities on the old North American battlefields of Earth, where heavy urbanization met large numbers of mechanized infantry on both sides. It is designed to fight armed ambushers who wear exoskeletons and carry heavy anti-tank weapons in street combat. It is extremely survivable and mounts an experimental laser weapon system with rapid-response capability.</description>
     <statBases>
       <MoveSpeed>2.5</MoveSpeed>
-      <ArmorRating_Sharp>1.5</ArmorRating_Sharp>
-      <ArmorRating_Blunt>1.3</ArmorRating_Blunt>
+      <ArmorRating_Sharp>0.95</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.7</ArmorRating_Blunt>
       <ArmorRating_Heat>1.2</ArmorRating_Heat>
       <StaggerDurationFactor>0</StaggerDurationFactor>
       <MechEnergyUsageFactor MayRequire="Ludeon.Rimworld.Biotech">0.5</MechEnergyUsageFactor>
@@ -69,7 +69,7 @@
     <defName>USAC_Mech_Gonk</defName>
     <label>XM3 Gonk</label>
     <race>USAC_Mech_Gonk</race>
-    <combatPower>420</combatPower>
+    <combatPower>340</combatPower>
     <aiAvoidCover>true</aiAvoidCover>
     <lifeStages>
       <li>
@@ -104,8 +104,8 @@
     <description>An amphibious assault mech equally at home on land and in water, providing close and mid-range fire support for USAC operations. Built on the Krepost heavy walker chassis.</description>
     <statBases>
       <MoveSpeed>2.7</MoveSpeed>
-      <ArmorRating_Sharp>1.0</ArmorRating_Sharp>
-      <ArmorRating_Blunt>0.4</ArmorRating_Blunt>
+      <ArmorRating_Sharp>1.1</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.7</ArmorRating_Blunt>
       <ArmorRating_Heat>1.5</ArmorRating_Heat>
       <StaggerDurationFactor>0</StaggerDurationFactor>
       <BandwidthCost MayRequire="Ludeon.Rimworld.Biotech">10</BandwidthCost>
@@ -115,7 +115,7 @@
       <body>USAC_Bipedal</body>
       <renderTree>USAC_LargeMech</renderTree>
       <baseBodySize>3.0</baseBodySize>
-      <baseHealthScale>5.0</baseHealthScale>
+      <baseHealthScale>5.5</baseHealthScale>
       <mechWeightClass>UltraHeavy</mechWeightClass>
     </race>
     <tools Inherit="False">
@@ -136,6 +136,14 @@
         </capacities>
         <power>60</power>
         <cooldownTime>5</cooldownTime>
+        <surpriseAttack>
+          <extraMeleeDamages>
+            <li>
+              <def>Stun</def>
+              <amount>14</amount>
+            </li>
+          </extraMeleeDamages>
+        </surpriseAttack>
         <linkedBodyPartsGroup>USAC_LeftMechanicalLeg</linkedBodyPartsGroup>
       </li>
       <li>
@@ -145,6 +153,14 @@
         </capacities>
         <power>60</power>
         <cooldownTime>5</cooldownTime>
+        <surpriseAttack>
+          <extraMeleeDamages>
+            <li>
+              <def>Stun</def>
+              <amount>14</amount>
+            </li>
+          </extraMeleeDamages>
+        </surpriseAttack>
         <linkedBodyPartsGroup>USAC_RightMechanicalLeg</linkedBodyPartsGroup>
       </li>
     </tools>
@@ -199,7 +215,7 @@
     <defName>USAC_Mech_Omaha</defName>
     <label>M110 Omaha</label>
     <race>USAC_Mech_Omaha</race>
-    <combatPower>500</combatPower>
+    <combatPower>550</combatPower>
     <aiAvoidCover>true</aiAvoidCover>
     <maxPerGroup>5</maxPerGroup>
     <lifeStages>

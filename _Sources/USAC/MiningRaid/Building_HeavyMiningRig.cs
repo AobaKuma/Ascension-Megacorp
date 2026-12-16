@@ -51,6 +51,9 @@ namespace USAC
         // 开启自动续费
         public bool autoRenew;
 
+        // 采矿授权合约的机体，攻击不影响好感，损毁时不掉落矿物
+        public bool underContract;
+
         // 矿物有效性缓存
         private static Dictionary<ThingDef, bool> validYieldCache = new Dictionary<ThingDef, bool>();
         #endregion
@@ -62,6 +65,9 @@ namespace USAC
 
         // 单次产出所需工作量
         private const float WorkPerPortion = 10000f;
+
+        // 单次产出相对原版深钻的份量倍数
+        private const int PortionMultiplier = 2;
 
         // 每帧执行工作量常数
         private const float WorkPerTick = 2.44f;
@@ -147,10 +153,28 @@ namespace USAC
 
         public override void PreApplyDamage(ref DamageInfo dinfo, out bool absorbed)
         {
-            base.PreApplyDamage(ref dinfo, out absorbed);
+            bool exempt = underContract && Faction != null && !Faction.HostileTo(Faction.OfPlayer);
 
+            // 护卫时的误伤不计，须早于基类的好感结算
+            if (exempt && dinfo.Instigator?.Faction == Faction.OfPlayer)
+            {
+                absorbed = true;
+                return;
+            }
+
+            base.PreApplyDamage(ref dinfo, out absorbed);
+            if (exempt) return;
+
+            ApplyAttackRelations(dinfo);
+
+            // 关系结算后才判断敌对
+            if (dinfo.Instigator?.Faction == Faction.OfPlayer) Notify_AttackedByPlayer();
+        }
+
+        private void ApplyAttackRelations(DamageInfo dinfo)
+        {
             Faction attackerFaction = dinfo.Instigator?.Faction;
-            if (attackerFaction == null || Faction == null) return;
+            if (attackerFaction == null || Faction == null || attackerFaction == Faction) return;
 
             // 执行玩家攻击敌对逻辑
             if (attackerFaction == Faction.OfPlayer && !Faction.HostileTo(Faction.OfPlayer))
@@ -159,7 +183,7 @@ namespace USAC
                     canSendMessage: true, canSendHostilityLetter: true, HistoryEventDefOf.AttackedBuilding, this);
             }
             // 执行三方攻击关系扣除
-            else if (attackerFaction != Faction.OfPlayer && attackerFaction != Faction)
+            else if (attackerFaction != Faction.OfPlayer)
             {
                 int goodwillChange = -5;
                 Faction.TryAffectGoodwillWith(Faction.OfPlayer, goodwillChange,
@@ -173,6 +197,8 @@ namespace USAC
             base.Tick();
 
             if (!Spawned) return;
+
+            RaidTick();
 
             // 撤离倒计时检测
             if (extractionCountdown > 0)
@@ -233,10 +259,12 @@ namespace USAC
             Scribe_Values.Look(ref currentMiningCell, "currentMiningCell", IntVec3.Invalid);
             Scribe_Values.Look(ref leaseTicksLeft, "leaseTicksLeft", -1);
             Scribe_Values.Look(ref autoRenew, "autoRenew", false);
+            Scribe_Values.Look(ref underContract, "underContract", false);
             Scribe_Values.Look(ref nextDustEffectTick, "nextDustEffectTick", 0);
             Scribe_Collections.Look(ref storedMinerals, "storedMinerals", LookMode.Def, LookMode.Value);
             Scribe_Deep.Look(ref innerContainer, "innerContainer", this);
             Scribe_References.Look(ref guardLord, "guardLord");
+            ExposeRaidData();
 
             if (storedMinerals == null)
                 storedMinerals = new Dictionary<ThingDef, int>();
@@ -246,11 +274,17 @@ namespace USAC
 
         public override void Destroy(DestroyMode mode)
         {
+            Map map = Map;
+            IntVec3 pos = Position;
+            MiningRaidCargo cargo = null;
+
             // 执行销毁遗留物掉落
             if (mode == DestroyMode.KillFinalize || mode == DestroyMode.Deconstruct)
             {
-                EjectStoredMinerals();
+                if (!underContract) EjectStoredMinerals();
                 EjectAllContents();
+                cargo = RaidExt?.CargoFor(raidPoints);
+                if (Spawned) CancelReinforcements();
             }
 
             // 发送毁坏信号与意图
@@ -267,6 +301,9 @@ namespace USAC
             }
 
             base.Destroy(mode);
+
+            // 机体占地释放后才有空位放置货箱
+            if (cargo != null && map != null) DropCargo(cargo, map, pos);
         }
 
         #endregion
@@ -440,7 +477,7 @@ namespace USAC
             currentMiningCell = cell;
 
             // 计算执行采矿产出数量
-            int portionCount = Mathf.Min(countPresent, resDef.deepCountPerPortion * 2);
+            int portionCount = Mathf.Min(countPresent, resDef.deepCountPerPortion * PortionMultiplier);
             int yieldCount = Mathf.Max(1, GenMath.RoundRandom(portionCount * yieldPct));
 
             // 扣除地图深层资源格数值
@@ -620,11 +657,24 @@ namespace USAC
             storedMinerals.Clear();
         }
 
+        // 合约结束：按比例留下矿物后撤离
+        public void FinishContract(float share)
+        {
+            if (extractionCountdown > 0) return;
+
+            foreach (ThingDef mineral in new List<ThingDef>(storedMinerals.Keys))
+                storedMinerals[mineral] = Mathf.FloorToInt(storedMinerals[mineral] * share);
+            EjectStoredMinerals();
+            leaseTicksLeft = -1;
+            StartExtraction();
+        }
+
         private void StartExtraction()
         {
             if (extractionCountdown > 0) return;
 
             extractionCountdown = ExtractionTicks;
+            CancelReinforcements();
             Messages.Message("USAC_MiningRigExtracting".Translate(), this, MessageTypeDefOf.NeutralEvent);
 
             // 发送守卫全员登机通知
@@ -812,14 +862,14 @@ namespace USAC
                         int countPerPortion = kvp.Key.deepCountPerPortion;
                         if (countPerPortion <= 0) countPerPortion = 75;
 
-                        float portions = (float)kvp.Value / countPerPortion;
+                        float portions = (float)kvp.Value / (countPerPortion * PortionMultiplier);
                         int estTicks = (int)(portions * (WorkPerPortion / WorkPerTick));
 
                         resStrings.Add($"{kvp.Key.LabelCap}: {kvp.Value} ({estTicks.ToStringTicksToPeriod(allowSeconds: false)})");
                     }
 
                     sb.Append("USAC_ResourcesInRange".Translate());
-                    sb.Append(": ");
+                    sb.Append(" ");
                     sb.Append(string.Join(", ", resStrings));
                 }
                 else
@@ -851,10 +901,12 @@ namespace USAC
                     }
                     sb.AppendLine();
                     sb.Append("USAC_StoredMineralsHeader".Translate());
-                    sb.Append(": ");
+                    sb.Append(" ");
                     sb.Append(string.Join(", ", storedStrings));
                 }
             }
+
+            AppendRaidInspectString(sb);
 
             if (extractionCountdown > 0)
             {
@@ -883,6 +935,7 @@ namespace USAC
             if (debtComp != null && debtComp.GetBondCountNearBeacons(Map) >= 1)
             {
                 debtComp.ConsumeBondsNearBeacons(Map, 1);
+                GameComponent_USACReputation.RecordBondSpending(1);
                 leaseTicksLeft += 60000; // 延长1天
                 Messages.Message("USAC.Message.LeaseAutoRenewed".Translate(), this, MessageTypeDefOf.PositiveEvent);
             }

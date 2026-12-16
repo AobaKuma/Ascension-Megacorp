@@ -126,6 +126,7 @@ namespace USAC
                 int transferAmount = CountToTransferToDestination;
                 if (transferAmount > 0)
                 {
+                    GameComponent_USACReputation.RecordSpending(Mathf.Max(0f, transferAmount - BondPurchaseCost()));
                     TransferPlayerCurrency(transferAmount);
                 }
             }
@@ -136,6 +137,18 @@ namespace USAC
         #endregion
 
         #region 私有逻辑
+
+        // 买债券只是换现金，不算商业往来
+        private static float BondPurchaseCost()
+        {
+            float cost = 0f;
+            foreach (Tradeable tradeable in TradeSession.deal.AllTradeables)
+            {
+                if (tradeable is Tradeable_Bond && tradeable.ActionToDo == TradeAction.PlayerBuys)
+                    cost += tradeable.CountToTransferToSource * tradeable.GetPriceFor(TradeAction.PlayerBuys);
+            }
+            return cost;
+        }
 
         private string BuildCurrencyLabel()
         {
@@ -205,7 +218,7 @@ namespace USAC
 
         private float CalculateTotalValue(List<Thing> things)
         {
-            return CalculateCorpseBagValue(things) + (CalculateBondCount(things) * 1000f);
+            return CalculateCorpseBagValue(things) + (EnableBondsForPayment ? CalculateBondCount(things) * 1000f : 0f);
         }
 
         private float CalculateCorpseBagValue(List<Thing> things)

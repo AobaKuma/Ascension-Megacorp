@@ -54,6 +54,11 @@
         <inspectorTabs>
             <li>ITab_Storage</li>
         </inspectorTabs>
+        <modExtensions>
+            <li Class="USAC.ModExtension_CorpseStorage">
+                <capacity>25</capacity>
+            </li>
+        </modExtensions>
         <comps>
             <li Class="CompProperties_Power">
                 <compClass>CompPowerTrader</compClass>

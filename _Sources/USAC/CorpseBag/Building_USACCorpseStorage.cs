@@ -17,7 +17,9 @@ namespace USAC
         #endregion
 
         #region 属性
-        public int MaxCapacity => 16;
+        private const int DefaultCapacity = 25;
+
+        public int MaxCapacity => def.GetModExtension<ModExtension_CorpseStorage>()?.capacity ?? DefaultCapacity;
         public bool IsFull => innerContainer.Count >= MaxCapacity;
         public bool IsEmpty => innerContainer.Count == 0;
         public int CorpseCount => innerContainer.Count;

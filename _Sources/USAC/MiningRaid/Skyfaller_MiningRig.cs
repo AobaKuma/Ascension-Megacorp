@@ -22,6 +22,10 @@ namespace USAC
         private int leaseTicks = -1;
         private bool autoRenew;
 
+        // 盗采事件来源与袭击点数，租赁时为空
+        private IncidentDef raidDef;
+        private float raidPoints;
+
         public override void ExposeData()
         {
             base.ExposeData();
@@ -29,6 +33,8 @@ namespace USAC
             Scribe_References.Look(ref faction, "faction");
             Scribe_Values.Look(ref leaseTicks, "leaseTicks", -1);
             Scribe_Values.Look(ref autoRenew, "autoRenew", false);
+            Scribe_Defs.Look(ref raidDef, "raidDef");
+            Scribe_Values.Look(ref raidPoints, "raidPoints");
 
             if (guards == null)
                 guards = new List<Pawn>();
@@ -65,13 +71,21 @@ namespace USAC
             ThingDef rigDef = DefDatabase<ThingDef>.GetNamed("USAC_HeavyMiningRig");
             if (rigDef != null)
             {
-                rig = (Building_HeavyMiningRig)ThingMaker.MakeThing(rigDef);
+                // 合约会预先放入配置好的采矿机
+                rig = innerContainer.OfType<Building_HeavyMiningRig>().FirstOrDefault();
+                if (rig != null) innerContainer.Remove(rig);
+                else rig = (Building_HeavyMiningRig)ThingMaker.MakeThing(rigDef);
                 GenSpawn.Spawn(rig, pos, map);
 
                 // 配置新生成建筑的所属派系
                 if (faction != null)
                 {
                     rig.SetFaction(faction);
+                }
+
+                if (raidDef != null)
+                {
+                    rig.SetRaid(raidDef, raidPoints);
                 }
 
                 // 传递租赁时长
@@ -139,6 +153,17 @@ namespace USAC
                 def.skyfaller.impactSound.PlayOneShot(SoundInfo.InMap(new TargetInfo(pos, map)));
             }
             Destroy();
+        }
+
+        public void SetRig(Building_HeavyMiningRig rig)
+        {
+            innerContainer.TryAdd(rig);
+        }
+
+        public void SetRaid(IncidentDef incident, float points)
+        {
+            raidDef = incident;
+            raidPoints = points;
         }
 
         public void SetLease(int ticks, bool auto)
