@@ -55,6 +55,8 @@
             <offset>(0,0,0.4)</offset>
           </dataNorth>
         </drawData>
+        <!-- 武器未单独上色时，沿用机体的涂装 -->
+        <inheritCarrierPaint>true</inheritCarrierPaint>
         <turretRotationFollowPawn>true</turretRotationFollowPawn>
         <rotationSmoothTime>0.05</rotationSmoothTime>
       </li>
