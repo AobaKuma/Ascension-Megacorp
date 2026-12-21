@@ -29,6 +29,7 @@
         <pathCost>30</pathCost>
         <fillPercent>1</fillPercent>
         <castEdgeShadows>false</castEdgeShadows>
+        <drawStyleCategory>Walls</drawStyleCategory>
         <rotatable>false</rotatable>
         <size>(1,1)</size>
         <statBases>

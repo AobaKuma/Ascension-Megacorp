@@ -176,19 +176,11 @@ namespace USAC
             Faction attackerFaction = dinfo.Instigator?.Faction;
             if (attackerFaction == null || Faction == null || attackerFaction == Faction) return;
 
-            // 执行玩家攻击敌对逻辑
+            // 仅玩家攻击影响关系，第三方攻击与护卫规则一致，不牵连玩家
             if (attackerFaction == Faction.OfPlayer && !Faction.HostileTo(Faction.OfPlayer))
             {
                 Faction.OfPlayer.TryAffectGoodwillWith(Faction, Faction.OfPlayer.GoodwillToMakeHostile(Faction),
                     canSendMessage: true, canSendHostilityLetter: true, HistoryEventDefOf.AttackedBuilding, this);
-            }
-            // 执行三方攻击关系扣除
-            else if (attackerFaction != Faction.OfPlayer)
-            {
-                int goodwillChange = -5;
-                Faction.TryAffectGoodwillWith(Faction.OfPlayer, goodwillChange,
-                    canSendMessage: false, canSendHostilityLetter: false);
-                USAC_Debug.Log($"[USAC] Mining rig attacked by {attackerFaction.Name}, goodwill with player changed by {goodwillChange}");
             }
         }
 

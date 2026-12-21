@@ -209,4 +209,10 @@ You are four survivors from different contract chains: debt inheritance, automat
   
   <USAC_AirbaseSupport_LetterLabel>檢測到來襲空襲</USAC_AirbaseSupport_LetterLabel>
   <USAC_AirbaseSupport_LetterText>一個臨近的 USAC 臨時機場已向您的座標派遣了戰術轟炸隊，以配合當前的地面攻勢。空襲即將抵達預定目標區！</USAC_AirbaseSupport_LetterText>
+
+  <!-- Mech Order Registration -->
+  <USAC_MechOrder_Register>向 USAC 補繳註冊手續費：{0}（{1} 張債券）</USAC_MechOrder_Register>
+  <USAC_MechOrder_NoFunds>債券不足，現有 {0}/{1}</USAC_MechOrder_NoFunds>
+  <USAC_MechOrder_Registered>{0} 已完成 USAC 註冊，空投準備中（消耗 {1} 張債券）</USAC_MechOrder_Registered>
+
 </LanguageData>

@@ -186,6 +186,8 @@ namespace USAC
             {
                 USAC_MechTradeUtility.DropMech(mechOrderExt.mechKindDef, negotiator);
             }
+            // 原版交易界面不会启动放置，须在成交处请求
+            USACDeliveryManager.Instance?.RequestStartPlacement();
 
             USAC_Debug.Log($"[USAC] Removing {countBought} orders from trader, thingsTrader.Count={__instance.thingsTrader.Count}");
             TransferableUtility.TransferNoSplit(__instance.thingsTrader, countBought, delegate (Thing thing, int countToTransfer)

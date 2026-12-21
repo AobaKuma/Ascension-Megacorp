@@ -78,10 +78,7 @@ namespace USAC
             var contract = new DebtContract(
                 type, amount, growthRate, interestRate, growthMode);
 
-            ActiveContracts.Add(contract);
-
-            // 注册到调度器
-            scheduler.ScheduleContractCycle(contract, () => ProcessContractCycle(contract));
+            RegisterContract(contract);
 
             // 投放债券
             Map map = GameComponent_USACDebt.GetRichestPlayerHomeMap();
@@ -97,6 +94,13 @@ namespace USAC
                         map, new[] { bonds });
                 }
             }
+        }
+
+        // 登记合同并排入结算调度
+        public void RegisterContract(DebtContract contract)
+        {
+            ActiveContracts.Add(contract);
+            scheduler.ScheduleContractCycle(contract, () => ProcessContractCycle(contract));
         }
 
         // 增加债务本金

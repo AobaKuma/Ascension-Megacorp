@@ -167,7 +167,11 @@ namespace USAC
             if (AccruedInterest > 0)
                 return "USAC.Debt.Error.PayInterestFirst".Translate();
 
-            CheckQuarterReset();
+            if (QuarterExpired)
+            {
+                PrincipalPaidThisQuarter = 0f;
+                QuarterStartTick = Find.TickManager.TicksGame;
+            }
 
             float payAmount = bondCount * 1000f;
             
@@ -204,16 +208,10 @@ namespace USAC
             return null;
         }
 
-        // 检查季度重置
-        private void CheckQuarterReset()
-        {
-            int now = Find.TickManager.TicksGame;
-            if (now - QuarterStartTick >= QuarterTicks)
-            {
-                PrincipalPaidThisQuarter = 0f;
-                QuarterStartTick = now;
-            }
-        }
+        private bool QuarterExpired => Find.TickManager.TicksGame - QuarterStartTick >= QuarterTicks;
+
+        // 本季已付本金，跨季后视为零（实际重置在下次付款时）
+        public float CurrentQuarterPaid => QuarterExpired ? 0f : PrincipalPaidThisQuarter;
 
         // 计算本金增长
         private float CalculateGrowth(Map map)

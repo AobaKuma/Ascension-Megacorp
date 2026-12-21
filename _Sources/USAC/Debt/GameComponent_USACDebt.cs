@@ -89,6 +89,7 @@ namespace USAC
         {
             if (LiquidatedPawns == null)
                 LiquidatedPawns = new List<Pawn>();
+            SubscribeToDebtEvents();
         }
 
         public override void LoadedGame()
@@ -102,6 +103,8 @@ namespace USAC
         }
         private void SubscribeToDebtEvents()
         {
+            // 事件总线是静态的，先清除上一局残留的订阅
+            DebtEventBus.Instance.Clear();
             DebtEventBus.Instance.Subscribe(DebtEventType.ContractSettled, OnContractSettled);
             DebtEventBus.Instance.Subscribe(DebtEventType.PrincipalChanged, OnPrincipalChanged);
             DebtEventBus.Instance.Subscribe(DebtEventType.InterestAccrued, OnInterestAccrued);

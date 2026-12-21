@@ -37,6 +37,7 @@
       <claimable>false</claimable>
       <repairable>false</repairable>
       <deconstructible>true</deconstructible>
+      <alwaysDeconstructible>true</alwaysDeconstructible>
     </building>
     <comps>
       <li Class="Fortified.CompProperties_Paintable">

@@ -24,7 +24,8 @@ namespace USAC
             if (ext?.mechKindDef == null) yield break;
 
             Map map = selPawn.Map;
-            int fee = Mathf.CeilToInt(parent.def.GetStatValueAbstract(StatDefOf.MarketValue) * 0.2f);
+            // 市价的 20%，以面额 1000 的债券张数计
+            int fee = Mathf.Max(1, Mathf.CeilToInt(parent.def.GetStatValueAbstract(StatDefOf.MarketValue) / 5000f));
             int available = DebtBondOperations.GetBondCountOnMap(map);
 
             string label = "USAC_MechOrder_Register".Translate(parent.LabelCap, fee);

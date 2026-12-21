@@ -101,7 +101,7 @@ namespace USAC
                 debtType, initialDebt,
                 growthRate, interestRate, growthMode);
 
-            comp.ActiveContracts.Add(contract);
+            comp.ContractManager.RegisterContract(contract);
             comp.AddTransaction(USACTransactionType.Initial,
                 initialDebt,
                 "USAC.Debt.Transaction.ScenarioStart".Translate(GetTypeLabel(debtType)));

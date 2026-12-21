@@ -420,7 +420,7 @@ namespace USAC.InternalUI
                 DrawColoredLabel(inner.TopPartPixels(20), "USAC.UI.Assets.RepayPanel.Title".Translate(), ColTextMuted, GameFont.Tiny);
 
                 float freeLimit = contract.Principal * 0.10f;
-                float used = contract.PrincipalPaidThisQuarter;
+                float used = contract.CurrentQuarterPaid;
                 float remaining = Mathf.Max(0, freeLimit - used);
                 float usedByThisPayment = Mathf.Min(curRepayAmount, remaining);
                 float remainingAfter = remaining - usedByThisPayment;
