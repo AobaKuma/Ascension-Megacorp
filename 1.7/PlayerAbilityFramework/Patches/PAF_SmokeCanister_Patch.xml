@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="PAF_Shell_Smoke"]/projectile/explosionRadius</xpath>
+    <value>
+      <explosionRadius>3.5</explosionRadius>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="PAF_Shell_Smoke"]/projectile</xpath>
+    <value>
+      <postExplosionSpawnThingDef>PAF_SmokeCanister</postExplosionSpawnThingDef>
+      <postExplosionSpawnChance>0.05</postExplosionSpawnChance>
+      <postExplosionSpawnThingCount>1</postExplosionSpawnThingCount>
+    </value>
+  </Operation>
+</Patch>

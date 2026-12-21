@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef>
+    <defName>PAF_ToxGasCanister</defName>
+    <label>leaking tox gas canister</label>
+    <description>A spent artillery chemical canister, pouring out a persistent cloud of tox gas.</description>
+    <thingClass>ThingWithComps</thingClass>
+    <category>Ethereal</category>
+    <altitudeLayer>Item</altitudeLayer>
+    <tickerType>Normal</tickerType>
+    <useHitPoints>false</useHitPoints>
+    <selectable>false</selectable>
+    <rotatable>false</rotatable>
+    <drawerType>RealtimeOnly</drawerType>
+    <graphicData>
+      <texPath>Things/Projectile/Grenade</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.7</drawSize>
+    </graphicData>
+    <comps>
+      <li Class="PAF_FireSupport.CompProperties_SmokeCanister">
+        <gasType>ToxGas</gasType>
+        <durationTicks>2400</durationTicks>
+        <emitIntervalTicks>90</emitIntervalTicks>
+        <smokeRadius>2.5</smokeRadius>
+        <gasAmount>200</gasAmount>
+      </li>
+    </comps>
+  </ThingDef>
+</Defs>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <SoundDef>
+    <defName>PAF_Artillery_Boom</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>4</maxSimultaneous>
+    <maxVoices>6</maxVoices>
+    <priorityMode>PrioritizeNewest</priorityMode>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder">
+            <clipFolderPath>Weapon/Artillery/Mortar_Explode_Dry</clipFolderPath>
+          </li>
+        </grains>
+        <volumeRange>90~100</volumeRange>
+        <pitchRange>0.45~0.55</pitchRange>
+        <distRange>300~500</distRange>
+        <muteWhenPaused>true</muteWhenPaused>
+      </li>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>Explosion/GiantExplosion</clipPath>
+          </li>
+        </grains>
+        <volumeRange>45~55</volumeRange>
+        <pitchRange>0.55~0.65</pitchRange>
+        <distRange>300~500</distRange>
+        <muteWhenPaused>true</muteWhenPaused>
+      </li>
+    </subSounds>
+  </SoundDef>
+</Defs>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+	<Operation Class="PatchOperationReplace" MayRequire="Aelanna.EccentricTech.Flares2">
+		<xpath>Defs/Fortified.AirSupportDef[defName="PAF_AirSupport_Flare"]/comps/li[@Class="Fortified.AirSupportComp_Bombard"]/ProjectileDef</xpath>
+		<value>
+			<ProjectileDef>PAF_Shell_SkyFlare</ProjectileDef>
+		</value>
+	</Operation>
+</Patch>

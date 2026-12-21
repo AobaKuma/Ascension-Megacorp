@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="BaseBullet">
+    <defName>PAF_Submunition_DPICM</defName>
+    <label>DPICM bomblet</label>
+    <thingClass>Projectile_Explosive</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/LauncherShot</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>TransparentPostLight</shaderType>
+    </graphicData>
+    <projectile>
+      <damageDef>Bomb</damageDef>
+      <damageAmountBase>38</damageAmountBase>
+      <armorPenetrationBase>0.9</armorPenetrationBase>
+      <speed>28</speed>
+      <explosionRadius>2.4</explosionRadius>
+      <flyOverhead>true</flyOverhead>
+      <soundExplode>MortarBomb_Explode</soundExplode>
+      <soundHitThickRoof>Artillery_HitThickRoof</soundHitThickRoof>
+      <soundImpactAnticipate>MortarRound_PreImpact</soundImpactAnticipate>
+      <shadowSize>0.3</shadowSize>
+    </projectile>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>PAF_Shell_DPICMCarrier</defName>
+    <label>DPICM shell</label>
+    <thingClass>PAF_FireSupport.Projectile_DPICMCarrier</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/ShellHighExplosive</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>TransparentPostLight</shaderType>
+    </graphicData>
+    <projectile>
+      <damageDef>Bomb</damageDef>
+      <damageAmountBase>0</damageAmountBase>
+      <speed>41</speed>
+      <flyOverhead>true</flyOverhead>
+      <soundHitThickRoof>Artillery_HitThickRoof</soundHitThickRoof>
+      <shadowSize>0.6</shadowSize>
+    </projectile>
+    <modExtensions>
+      <li Class="PAF_FireSupport.DPICMCarrierExtension">
+        <submunitionDef>PAF_Submunition_DPICM</submunitionDef>
+        <submunitionCount>36</submunitionCount>
+        <scatterRadius>9</scatterRadius>
+        <burstDistance>40</burstDistance>
+        <maxBurstFraction>0.6</maxBurstFraction>
+        <burstSound>MortarBomb_Explode</burstSound>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <Fortified.AirSupportDef>
+    <defName>PAF_AirSupport_DPICM</defName>
+    <label>DPICM fire mission</label>
+    <comps>
+      <li Class="Fortified.AirSupportComp_SetOriginRandomEdge" />
+      <li Class="PAF_FireSupport.AirSupportComp_ScatterBombard">
+        <ProjectileDef>PAF_Shell_DPICMCarrier</ProjectileDef>
+        <soundDef>PAF_Artillery_Boom</soundDef>
+        <delayRangeSound>0~12</delayRangeSound>
+        <spreadRadius>7</spreadRadius>
+        <burstCount>3~6</burstCount>
+        <burstInterval>15~40</burstInterval>
+        <delayRange>120~210</delayRange>
+      </li>
+    </comps>
+  </Fortified.AirSupportDef>
+
+  <PlayerAbilityFramework.PlayerAbilityDef ParentName="PAF_FireSupportAbilityBase">
+    <defName>PAF_DPICMStrike</defName>
+    <label>Fire Mission - DPICM</label>
+    <description>Call airbursting shells that scatter a dense carpet of bomblets over a wide area, shredding infantry and light-to-medium armor in the open; less effective against heavy cover.</description>
+    <displayOrder>55</displayOrder>
+    <iconPath>UI/Abilities/PAF_FireSupport/DPICMStrike</iconPath>
+    <resourceCosts>
+      <li>
+        <resource>PAF_FireSupportPoints</resource>
+        <amount>65</amount>
+      </li>
+    </resourceCosts>
+    <modExtensions>
+      <li Class="PAF_FireSupport.AirSupportModExtension">
+        <airSupportDef>PAF_AirSupport_DPICM</airSupportDef>
+        <inboundMessage>Cluster fire mission inbound — bomblet dispersal imminent.</inboundMessage>
+      </li>
+    </modExtensions>
+  </PlayerAbilityFramework.PlayerAbilityDef>
+</Defs>
