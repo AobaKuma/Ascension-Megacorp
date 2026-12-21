@@ -3,14 +3,14 @@
   
   <!-- EN: XM3 "Gonk" -->
   <USAC_Mech_Gonk.label>XM3「岡克」</USAC_Mech_Gonk.label>
-  <!-- EN: A heavy self-propelled artillery mech with tank-level armor, very slow movement, and extreme long-range firepower. Based on the geochelone chassis. -->
+  <!-- EN: An anti-infantry support platform used for security operations in occupied cities on the old North American battlefields of Earth, where heavy urbanization met large numbers of mechanized infantry on both sides. It is designed to fight armed ambushers who wear exoskeletons and carry heavy anti-tank weapons in street combat. It is extremely survivable and mounts an experimental laser weapon system with rapid-response capability. -->
   <USAC_Mech_Gonk.description>一種在高度城市化並且雙方投入大量機械化步兵單位的的舊地球北美戰場上，用於在佔領市區執行治安戰任務的反步兵支援平台，被設計為在巷戰環境中針對打擊穿戴外骨骼並攜帶重型反坦克武器的武裝伏擊者，在生存能力極強的同時搭載了一門具備快速反應能力的實驗性激光武器系統。</USAC_Mech_Gonk.description>
   <!-- EN: head -->
   <USAC_Mech_Gonk.tools.head.label>頭部</USAC_Mech_Gonk.tools.head.label>
   
   <!-- EN: M110 "Omaha" -->
   <USAC_Mech_Omaha.label>M110「奧馬哈」</USAC_Mech_Omaha.label>
-  <!-- EN: An amphibious assault mech capable of operating both on land and water, providing close to mid-range fire support for USAC operations. Based on the Krepost heavy walker chassis. -->
+  <!-- EN: A super-heavy breaching mech designed to clear mines and sweep ambushes along supply routes. It has a massive mineclearing shovel and a pair of rocket-towed line charges for clearing obstacles at range. Built to demolish structures and fortifications, it also carries enough firepower of its own to deal with irregulars and guerrilla armored vehicles that get too close. -->
   <USAC_Mech_Omaha.description>一種被設計用於在交通線上排雷與清掃伏擊的超重型破障用機兵，具有一扇厚重的排雷鏟以及一對用於遠距離清障的火箭牽引排爆索，在專為拆除建築與防禦工事的同時也具備一定的自衛火力用於消滅靠近的非法武裝分子與游擊隊裝甲車。</USAC_Mech_Omaha.description>
   <!-- EN: mechanical head -->
   <USAC_Mech_Omaha.tools.mechanical_head.label>機械頭部</USAC_Mech_Omaha.tools.mechanical_head.label>

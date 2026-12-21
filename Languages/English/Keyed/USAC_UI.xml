@@ -7,7 +7,7 @@
   <USAC.UI.Home.Title>STRATEGIC_OVERVIEW // Strategic overview</USAC.UI.Home.Title>
   <USAC.UI.Home.Banner>UNITED STELLAR ARMAMENT COMPANY\n[CORPORATE_INTRANET_V4.2]</USAC.UI.Home.Banner>
   <USAC.UI.Home.Slogan>DEFINING THE FUTURE OF PLANETARY SECURITY</USAC.UI.Home.Slogan>
-  <USAC.UI.Home.Description>USAC leads the field in interstellar resource monopoly and armed trade. Through our orbital settlement network, we guarantee absolute asset liquidity.</USAC.UI.Home.Description>
+  <USAC.UI.Home.Description>USAC leads the field in interstellar resource development and trade. Through our orbital settlement network, we guarantee absolute asset liquidity.</USAC.UI.Home.Description>
   <USAC.UI.Home.Bento.Products.Title>ARMORY_CATALOG</USAC.UI.Home.Bento.Products.Title>
   <USAC.UI.Home.Bento.Products.Desc>Catalog of authorized weapons and mechanized systems</USAC.UI.Home.Bento.Products.Desc>
   <USAC.UI.Home.Bento.Assets.Title>FINANCIAL_TERMINAL</USAC.UI.Home.Bento.Assets.Title>
@@ -47,7 +47,7 @@
   <USAC.UI.Stat.MedPotency>MED_POTENCY</USAC.UI.Stat.MedPotency>
   <USAC.UI.Stat.Mass>LOGISTICS_MASS</USAC.UI.Stat.Mass>
   <USAC.UI.Assets.Title>ASSET_TERMINAL // Asset terminal</USAC.UI.Assets.Title>
-  <USAC.UI.Assets.SyncStatus>Synchronizing with the orbital settlement network...</USAC.UI.Assets.SyncStatus>
+  <USAC.UI.Assets.SyncStatus>Synchronizing with the orbital settlement network database in real time...</USAC.UI.Assets.SyncStatus>
   <USAC.UI.Assets.CreditLevel>Current credit tier: [UNREGISTERED / NONE]</USAC.UI.Assets.CreditLevel>
   <USAC.UI.Assets.NoAgreement>Warning: no valid asset collateral agreement on file.</USAC.UI.Assets.NoAgreement>
   <USAC.UI.Assets.CreditScore>Credit score: {0}</USAC.UI.Assets.CreditScore>
@@ -60,7 +60,7 @@
   <USAC.UI.Assets.Stat.ActualInterest>Effective interest rate</USAC.UI.Assets.Stat.ActualInterest>
   <USAC.UI.Assets.Stat.CreditDiscount>Credit discount</USAC.UI.Assets.Stat.CreditDiscount>
   <USAC.UI.Assets.Apply.Confirm>Sign the contract</USAC.UI.Assets.Apply.Confirm>
-  <USAC.UI.Assets.Apply.Warning>Warning: you are trading higher interest and risk fees for a larger credit line. Once signed, the USAC orbital collection system enforces this contract without exception. Any missed payment triggers asset seizure.</USAC.UI.Assets.Apply.Warning>
+  <USAC.UI.Assets.Apply.Warning>Warning: you are obtaining credit by accepting a higher-interest plan. Be advised that once you sign, the Debt Management Department will assess your assets in real time. Any breach will cause the system to run its preset risk-hedging procedure automatically, and the consequences are usually irreversible and beyond intervention.</USAC.UI.Assets.Apply.Warning>
   <USAC.UI.Assets.NextSettlement>Time until settlement</USAC.UI.Assets.NextSettlement>
   <USAC.UI.Assets.MissedWarning>⚠ Missed payments: {0}! One more will trigger forced collection!</USAC.UI.Assets.MissedWarning>
   <USAC.UI.Assets.Cycle>Per cycle</USAC.UI.Assets.Cycle>
@@ -116,7 +116,7 @@
   <USAC.UI.Legal.Clause01.Desc>In any default, USAC holds absolute first-priority collection rights over all local material assets.</USAC.UI.Legal.Clause01.Desc>
   <USAC.UI.Legal.Clause02.Title>Clause 02: Automated enforcement</USAC.UI.Legal.Clause02.Title>
   <USAC.UI.Legal.Clause02.Desc>Collection is directed automatically by orbital platforms. No manual defense or request for extension will be accepted.</USAC.UI.Legal.Clause02.Desc>
-  <USAC.UI.Legal.Footer>Warning: entering this portal constitutes acknowledgement and signature of every agreement listed above. The USAC Asset Collection Division accepts no liability for incidental civilian casualties or secondary harm during collection operations.</USAC.UI.Legal.Footer>
+  <USAC.UI.Legal.Footer>Warning: accessing this portal means you have accepted and signed every agreement listed above. The Debt Management Department is responsible only for the compulsory return of asset value, and accepts no liability for any environmental obstruction or collateral damage along the collection route.</USAC.UI.Legal.Footer>
   <USAC_PaymentSuccess>[USAC] {0} written off. Your credit score has risen.</USAC_PaymentSuccess>
   <USAC_InsufficientBonds>[USAC] Payment failed: orbital satellites detected insufficient credit bonds within this area's beacon range.</USAC_InsufficientBonds>
   <USAC_LoanApproved>[USAC] Contract signed: {0} in assets has been dropped near the trade beacon.</USAC_LoanApproved>
@@ -165,7 +165,7 @@
   <USAC.Alert.DebtRepayment.Explanation.ContractEntryWithGrowth>▸ {0}\n  Principal: ₿{1}  Est. interest: ₿{2}\n  Est. principal growth: +₿{5}\n  Due in: {3} days  Missed: {4}\n\n</USAC.Alert.DebtRepayment.Explanation.ContractEntryWithGrowth>
   <USAC.Alert.DebtRepayment.Explanation.ImminentWarning>⚠ The nearest contract is due soon! Make sure you have enough USAC bonds on hand.</USAC.Alert.DebtRepayment.Explanation.ImminentWarning>
   <USAC.Debt.Dialog.Repayment.Text>[USAC financial node] Audit of {0} complete.\n\nInterest due this cycle: ₿{1} ({2} bonds required)\nCurrent principal: ₿{3}\nMissed payments: {4}\n\nConfirm to settle using USAC credit bonds within trade beacon range.\n</USAC.Debt.Dialog.Repayment.Text>
-  <USAC.Debt.Dialog.Repayment.Warning>⚠ One more missed payment will trigger forced collection!</USAC.Debt.Dialog.Repayment.Warning>
+  <USAC.Debt.Dialog.Repayment.Warning>⚠ Another default will lead the credit assessment system to rule conventional recovery ineffective and switch to automated asset preservation.</USAC.Debt.Dialog.Repayment.Warning>
   <USAC.Debt.Dialog.Repayment.Option.Pay>Settle now (use bonds)</USAC.Debt.Dialog.Repayment.Option.Pay>
   <USAC.Debt.Dialog.Repayment.Option.Refuse>Cannot pay / refuse</USAC.Debt.Dialog.Repayment.Option.Refuse>
   <USAC.Debt.Dialog.Repayment.Title>USAC {0} settlement</USAC.Debt.Dialog.Repayment.Title>
@@ -202,10 +202,10 @@
   <USAC.Debt.Message.GripperDestroyedPenalty>[USAC] Orbital gripper destroyed! A fee of ₿{0} has been added to your bill.</USAC.Debt.Message.GripperDestroyedPenalty>
   <USAC.Debt.Message.OrganHarvested>[USAC] Organ-mortgage collection executed: organs harvested from {0}, value ₿{1}</USAC.Debt.Message.OrganHarvested>
   <USAC.Debt.Message.PawnDemolished>[USAC] Debt liquidation executed: {0} has been completely dismantled.</USAC.Debt.Message.PawnDemolished>
-  <USAC.Debt.Message.CreditDanger>[USAC] Your credit rating has fallen to a dangerous level. The USAC trade channel will close soon.</USAC.Debt.Message.CreditDanger>
+  <USAC.Debt.Message.CreditDanger>[USAC] Your credit rating has triggered a risk alert. The Debt Management Department will place a precautionary freeze on approval channels.</USAC.Debt.Message.CreditDanger>
   <USAC.Debt.Message.CreditPenalty>[USAC] Missed credit-loan payment: credit score -25 (now {0})</USAC.Debt.Message.CreditPenalty>
   <USAC.UI.Assets.SurchargeHint>Quarterly free allowance ₿{0} (₿{4} left)  ▸  Surcharge ₿{2}  →  Total cost ₿{3}</USAC.UI.Assets.SurchargeHint>
-<USAC.UI.Assets.AccessDenied>ACCESS_DENIED//ACCESS DENIED.\n\n Insufficient permission to access...</USAC.UI.Assets.AccessDenied>
+<USAC.UI.Assets.AccessDenied>ACCESS_DENIED//Access denied\n\nYou do not have permission to view this page.</USAC.UI.Assets.AccessDenied>
 
   <!-- 债务清偿结局 (Settled) -->
   <USAC.Ending.Settled.Loading>Generating settlement report...</USAC.Ending.Settled.Loading>
@@ -364,7 +364,7 @@ When the countdown ends, this faction will launch an unlimited forced seizure. M
   <USAC.Trade.CannotPlace>Cannot be placed here</USAC.Trade.CannotPlace>
   <USAC.Trade.CannotPlaceUnderThickRoof>Cannot be deployed under a thick roof</USAC.Trade.CannotPlaceUnderThickRoof>
   <USAC.Trade.SelectPlacement>Select a deployment location for {0} (press Q/E to rotate).</USAC.Trade.SelectPlacement>
-  <USAC.Trade.DeliveriesDispatched>All buildings have been delivered by transport clamp.</USAC.Trade.DeliveriesDispatched>
+  <USAC.Trade.DeliveriesDispatched>All buildings have been dispatched by transport clamp.</USAC.Trade.DeliveriesDispatched>
   <USAC.Trade.CannotOverlapWithPending>Cannot overlap with a planned drop zone</USAC.Trade.CannotOverlapWithPending>
   <USAC.Trade.CannotLandOnBuilding>Cannot land on an existing building</USAC.Trade.CannotLandOnBuilding>
 
@@ -374,7 +374,7 @@ When the countdown ends, this faction will launch an unlimited forced seizure. M
   <USAC.Message.LeaseInvalidSpot>[USAC] The rig cannot land there. No bonds were charged.</USAC.Message.LeaseInvalidSpot>
   <USAC.MiningRaid.ReinforcementsCalled.Label>USAC reinforcements called</USAC.MiningRaid.ReinforcementsCalled.Label>
   <USAC.MiningRaid.ReinforcementsCalled.Text>The mining rig has signalled {0} for reinforcements. The first wave will land in {1}.\n\nDestroy the rig before then and the reinforcements will be called off.</USAC.MiningRaid.ReinforcementsCalled.Text>
-  <USAC.MiningRaid.ReinforcementsArrived.Label>USAC reinforcements</USAC.MiningRaid.ReinforcementsArrived.Label>
+  <USAC.MiningRaid.ReinforcementsArrived.Label>USAC reinforcements have arrived</USAC.MiningRaid.ReinforcementsArrived.Label>
   <USAC.MiningRaid.ReinforcementsArrived.Text>{0} reinforcements are landing to defend the mining rig.\n\nDestroying the rig will call off any further wave, but mechs already on the ground will keep fighting.</USAC.MiningRaid.ReinforcementsArrived.Text>
   <USAC.MiningRaid.ReinforcementsCancelled>USAC reinforcements have been called off.</USAC.MiningRaid.ReinforcementsCancelled>
   <USAC.MiningRaid.Cargo>Supply crates on board: {0}</USAC.MiningRaid.Cargo>
@@ -383,7 +383,7 @@ When the countdown ends, this faction will launch an unlimited forced seizure. M
   <USAC.Alert.Reinforcements.Explanation>The USAC mining rig under attack has called for reinforcements, arriving in {0}.\n\nDestroy the rig before then to call them off.</USAC.Alert.Reinforcements.Explanation>
 
   <!-- Orders -->
-  <USAC.UI.Orders.Title>ORDER_TRACKING</USAC.UI.Orders.Title>
+  <USAC.UI.Orders.Title>ORDER_TRACKING//Order tracking</USAC.UI.Orders.Title>
   <USAC.UI.Orders.Empty>No orders placed. Orders can be placed from the product pages in the authorized catalog.</USAC.UI.Orders.Empty>
   <USAC.UI.Orders.ETA>Arrives in: {0}</USAC.UI.Orders.ETA>
   <USAC.UI.Orders.Arriving>Awaiting drop</USAC.UI.Orders.Arriving>

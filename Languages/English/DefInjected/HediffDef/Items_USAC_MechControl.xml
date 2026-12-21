@@ -3,11 +3,11 @@
   
   <!-- EN: mechlink kill switch -->
   <USAC_TempMechlinkKillSwitch.label>mechlink kill switch</USAC_TempMechlinkKillSwitch.label>
-  <!-- EN: Overloads the interface on the user's death, destroying the mechlink. -->
-  <USAC_TempMechlinkKillSwitch.description>Overloads the interface on the user's death, destroying the mechlink.</USAC_TempMechlinkKillSwitch.description>
+  <!-- EN: A self-destruct protocol that overloads the interface on the user's death, destroying the physical link. -->
+  <USAC_TempMechlinkKillSwitch.description>A self-destruct protocol that overloads the interface on the user's death, destroying the physical link.</USAC_TempMechlinkKillSwitch.description>
   
-  <!-- EN: temporary mechlink -->
-  <USAC_TempMechlinkTrigger.label>temporary mechlink</USAC_TempMechlinkTrigger.label>
+  <!-- EN: neural mechlink -->
+  <USAC_TempMechlinkTrigger.label>neural mechlink</USAC_TempMechlinkTrigger.label>
   <!-- EN: A subscription bandwidth service running over the USAC satellite network. Provides 6 bandwidth, and is lost on brain death or when the subscription expires. -->
   <USAC_TempMechlinkTrigger.description>A subscription bandwidth service running over the USAC satellite network. Provides 6 bandwidth, and is lost on brain death or when the subscription expires.</USAC_TempMechlinkTrigger.description>
   

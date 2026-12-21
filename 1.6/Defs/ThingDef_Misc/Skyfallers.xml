@@ -75,7 +75,7 @@
   <!-- USAC 轨道钻地破拆投射物 Projectile -->
   <ThingDef ParentName="BaseBullet">
     <defName>USAC_DrillShellProjectile</defName>
-    <label>USAC orbital drill shell</label>
+    <label>orbital drill shell (incoming)</label>
     <thingClass>USAC.Projectile_USACDrillShell</thingClass>
     <graphicData>
       <texPath>USAC/Debt/DrillShell</texPath>
@@ -96,7 +96,7 @@
   <!-- USAC 轨道运输夹 Skyfaller -->
   <ThingDef ParentName="SkyfallerBase">
     <defName>USAC_TransportIncoming</defName>
-    <label>orbital transport (incoming)</label>
+    <label>orbital transport clamp (incoming)</label>
     <thingClass>USAC.Skyfaller_USACTransport</thingClass>
     <graphicData>
       <texPath>USAC/Debt/OrbitalGripper</texPath>

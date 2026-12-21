@@ -5,7 +5,7 @@
   <ThingDef ParentName="ResourceBase">
     <defName>USAC_DisposableBattery</defName>
     <label>disposable battery</label>
-    <description>A disposable battery designed to rapidly charge mechanoids. To prevent safety hazards from unauthorized modification, it is designed to short-circuit and self-destruct after a single use.</description>
+    <description>A round single-use battery that rapidly brings a mechanoid to full charge. To keep users from modifying the charging unit for reuse and creating a safety hazard, it is designed to short-circuit and melt down once discharged.</description>
     <graphicData>
       <texPath>Things/Item/Special/USAC_Battery</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -50,7 +50,7 @@
   <ThingDef ParentName="ResourceBase">
     <defName>USAC_DisposableRepairTool</defName>
     <label>disposable repair tool</label>
-    <description>A square nano-storage container that releases nanomachines to analyze and repair damaged structures. It is single-use, for reasons of safety and corporate compliance.</description>
+    <description>A square nano-storage container that releases nanomachines to analyze the target's structure and repair damaged areas automatically. To prevent safety hazards from unauthorized modification, it is designed for single use.</description>
     <graphicData>
       <texPath>Things/Item/Special/USAC_RepairTool</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -223,8 +223,8 @@
   <HediffDef>
     <defName>USAC_PainReliefIngestion</defName>
     <label>analgesic effect</label>
-    <labelNoun>analgesic effect from a ration</labelNoun>
-    <description>A slow-release analgesic taken in with a B-ration.</description>
+    <labelNoun>an analgesic effect from a B-ration</labelNoun>
+    <description>A slow-release analgesic phase triggered by a recently eaten B-ration. Pain is dulled for several hours while the body stays fully able to act.</description>
     <hediffClass>HediffWithComps</hediffClass>
     <isBad>false</isBad>
     <maxSeverity>1.0</maxSeverity>

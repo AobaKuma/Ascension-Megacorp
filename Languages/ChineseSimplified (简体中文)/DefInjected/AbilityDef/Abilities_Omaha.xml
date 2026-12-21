@@ -3,12 +3,12 @@
   
   <!-- EN: towed mineclearing line -->
   <USAC_MICLIC_Towed.label>牵引式排雷索</USAC_MICLIC_Towed.label>
-  <!-- EN: Launch a rocket that tows a continuous demolition cable behind it. Upon impact, the cable detonates along its entire path to clear mines. -->
+  <!-- EN: Launch a rocket trailing a continuous demolition cable. On impact the cable detonates along its whole length, clearing any mines beneath it. -->
   <USAC_MICLIC_Towed.description>发射一枚牵引爆破缆绳的火箭。撞击时缆绳沿其整个路径引爆以清除地雷。</USAC_MICLIC_Towed.description>
   
   <!-- EN: mineclearing shovel -->
   <USAC_MineclearingShovel.label>排雷铲</USAC_MineclearingShovel.label>
-  <!-- EN: The mech dashes forward to the target location and releases two powerful fan-shaped explosions along the path to clear mines and obstacles. -->
+  <!-- EN: The mech charges to the target position, setting off two powerful fan-shaped blasts along the way to clear mines and obstacles. -->
   <USAC_MineclearingShovel.description>机兵冲向目标位置并沿路径释放两次强大的扇形爆炸，以清除地雷和障碍物。</USAC_MineclearingShovel.description>
   
 </LanguageData>

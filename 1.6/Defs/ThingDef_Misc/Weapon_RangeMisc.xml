@@ -57,7 +57,7 @@
 
   <ThingDef ParentName="BaseGun">
     <defName>USAC_Gun_OpticInterceptor</defName>
-    <label>XM931 Pulsar II</label>
+    <label>pulse laser interceptor</label>
     <description>A high-power pulse beam system able to intercept low-altitude projectiles as readily as it cuts down infantry and armor. Weapon platforms built for urban warfare carry it widely as an anti-drone and anti-missile system.</description>
     <graphicData>
       <texPath>Things/Item/Equipment/WeaponRanged/USAC_Gun_Pluser</texPath>
@@ -212,7 +212,7 @@
 
   <DamageDef>
     <defName>USAC_BeamPluse</defName>
-    <label>beam</label>
+    <label>pulse beam</label>
     <workerClass>DamageWorker_AddInjury</workerClass>
     <externalViolence>true</externalViolence>
     <deathMessage>{0} has been burned to death by a pulse beam.</deathMessage>
@@ -231,7 +231,7 @@
 
   <ThingDef ParentName="BaseBullet">
     <defName>USAC_Bullet_BeamPluser</defName>
-    <label>pulser beam</label>
+    <label>pulse beam</label>
     <thingClass>Beam</thingClass>
     <graphicData>
       <texPath>Things/Projectile/Bullet_Small</texPath>

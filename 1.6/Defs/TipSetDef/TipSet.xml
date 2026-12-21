@@ -4,7 +4,7 @@
 		<defName>USAC_Bodybag</defName>
 		<tips>
 			<li>USAC trades in credit bonds rather than the silver everyone else on the rim uses.</li>
-			<li>When trading with USAC merchants, make sure your sealed bags are inside trade beacon range.</li>
+			<li>When trading with USAC merchants, make sure your body bags are inside trade beacon range.</li>
 			<li>Body bags only store and transport corpses - they don't preserve them. Build cold storage to slow decay, because USAC will not buy rotten corpses.</li>
 			<li>A body bag's value depends on the condition of the corpse inside. Recovering bodies quickly and refrigerating them pays far better than leaving them out in the open.</li>
 			<li>Only bags that already contain a corpse count toward your currency. Empty bags are worth nothing in trade.</li>
@@ -26,11 +26,11 @@
 	<TipSetDef>
 		<defName>USAC_Debt</defName>
 		<tips>
-			<li>USAC charges interest every 30 days - one corporate quarter. Make sure your colony has enough credit bonds on hand when settlement day arrives.</li>
+			<li>USAC charges debtors interest every 30 days - one corporate quarter. Make sure your colony has enough credit bonds on hand when settlement day arrives. The interest rate is the one agreed when the debt was signed.</li>
 			<li>Repaying more than 10% of the total principal in a single quarter incurs a surcharge that scales with the amount.</li>
 			<li>If you can't pay down the principal, at least keep enough income coming in to cover the quarterly interest.</li>
 			<li>USAC grants two grace periods on unpaid interest. The third default triggers forced collection.</li>
-			<li>If your debt is about to become unpayable, consider leaving this planet while you still can.</li>
+			<li>If your debts have piled up to the point where you can no longer pay the interest, consider escaping this planet before the collection team arrives.</li>
 		</tips>
 	</TipSetDef>
 

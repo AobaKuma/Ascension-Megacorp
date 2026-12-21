@@ -2,7 +2,7 @@
 <Defs>
   <AbilityDef>
     <defName>USAC_APS</defName>
-    <label>APS</label>
+    <label>active protection system</label>
     <description>Activate the active protection system, intercepting nearby slow-moving and explosive projectiles for a short time.</description>
     <iconPath>UI/Abilities/USAC_APS</iconPath>
     <aiCanUse>true</aiCanUse>

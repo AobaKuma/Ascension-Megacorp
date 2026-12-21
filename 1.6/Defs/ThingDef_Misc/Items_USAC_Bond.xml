@@ -4,7 +4,7 @@
     <!-- USAC Currency Category -->
     <ThingCategoryDef>
         <defName>USAC_Currency</defName>
-        <label>USAC currency</label>
+        <label>credit bonds</label>
         <parent>Items</parent>
     </ThingCategoryDef>
 

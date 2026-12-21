@@ -4,7 +4,7 @@
         <defName>USAC_HESCO</defName>
         <label>HESCO wall</label>
         <!-- 一種由可折疊的金屬絲網容器和重型織物內襯製成的掩體牆。通常被用作臨時或半永久性的堤壩或防爆牆。 -->
-        <description>A barrier made from a collapsible wire mesh cage lined with heavy-duty fabric and filled with earth. Used as a temporary or semi-permanent dike or blast wall.</description>
+        <description>A barrier made of collapsible wire mesh containers lined with heavy-duty fabric. Usually used as a temporary or semi-permanent dike or blast wall.</description>
         <thingClass>Building</thingClass>
         <uiIconScale>0.9</uiIconScale>
         <graphicData>

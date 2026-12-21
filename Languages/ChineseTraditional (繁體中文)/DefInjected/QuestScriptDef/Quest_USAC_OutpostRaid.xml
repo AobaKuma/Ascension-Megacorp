@@ -92,7 +92,7 @@
   </USAC_OpportunitySite_OutpostRaid.root.nodes.GenerateSite.singleSitePartRules.slateRef>
   <!-- EN: Operation compromised: [resolvedQuestName] -->
   <USAC_OpportunitySite_OutpostRaid.root.nodes.EnemyEscaped.node.nodes.Letter.label.slateRef>行動暴露：[resolvedQuestName]</USAC_OpportunitySite_OutpostRaid.root.nodes.EnemyEscaped.node.nodes.Letter.label.slateRef>
-  <!-- EN: Hostiles have escaped from the target site. The operation has been compromised. [siteFaction_name] will learn of your attack. -->
+  <!-- EN: At least one hostile witness has escaped from the target site. The operation has failed. [siteFaction_name] will learn of your attack. -->
   <USAC_OpportunitySite_OutpostRaid.root.nodes.EnemyEscaped.node.nodes.Letter.text.slateRef>至少一名敵對目擊者從目標地點逃脫。行動已失敗。[siteFaction_name]將會得知你的攻擊行為。</USAC_OpportunitySite_OutpostRaid.root.nodes.EnemyEscaped.node.nodes.Letter.text.slateRef>
   <!-- EN: Quest expired: [resolvedQuestName] -->
   <USAC_OpportunitySite_OutpostRaid.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>任務過期：[resolvedQuestName]</USAC_OpportunitySite_OutpostRaid.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>

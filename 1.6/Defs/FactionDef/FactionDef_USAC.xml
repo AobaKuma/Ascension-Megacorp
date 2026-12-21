@@ -4,7 +4,7 @@
     <FactionDef ParentName="FactionBase">
         <defName>USAC_Faction</defName>
         <label>United Stellar Armament Company</label>
-        <description>A profit-driven bloc of resource developers and armed trading houses. It comes from a world that colonization dragged into enlightenment and then into interstellar reach, where countless vast corporations fused - through military dominance and one merger after another - into this man-eating leviathan. Its purpose here is simple: secure a foothold, and prepare to take the whole surface.</description>
+        <description>A profit-driven bloc of resource developers and armed trading houses. It comes from a near-midworld that a colonial fleet aided and enlightened until it could reach the stars. There, countless vast corporations used military dominance and one merger after another to create this man-eating leviathan. Its goal here is to secure a foothold and quietly prepare for wider control of the surface.</description>
         <pawnSingular>operative</pawnSingular>
         <pawnsPlural>operatives</pawnsPlural>
         <categoryTag>USAC</categoryTag>

@@ -3,7 +3,7 @@
 
   <ThingDef ParentName="BaseBullet">
     <defName>USAC_Bullet_GrenadeRound</defName>
-    <label>programmable shaped charge</label>
+    <label>programmable grenade</label>
     <thingClass>Fortified.Projectile_ConeExplosive</thingClass>
     <projectile>
       <speed>40</speed>
@@ -120,7 +120,7 @@
   <ThingDef ParentName="USAC_BaseGun">
     <defName>USAC_Gun_OSW</defName>
     <label>objective sniper weapon</label>
-    <description>The Project OSW M109 "Payload", a sniper grenade launcher carried by exoskeleton infantry. Its shaped-charge grenades are placed precisely enough to strip a target's surface armor and external sensors.</description>
+    <description>The M109 "Payload", a sniper grenade launcher proposed under Project OSW, carried and used by exoskeleton infantry. It fires advanced programmable grenades to strike with precision and damage a target's surface armor and external sensors.</description>
     <graphicData>
       <texPath>Things/Item/Equipment/WeaponRanged/USAC_Gun_OSW</texPath>
       <drawSize>1.4</drawSize>
@@ -194,7 +194,7 @@
   <ThingDef ParentName="USAC_BaseGun">
     <defName>USAC_Gun_ACSW</defName>
     <label>advanced support weapon</label>
-    <description>The Project ACSW M307 "Terminator", a lightweight automatic grenade launcher that walks fragmentation grenades across infantry formations. An exoskeleton is required to carry both the weapon and its ammunition.</description>
+    <description>The M307 "Terminator", one of the final products of Project ACSW, is a lightweight automatic grenade launcher firing advanced programmable grenades. It is heavy enough that carrying its ammunition requires an exoskeleton.</description>
     <graphicData>
       <texPath>Things/Item/Equipment/WeaponRanged/USAC_Gun_ACSW</texPath>
       <drawSize>1.4</drawSize>

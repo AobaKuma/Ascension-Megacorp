@@ -4,7 +4,7 @@
   <!-- EN: armor plate -->
   <USAC_ArmourPlate.label>armor plate</USAC_ArmourPlate.label>
   
-  <!-- EN: Battery -->
+  <!-- EN: battery -->
   <USAC_Battery.label>battery</USAC_Battery.label>
   
   <!-- EN: chassis -->
@@ -16,7 +16,7 @@
   <!-- EN: phased scanning sensor -->
   <USAC_HeadRadar.label>phased scanning sensor</USAC_HeadRadar.label>
   
-  <!-- EN: chassis -->
-  <USAC_HeavyChassis.label>chassis</USAC_HeavyChassis.label>
+  <!-- EN: heavy chassis -->
+  <USAC_HeavyChassis.label>heavy chassis</USAC_HeavyChassis.label>
   
 </LanguageData>

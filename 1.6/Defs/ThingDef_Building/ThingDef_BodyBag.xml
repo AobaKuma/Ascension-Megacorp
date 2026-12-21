@@ -4,7 +4,7 @@
     <ThingDef ParentName="BuildingBase">
         <defName>USAC_CorpseBag</defName>
         <label>body bag</label>
-        <description>A fabric bag for sealing and transporting wetware material. It keeps large numbers of bodies stored hygienically and stacked tight through cold-chain transport. It also serves as a substitute for currency when dealing with armed companies engaged in peaceful development and scientific research.</description>
+        <description>A fabric bag for sealing and transporting corpses, used to store large numbers of bodies hygienically and to stack them tightly in cold-chain transport. It can be used as a substitute for currency when trading with armed groups, who put it to peaceful development and scientific research.</description>
         <thingClass>USAC.Building_CorpseBag</thingClass>
         <graphicData>
             <texPath>Things/Building/CorpseBag/CorpseBagEmpty</texPath>

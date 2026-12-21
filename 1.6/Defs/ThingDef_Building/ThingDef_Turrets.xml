@@ -50,7 +50,7 @@
     <ThingDef ParentName="USAC_BaseTurretBuilding">
         <defName>USAC_Turret_HMG</defName>
         <label>heavy sentry gun</label>
-        <description>A general-purpose heavy machine gun built on a lightweight composite frame, found on weapon platforms and fixed defenses everywhere. Long ago it was a highly successful replacement for the M2 heavy machine gun.</description>
+        <description>An advanced large-caliber turret that finds and engages targets without any external power. Megacorporations use it widely for long-term surveillance of their private land and for driving off trespassers.</description>
         <graphicData>
             <texPath>Things/Building/Turrets/USAC_HeavyMachineGunMounted</texPath>
             <graphicClass>Graphic_Single</graphicClass>

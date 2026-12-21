@@ -2,10 +2,10 @@
 <LanguageData>
   
   <!-- EN: resupplying {0} with {1}. -->
-  <USAC_ResupplyMech.reportString>正在用{1}整备{0}</USAC_ResupplyMech.reportString>
+  <USAC_ResupplyMech.reportString>正在使用{1}整备{0}</USAC_ResupplyMech.reportString>
   
   <!-- EN: using {0} on {1}. -->
-  <USAC_UseItemOnTarget.reportString>正在使用 {0} 於 {1}。</USAC_UseItemOnTarget.reportString>
+  <USAC_UseItemOnTarget.reportString>正在对{1}使用{0}。</USAC_UseItemOnTarget.reportString>
   
   <!-- EN: detonating MICLIC. -->
   <USAC_WaitDetonate.reportString>引爆线性排爆索</USAC_WaitDetonate.reportString>

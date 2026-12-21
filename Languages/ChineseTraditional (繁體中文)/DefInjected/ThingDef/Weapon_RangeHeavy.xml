@@ -4,7 +4,7 @@
   <!-- EN: 35mm APDS round -->
   <USAC_Bullet_35mmAPDS.label>35毫米脫殼穿甲彈</USAC_Bullet_35mmAPDS.label>
   
-  <!-- EN: 35mm chain round -->
+  <!-- EN: 35mm chain gun round -->
   <USAC_Bullet_BushmasterRound.label>35毫米鏈砲彈</USAC_Bullet_BushmasterRound.label>
   
   <!-- EN: heavy autocannon round -->
@@ -15,7 +15,7 @@
   
   <!-- EN: Bushmaster autocannon -->
   <USAC_Gun_BushmasterAC.label>巨蝮蛇鏈砲</USAC_Gun_BushmasterAC.label>
-  <!-- EN: An M901 "Bushmaster III" large-caliber chain cannon designed for mounting on armored vehicles and aircraft. Capable of firing large-caliber depleted uranium autocannon rounds that can inflict devastating damage against infantry and lightly armored units. Provides devastating anti-personnel and anti-armor capabilities. -->
+  <!-- EN: An M901 "Bushmaster III" large-caliber chain cannon, built to be mounted on armored vehicles and aircraft. It fires depleted uranium autocannon rounds that tear through infantry and light armor alike. -->
   <USAC_Gun_BushmasterAC.description>M901"巨蝮蛇III"，一種設計搭載於裝甲車輛與航空器的大口徑鏈砲，能夠發射大口徑貧鈾機砲彈來對步兵及輕型裝甲單位造成相當毀滅性的破壞。</USAC_Gun_BushmasterAC.description>
   <!-- EN: stock -->
   <USAC_Gun_BushmasterAC.tools.stock.label>槍托</USAC_Gun_BushmasterAC.tools.stock.label>
@@ -25,7 +25,7 @@
   
   <!-- EN: Cobra assault cannon -->
   <USAC_Gun_CobraAC.label>眼鏡蛇突擊砲</USAC_Gun_CobraAC.label>
-  <!-- EN: A large-scale assault rifle designed to provide suppressive fire. Commonly used as the standard weapon for medium Automatroids, it can also be wielded by large augmented humans or soldiers wearing heavy exoskeletons. The weapon's high rate of fire makes it effective for sustained suppression against infantry targets. -->
+  <!-- EN: A large-scale assault rifle designed to provide suppressive fire. Standard armament for medium automatroids, it can also be wielded by large augmented humans or soldiers wearing heavy exoskeletons. The weapon's high rate of fire makes it effective for sustained suppression against infantry targets. -->
   <USAC_Gun_CobraAC.description>一種由大型單位握持使用的重型突擊步槍，設計用於提供壓制火力。通常用作中型機兵的標準武器，也可由大型強化人類或穿著重型外骨骼的士兵使用。該武器的高射速使其對步兵目標的持續壓制非常有效。</USAC_Gun_CobraAC.description>
   <!-- EN: stock -->
   <USAC_Gun_CobraAC.tools.stock.label>槍托</USAC_Gun_CobraAC.tools.stock.label>
@@ -35,7 +35,7 @@
   
   <!-- EN: Torchwood recoilless rifle -->
   <USAC_Gun_TorchwoodRR.label>火炬木無後座力炮</USAC_Gun_TorchwoodRR.label>
-  <!-- EN: M40A3 "Torchwood", a heavy recoilless rifle with automatic loading system. Due to its lightweight characteristics derived from recoilless operation, it serves as an effective anti-fortification weapon with its explosive frag shell. Capable of devastating infantry demolish and structural destruction. -->
+  <!-- EN: The M40A3 "Torchwood", a recoilless weapon system with an automatic loader. Recoilless operation keeps it light, which makes it a highly effective weapon against fortifications and infantry. Its explosive fragmentation shells devastate infantry and destroy structures. -->
   <USAC_Gun_TorchwoodRR.description>M40A3"火炬木"，一種配備自動裝彈機的無後座力武器系統。由於無後座力操作所具有的輕量級特性因此是一種十分有效的反工事與反步兵武器。配合其爆炸破片彈可作為有效的反工事武器，能夠對步兵造成毀滅性打擊並摧毀建築物。</USAC_Gun_TorchwoodRR.description>
   <!-- EN: stock -->
   <USAC_Gun_TorchwoodRR.tools.stock.label>槍托</USAC_Gun_TorchwoodRR.tools.stock.label>
@@ -45,7 +45,7 @@
   
   <!-- EN: Viper DMR -->
   <USAC_Gun_ViperDMR.label>蝮蛇射手步槍</USAC_Gun_ViperDMR.label>
-  <!-- EN: An M905 "Viper" large-caliber precision anti-materiel weapon system using autocannon ammunition. Designed to be mounted on medium Automatroids as an anti-materiel weapon, it can also be wielded by large augmented humans or soldiers wearing heavy exoskeletons. Excels at long-range precision strikes against armored targets. -->
+  <!-- EN: An M905 "Viper" large-caliber precision anti-materiel weapon system using autocannon ammunition. Designed to be mounted on medium automatroids, it can also be wielded by large augmented humans or soldiers wearing heavy exoskeletons. Excels at long-range precision strikes against armored targets. -->
   <USAC_Gun_ViperDMR.description>M905"蝮蛇"，一種大口徑精密武器系統，使用機關砲彈藥。設計用於作為反器材武器安裝在中型機兵上，也可由大型強化人類或穿著重型外骨骼的士兵使用。擅長對裝甲目標進行遠距離精密打擊。</USAC_Gun_ViperDMR.description>
   <!-- EN: stock -->
   <USAC_Gun_ViperDMR.tools.stock.label>槍托</USAC_Gun_ViperDMR.tools.stock.label>

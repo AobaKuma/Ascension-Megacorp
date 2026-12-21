@@ -2,9 +2,9 @@
 <LanguageData>
   
   <!-- EN: M7 "Cobalt" -->
-  <USAC_Mech_Cobalt.label>M7「钴合金」</USAC_Mech_Cobalt.label>
-  <!-- EN: A medium quadruped cargo mech with integrated machine gun. Features shotgun-resistant armor plating, cargo hauling capability, and smoke grenade deployment system. -->
-  <USAC_Mech_Cobalt.description>一种被用於在都市战环境中携带重火力来支援步兵推进与扫荡火力点的中型四足机兵平台，通常会安装自动榴弹发射器或一杆高精度自动炮来有效的清除建筑楼层中的定点阵地。在地球时代由於该型机兵在街上镇压暴徒时能够靠着外壳无视燃烧弹的点燃，其全身燃烧时不为所动的压迫感也被人昵称为地狱犬。</USAC_Mech_Cobalt.description>
+  <USAC_Mech_Cobalt.label>M7“钴合金”</USAC_Mech_Cobalt.label>
+  <!-- EN: A medium quadruped mech platform that carries heavy firepower in urban combat, supporting infantry advances and clearing out firing positions. It is usually fitted with an automatic grenade launcher or a high-precision autocannon to knock out fixed positions on the upper floors of buildings. Back on Earth, its shell ignored incendiaries while it suppressed rioters in the streets, and the menace of a machine walking on unmoved while fully ablaze earned it the nickname "hellhound." -->
+  <USAC_Mech_Cobalt.description>一种在城市战环境中携带重火力，支援步兵推进与扫荡火力点的中型四足机兵平台，通常会安装自动榴弹发射器或一门高精度机关炮，以有效清除建筑楼层中的定点阵地。在地球时代，该型机兵在街头镇压暴徒时能靠外壳无视燃烧弹，全身燃烧却不为所动的压迫感让人们昵称它为地狱犬。</USAC_Mech_Cobalt.description>
   <!-- EN: head -->
   <USAC_Mech_Cobalt.tools.head.label>头部</USAC_Mech_Cobalt.tools.head.label>
   

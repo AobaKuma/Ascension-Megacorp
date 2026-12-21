@@ -3,9 +3,9 @@
     <ScenarioDef ParentName="ScenarioBase">
         <defName>USAC_ScenarioDebtStart</defName>
         <label>The Debt Squad</label>
-        <description>Four people bound by USAC contracts hit atmosphere in a failing line of drop pods: a debt inheritor, a laid-off mech technician, a former security hand, and a frontier laborer who signed every waiver put in front of them. None of them were meant to lead a colony. All of them were built to survive hard terms. On this rimworld, a contract means nothing unless you can defend it.</description>
+        <description>Four colonists under contract to USAC hit atmosphere in failing drop pods: a debt inheritor, a laid-off mech technician, a former security guard, and a plain frontier laborer. They signed every waiver put in front of them and joined the frontier project in debt. Their lives on their homeworld proved they were born to survive harsh terms. They left home for freedom... and more debt.</description>
         <scenario>
-            <summary>Four USAC-bound survivors - debt, layoffs, hard war experience and frontier contracts - thrown together into one desperate start.</summary>
+            <summary>Four survivors bound to USAC. Debt, layoffs, war experience and organ donation contracts gave them a desperate start.</summary>
             <parts>
                 <li Class="USAC.ScenPart_USACDebt">
                     <def>USAC_ScenPart_Debt</def>

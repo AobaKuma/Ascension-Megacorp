@@ -13,8 +13,8 @@
   
   <!-- EN: M110 "Omaha" order -->
   <USAC_MechOrder_Omaha.label>M110 "Omaha" order</USAC_MechOrder_Omaha.label>
-  <!-- EN: A USAC military contract for one M110 "Omaha" amphibious assault mech. Once purchased, an inactive mech is delivered by drop pod. -->
-  <USAC_MechOrder_Omaha.description>A USAC military contract for one M110 "Omaha" amphibious assault mech. Once purchased, an inactive mech is delivered by drop pod.</USAC_MechOrder_Omaha.description>
+  <!-- EN: A USAC military contract for one M110 "Omaha" super-heavy anti-fortification mech. Once purchased, an inactive mech is delivered by drop pod. -->
+  <USAC_MechOrder_Omaha.description>A USAC military contract for one M110 "Omaha" super-heavy anti-fortification mech. Once purchased, an inactive mech is delivered by drop pod.</USAC_MechOrder_Omaha.description>
   
   <!-- EN: M939 "Paraman" order -->
   <USAC_MechOrder_Paraman.label>M939 "Paraman" order</USAC_MechOrder_Paraman.label>

@@ -5,7 +5,7 @@
   <ThingDef ParentName="MechanitorImplantBase" MayRequire="Ludeon.Rimworld.Biotech">
     <defName>USAC_TempMechlink</defName>
     <label>mechlink serum</label>
-    <description>A neuro-augment serum that forms a temporary neural interface, linking the user to the USAC satellite network for mech control on a subscription basis. It functions only while brain activity continues.</description>
+    <description>A neuro-augment serum. The neural nanomachines it contains form an interface in the brain and establish a psychic link with the USAC satellite network in orbit, providing mech control and bandwidth VPN proxy services on a quarterly subscription. Further doses taken during the service period extend it. Note that if the user's brain activity stops, the service ends at once and any remaining subscription time is lost.</description>
     <thingClass>Mechlink</thingClass>
     <descriptionHyperlinks>
       <HediffDef>MechlinkImplant</HediffDef>
@@ -60,7 +60,7 @@
   <HediffDef MayRequire="Ludeon.Rimworld.Biotech">
     <defName>USAC_TempMechlinkTrigger</defName>
     <hediffClass>HediffWithComps</hediffClass>
-    <label>temporary mechlink</label>
+    <label>neural mechlink</label>
     <description>A subscription bandwidth service running over the USAC satellite network. Provides 6 bandwidth, and is lost on brain death or when the subscription expires.</description>
     <defaultLabelColor>(0.5, 0.8, 1.0)</defaultLabelColor>
     <isBad>false</isBad>
@@ -95,7 +95,7 @@
     <defName>USAC_TempMechlinkKillSwitch</defName>
     <hediffClass>HediffWithComps</hediffClass>
     <label>mechlink kill switch</label>
-    <description>Overloads the interface on the user's death, destroying the mechlink.</description>
+    <description>A self-destruct protocol that overloads the interface on the user's death, destroying the physical link.</description>
     <defaultLabelColor>(0.8, 0.8, 0.35)</defaultLabelColor>
     <initialSeverity>1</initialSeverity>
     <isBad>false</isBad>

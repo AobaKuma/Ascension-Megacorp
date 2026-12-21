@@ -10,8 +10,8 @@
   
   <!-- EN: M110 "Omaha" -->
   <USAC_Mech_Omaha.label>M110 "Omaha"</USAC_Mech_Omaha.label>
-  <!-- EN: An amphibious assault mech equally at home on land and in water, providing close and mid-range fire support for USAC operations. Built on the Krepost heavy walker chassis. -->
-  <USAC_Mech_Omaha.description>An amphibious assault mech equally at home on land and in water, providing close and mid-range fire support for USAC operations. Built on the Krepost heavy walker chassis.</USAC_Mech_Omaha.description>
+  <!-- EN: A super-heavy breaching mech designed to clear mines and sweep ambushes along supply routes. It has a massive mineclearing shovel and a pair of rocket-towed line charges for clearing obstacles at range. Built to demolish structures and fortifications, it also carries enough firepower of its own to deal with irregulars and guerrilla armored vehicles that get too close. -->
+  <USAC_Mech_Omaha.description>A super-heavy breaching mech designed to clear mines and sweep ambushes along supply routes. It has a massive mineclearing shovel and a pair of rocket-towed line charges for clearing obstacles at range. Built to demolish structures and fortifications, it also carries enough firepower of its own to deal with irregulars and guerrilla armored vehicles that get too close.</USAC_Mech_Omaha.description>
   <!-- EN: mechanical head -->
   <USAC_Mech_Omaha.tools.mechanical_head.label>mechanical head</USAC_Mech_Omaha.tools.mechanical_head.label>
   <!-- EN: left leg -->

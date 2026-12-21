@@ -1,8 +1,8 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
   
-  <!-- EN: APS -->
-  <USAC_APS.label>APS</USAC_APS.label>
+  <!-- EN: active protection system -->
+  <USAC_APS.label>active protection system</USAC_APS.label>
   <!-- EN: Activate the active protection system, intercepting nearby slow-moving and explosive projectiles for a short time. -->
   <USAC_APS.description>Activate the active protection system, intercepting nearby slow-moving and explosive projectiles for a short time.</USAC_APS.description>
   

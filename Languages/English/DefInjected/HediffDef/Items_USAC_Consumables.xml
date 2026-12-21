@@ -3,9 +3,9 @@
   
   <!-- EN: analgesic effect -->
   <USAC_PainReliefIngestion.label>analgesic effect</USAC_PainReliefIngestion.label>
-  <!-- EN: A slow-release analgesic taken in with a B-ration. -->
-  <USAC_PainReliefIngestion.description>A slow-release analgesic taken in with a B-ration.</USAC_PainReliefIngestion.description>
-  <!-- EN: analgesic effect from a ration -->
-  <USAC_PainReliefIngestion.labelNoun>analgesic effect from a ration</USAC_PainReliefIngestion.labelNoun>
+  <!-- EN: A slow-release analgesic phase triggered by a recently eaten B-ration. Pain is dulled for several hours while the body stays fully able to act. -->
+  <USAC_PainReliefIngestion.description>A slow-release analgesic phase triggered by a recently eaten B-ration. Pain is dulled for several hours while the body stays fully able to act.</USAC_PainReliefIngestion.description>
+  <!-- EN: an analgesic effect from a B-ration -->
+  <USAC_PainReliefIngestion.labelNoun>an analgesic effect from a B-ration</USAC_PainReliefIngestion.labelNoun>
   
 </LanguageData>

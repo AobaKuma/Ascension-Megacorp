@@ -53,7 +53,7 @@
     <thingDef>USAC_Gun_AssaultRifle</thingDef>
     <category>WEAPON</category>
     <subLabel>RIFLE // Infantry Light</subLabel>
-    <description>An advanced automatic rifle. Standard issue for USAC infantry, it strikes what marketing calls the perfect "corporate balance" between accuracy, firepower and weight.</description>
+    <description>Standard issue for USAC marines and hired riflemen, it strikes the perfect "corporate balance" between accuracy, firepower and weight.</description>
     <orderable>true</orderable>
   </USAC.USACProductDef>
 
@@ -79,11 +79,11 @@
 
   <USAC.USACProductDef>
     <defName>USAC_Product_SABR</defName>
-    <label>M29 SABR</label>
+    <label>Advanced battle rifle</label>
     <thingDef>USAC_Gun_BattleRifle</thingDef>
     <category>WEAPON</category>
     <subLabel>OICW // Composite System</subLabel>
-    <description>A modular integrated rifle system. It combines a high-precision rifle with a 20mm grenade launcher, enabling engagement of threats at multiple ranges and behind cover.</description>
+    <description>The M29 "SABR" modular integrated rifle system. It combines a high-precision rifle with a 25mm grenade launcher, able to deal with threats at any range and behind cover.</description>
     <orderable>true</orderable>
   </USAC.USACProductDef>
 
@@ -92,14 +92,14 @@
     <label>Cobra assault cannon</label>
     <thingDef>USAC_Gun_CobraAC</thingDef>
     <category>WEAPON</category>
-    <subLabel>AUTOCANNON // Suppression Cannon</subLabel>
-    <description>The Cobra autocannon. Commonly mounted on mech infantry or heavy exoskeletons, delivering devastating sustained area fire.</description>
+    <subLabel>AUTOCANNON // Assault Cannon</subLabel>
+    <description>A large assault rifle mostly carried by mechs or heavy exoskeletons, delivering devastating sustained area fire.</description>
     <orderable>true</orderable>
   </USAC.USACProductDef>
 
   <USAC.USACProductDef>
     <defName>USAC_Product_Viper</defName>
-    <label>Viper DMR</label>
+    <label>Viper anti-materiel rifle</label>
     <thingDef>USAC_Gun_ViperDMR</thingDef>
     <category>WEAPON</category>
     <subLabel>AMR // Anti-Materiel Interdiction</subLabel>
@@ -109,7 +109,7 @@
 
   <USAC.USACProductDef>
     <defName>USAC_Product_Bushmaster</defName>
-    <label>Bushmaster III</label>
+    <label>Bushmaster III chain gun</label>
     <thingDef>USAC_Gun_BushmasterAC</thingDef>
     <category>WEAPON</category>
     <subLabel>CHAIN-CANNON // Chain Cannon</subLabel>
@@ -154,7 +154,7 @@
     <thingDef>USAC_Bond</thingDef>
     <category>SUPPLY</category>
     <subLabel>DOCUMENTS // Credit Assets</subLabel>
-    <description>A special high-toughness fiber paper voucher issued by USAC dealers during trade with ground factions. Printed with special ink, it includes anti-counterfeit markings and registered ownership data. Remaining value from purchases and equipment sales can be converted into this fixed-purchasing-power certificate for future transactions. Because it is registered, only the listed owner can use it, which makes this remarkably durable piece of paper all but useless to any other faction on the rim.</description>
+    <description>A special high-toughness fiber paper voucher issued by USAC dealers during trade with ground factions. Printed with special ink, it includes anti-counterfeit markings and registered ownership data. Remaining value from purchases and equipment sales can be converted into this fixed-purchasing-power certificate for future transactions.</description>
   </USAC.USACProductDef>
 
   <USAC.USACProductDef>
@@ -163,7 +163,7 @@
     <thingDef>USAC_NeuroBooster</thingDef>
     <category>SUPPLY</category>
     <subLabel>PHARMACEUTICAL // Neural Regulation</subLabel>
-    <description>A neural enhancement drug (Neuro Augment Serum). Embedded nanomachines improve neural activity and rational cognition, making it a common performance enhancer for USAC technical workers and military personnel. As nanomachines gradually deactivate over time, users may experience agitation and emotional instability, and in rare susceptible individuals, low nanomachine activity has been known to trigger unexplained anaphylactic shock. After first use, regular continued dosing is required to maintain nanomachine activity.</description>
+    <description>A neural enhancement drug that increases control bandwidth. The nanomachines it contains heighten neural activity and rational thought, making it a very common work aid among USAC technicians and military personnel.</description>
     <orderable>true</orderable>
     <maxOrderCount>75</maxOrderCount>
   </USAC.USACProductDef>
@@ -174,24 +174,24 @@
     <thingDef>USAC_TempMechlink</thingDef>
     <category>SUPPLY</category>
     <subLabel>SYSTEM // Key Protocol</subLabel>
-    <description>A neural enhancement drug (Neuro Augment Serum). Its neural nanomachines form a direct brain interface and open psychic communication with the USAC orbital satellite network. It provides mech control and bandwidth VPN proxy services through a quarterly subscription model. Additional doses can extend service duration during active coverage, but if the user's brain activity ceases, mech-control services terminate immediately and all remaining subscription time is cleared.</description>
+    <description>A neural enhancement drug that lets its user control mechanoids. Its neural nanomachines form an interface in the brain and use psychic communication to link with the USAC satellite network in orbit. It provides mech control and bandwidth VPN proxy services through a quarterly subscription. Additional doses can extend the service while it is active.</description>
     <orderable>true</orderable>
     <maxOrderCount>10</maxOrderCount>
   </USAC.USACProductDef>
 
   <USAC.USACProductDef>
     <defName>USAC_Product_Battery</defName>
-    <label>Disposable battery</label>
+    <label>Disposable fast-charge battery</label>
     <thingDef>USAC_DisposableBattery</thingDef>
     <category>SUPPLY</category>
     <subLabel>ELECTRONICS // Power Module</subLabel>
-    <description>A round single-use battery that can rapidly fully charge mechanized units. To prevent users from illegally modifying and reusing charging hardware, it is designed to short-circuit and self-destruct after discharge.</description>
+    <description>A round single-use battery that can rapidly bring mechanoids to full charge. To keep users from modifying the charging unit for reuse and creating a safety hazard, it is designed to short-circuit and melt down once discharged.</description>
     <orderable>true</orderable>
   </USAC.USACProductDef>
 
   <USAC.USACProductDef>
     <defName>USAC_Product_RepairKit</defName>
-    <label>Repair tool</label>
+    <label>Nano repair tool</label>
     <thingDef>USAC_DisposableRepairTool</thingDef>
     <category>SUPPLY</category>
     <subLabel>CONSUMABLES // Nano Repair</subLabel>
@@ -205,13 +205,13 @@
     <thingDef>USAC_Apparel_ExoSkeleton</thingDef>
     <category>APPAREL</category>
     <subLabel>EXO-SKELETON // Powered Frame</subLabel>
-    <description>An exoskeleton unit that can mount plasteel inserts for defense, though its protection falls off as the inserts wear down. This motor-driven powered frame allows personnel to lift and operate heavy weapon systems.</description>
+    <description>A medium powered exoskeleton that can mount plasteel plates for protection. This motor-driven powered frame allows personnel to lift and operate heavy weapon systems.</description>
     <orderable>true</orderable>
   </USAC.USACProductDef>
 
   <USAC.USACProductDef>
     <defName>USAC_Product_MeleeHelmet</defName>
-    <label>Gladiator helmet</label>
+    <label>Close-combat helmet</label>
     <thingDef>USAC_Apparel_MeleeHelmet</thingDef>
     <category>APPAREL</category>
     <subLabel>HEADWEAR // Close-Quarters</subLabel>

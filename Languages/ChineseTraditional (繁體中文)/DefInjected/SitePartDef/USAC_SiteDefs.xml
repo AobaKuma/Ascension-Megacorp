@@ -9,7 +9,7 @@
   <USAC_NeutralOutpost.approachingReportString>正在突擊{0}</USAC_NeutralOutpost.approachingReportString>
   <!-- EN: Attack {0} -->
   <USAC_NeutralOutpost.approachOrderString>突擊{0}</USAC_NeutralOutpost.approachOrderString>
-  <!-- EN: There is an enemy outpost in this area. -->
+  <!-- EN: There is an outpost in this area. -->
   <USAC_NeutralOutpost.arrivedLetter>這片區域存在一個前哨站。</USAC_NeutralOutpost.arrivedLetter>
   
 </LanguageData>

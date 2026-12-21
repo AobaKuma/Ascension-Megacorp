@@ -5,7 +5,7 @@
 		<defName>USAC_Civilian01</defName>
 		<title>resource gatherer</title>
 		<titleShort>gatherer</titleShort>
-		<description>[PAWN_nameDef] spent years pulling valuable resources out of hostile rimworld ground. [PAWN_pronoun] developed a sharp instinct for finding deposits and a steady hand on heavy excavation gear, and is used to backbreaking work in conditions that would flatten an ordinary colonist.</description>
+		<description>[PAWN_nameDef] spent years pulling valuable resources out of hostile rimworld ground. [PAWN_pronoun] developed a sharp instinct for finding deposits and running heavy excavation gear, and is used to hard labor in harsh conditions.</description>
 		<slot>Adulthood</slot>
 		<spawnCategories>
 			<li>USAC_Common</li>
@@ -27,7 +27,7 @@
         <defName>USAC_Civilian02</defName>
         <title>survival expert</title>
         <titleShort>survivalist</titleShort>
-        <description>[PAWN_nameDef] joined the great colonization effort and ended up on a rimworld. [PAWN_pronoun] is among the most experienced colonists in the colonization force, having lived through more settlement attempts - successful and otherwise - than most people ever hear about.</description>
+        <description>[PAWN_nameDef] was already a trained survival expert before joining a frontier project. In the armed groups' ground mission teams, members like [PAWN_objective] usually handle frontline exploration and first contact.</description>
         <slot>Adulthood</slot>
         <spawnCategories>
             <li>USAC_Common</li>

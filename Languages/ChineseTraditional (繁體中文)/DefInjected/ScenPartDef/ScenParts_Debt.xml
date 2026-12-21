@@ -1,9 +1,9 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
   
-  <!-- EN: USAC 債務合約 -->
+  <!-- EN: USAC debt contract -->
   <USAC_ScenPart_Debt.label>債務合約</USAC_ScenPart_Debt.label>
-  <!-- EN: 在遊戲開始時攜帶指定的 USAC 初始債務。 -->
+  <!-- EN: Start the game carrying a set amount of USAC debt. -->
   <USAC_ScenPart_Debt.description>在遊戲開始時攜帶指定的初始債務。</USAC_ScenPart_Debt.description>
   
 </LanguageData>

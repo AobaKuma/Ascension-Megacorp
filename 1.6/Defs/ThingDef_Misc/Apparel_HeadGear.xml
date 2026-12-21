@@ -61,7 +61,7 @@
 
   <ThingDef ParentName="USAC_HelmetBase">
     <defName>USAC_Apparel_AssaultHelmet</defName>
-    <label>assault helmet</label>
+    <label>advanced assault helmet</label>
     <description>A lightweight tactical helmet built around a composite plasteel shell. Beyond its integrated ear protection, it takes a range of optional attachments.</description>
     <graphicData>
       <texPath>Things/Apparel/AssaultHelmet/Icon</texPath>
@@ -94,8 +94,8 @@
 
   <ThingDef ParentName="USAC_HelmetBase">
     <defName>USAC_Apparel_HeavyHelmet</defName>
-    <label>heavy helmet</label>
-    <description>A full-coverage composite plasteel helmet with reinforced frontal fragment protection. Machine gunners and heavy infantry wear it wherever the fighting on the contact line is heaviest.</description>
+    <label>advanced ballistic helmet</label>
+    <description>A composite plasteel helmet with reinforced frontal fragment protection. It is widely worn by support infantry who fight in plain view on the contact line, such as machine gunners and heavy infantry.</description>
     <graphicData>
       <texPath>Things/Apparel/HeavyHelmet/Icon</texPath>
     </graphicData>
@@ -122,7 +122,7 @@
 
   <ThingDef ParentName="USAC_HelmetBase">
     <defName>USAC_Apparel_MeleeHelmet</defName>
-    <label>gladiator helmet</label>
+    <label>advanced close-combat helmet</label>
     <description>A tactical helmet meant for fighting indoors. Its ballistic eyepieces shield the eyes from fragments and burns, though at some angles their reflections make aiming harder.</description>
     <graphicData>
       <texPath>Things/Apparel/MeleeHelmet/Icon</texPath>
@@ -151,8 +151,8 @@
 
   <ThingDef ParentName="USAC_HelmetBase">
     <defName>USAC_Apparel_NightVisionHelmet</defName>
-    <label>night vision helmet</label>
-    <description>A lightweight tactical helmet fitted with night vision goggles, which sharply improves shooting in the dark. Its forward center of gravity does slow the wearer's reactions at close range.</description>
+    <label>advanced night vision helmet</label>
+    <description>A lightweight tactical helmet fitted with a modular night vision device, which improves shooting ability and accuracy. Its forward center of gravity, however, slows the wearer's reactions in close combat.</description>
     <graphicData>
       <texPath>Things/Apparel/NightHelmet/Icon</texPath>
     </graphicData>

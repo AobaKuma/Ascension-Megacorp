@@ -3,12 +3,12 @@
   
   <!-- EN: mechlink kill switch -->
   <USAC_TempMechlinkKillSwitch.label>死亡板機</USAC_TempMechlinkKillSwitch.label>
-  <!-- EN: Destroys the mechlink upon user death by overloading the interface. -->
+  <!-- EN: A self-destruct protocol that overloads the interface on the user's death, destroying the physical link. -->
   <USAC_TempMechlinkKillSwitch.description>用戶死亡時通過過載接口銷毀物理連接的自毀協議。</USAC_TempMechlinkKillSwitch.description>
   
-  <!-- EN: temporary mechlink -->
+  <!-- EN: neural mechlink -->
   <USAC_TempMechlinkTrigger.label>神經機控連接</USAC_TempMechlinkTrigger.label>
-  <!-- EN: Subscription-based bandwidth control service via USAC satellite network. Provides 6 bandwidth. Lost upon brain death or service expiration. -->
+  <!-- EN: A subscription bandwidth service running over the USAC satellite network. Provides 6 bandwidth, and is lost on brain death or when the subscription expires. -->
   <USAC_TempMechlinkTrigger.description>通過USAC衛星網絡提供的基於訂閱的帶寬控制服務。提供6個帶寬。當用戶腦死亡或服務過期時將自動終止服務。</USAC_TempMechlinkTrigger.description>
   
 </LanguageData>

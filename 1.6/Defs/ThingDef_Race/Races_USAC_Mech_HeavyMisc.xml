@@ -103,7 +103,7 @@
   <ThingDef ParentName="USAC_BaseHeavyBipedMech">
     <defName>USAC_Mech_Omaha</defName>
     <label>M110 "Omaha"</label>
-    <description>An amphibious assault mech equally at home on land and in water, providing close and mid-range fire support for USAC operations. Built on the Krepost heavy walker chassis.</description>
+    <description>A super-heavy breaching mech designed to clear mines and sweep ambushes along supply routes. It has a massive mineclearing shovel and a pair of rocket-towed line charges for clearing obstacles at range. Built to demolish structures and fortifications, it also carries enough firepower of its own to deal with irregulars and guerrilla armored vehicles that get too close.</description>
     <statBases>
       <MoveSpeed>2.7</MoveSpeed>
       <ArmorRating_Sharp>1.1</ArmorRating_Sharp>

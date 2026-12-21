@@ -1,19 +1,19 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
   
-  <!-- EN: programmable shaped charge -->
-  <USAC_Bullet_GrenadeRound.label>programmable shaped charge</USAC_Bullet_GrenadeRound.label>
+  <!-- EN: programmable grenade -->
+  <USAC_Bullet_GrenadeRound.label>programmable grenade</USAC_Bullet_GrenadeRound.label>
   
   <!-- EN: advanced support weapon -->
   <USAC_Gun_ACSW.label>advanced support weapon</USAC_Gun_ACSW.label>
-  <!-- EN: The Project ACSW M307 "Terminator", a lightweight automatic grenade launcher that walks fragmentation grenades across infantry formations. An exoskeleton is required to carry both the weapon and its ammunition. -->
-  <USAC_Gun_ACSW.description>The Project ACSW M307 "Terminator", a lightweight automatic grenade launcher that walks fragmentation grenades across infantry formations. An exoskeleton is required to carry both the weapon and its ammunition.</USAC_Gun_ACSW.description>
+  <!-- EN: The M307 "Terminator", one of the final products of Project ACSW, is a lightweight automatic grenade launcher firing advanced programmable grenades. It is heavy enough that carrying its ammunition requires an exoskeleton. -->
+  <USAC_Gun_ACSW.description>The M307 "Terminator", one of the final products of Project ACSW, is a lightweight automatic grenade launcher firing advanced programmable grenades. It is heavy enough that carrying its ammunition requires an exoskeleton.</USAC_Gun_ACSW.description>
   <!-- EN: stock -->
   <USAC_Gun_ACSW.tools.stock.label>stock</USAC_Gun_ACSW.tools.stock.label>
   <!-- EN: barrel -->
   <USAC_Gun_ACSW.tools.barrel.label>barrel</USAC_Gun_ACSW.tools.barrel.label>
   
-  <!-- EN: Advanced battle rifle -->
+  <!-- EN: advanced battle rifle -->
   <USAC_Gun_BattleRifle.label>advanced battle rifle</USAC_Gun_BattleRifle.label>
   <!-- EN: The M29 "SABR", an infantry weapon platform combining an automatic rifle with a grenade launcher, capable of direct suppression and indirect support alike. It is heavy, but remarkably accurate - an ideal weapon for a small unit's designated gunner. -->
   <USAC_Gun_BattleRifle.description>The M29 "SABR", an infantry weapon platform combining an automatic rifle with a grenade launcher, capable of direct suppression and indirect support alike. It is heavy, but remarkably accurate - an ideal weapon for a small unit's designated gunner.</USAC_Gun_BattleRifle.description>
@@ -21,8 +21,8 @@
   
   <!-- EN: objective sniper weapon -->
   <USAC_Gun_OSW.label>objective sniper weapon</USAC_Gun_OSW.label>
-  <!-- EN: The Project OSW M109 "Payload", a sniper grenade launcher carried by exoskeleton infantry. Its shaped-charge grenades are placed precisely enough to strip a target's surface armor and external sensors. -->
-  <USAC_Gun_OSW.description>The Project OSW M109 "Payload", a sniper grenade launcher carried by exoskeleton infantry. Its shaped-charge grenades are placed precisely enough to strip a target's surface armor and external sensors.</USAC_Gun_OSW.description>
+  <!-- EN: The M109 "Payload", a sniper grenade launcher proposed under Project OSW, carried and used by exoskeleton infantry. It fires advanced programmable grenades to strike with precision and damage a target's surface armor and external sensors. -->
+  <USAC_Gun_OSW.description>The M109 "Payload", a sniper grenade launcher proposed under Project OSW, carried and used by exoskeleton infantry. It fires advanced programmable grenades to strike with precision and damage a target's surface armor and external sensors.</USAC_Gun_OSW.description>
   <!-- EN: stock -->
   <USAC_Gun_OSW.tools.stock.label>stock</USAC_Gun_OSW.tools.stock.label>
   <!-- EN: barrel -->

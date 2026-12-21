@@ -1,7 +1,7 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
   
-  <!-- EN: Radiotoxicity -->
+  <!-- EN: radiotoxicity -->
   <UASC_Radiotoxicity.label>radiotoxicity</UASC_Radiotoxicity.label>
   <!-- EN: {0} has died of radiation poisoning. -->
   <UASC_Radiotoxicity.deathMessage>{0} has died of radiation poisoning.</UASC_Radiotoxicity.deathMessage>

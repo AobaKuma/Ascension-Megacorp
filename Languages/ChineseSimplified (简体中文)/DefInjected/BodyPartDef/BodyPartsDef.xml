@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
   
-  <!-- EN: armour plate -->
+  <!-- EN: armor plate -->
   <USAC_ArmourPlate.label>装甲板</USAC_ArmourPlate.label>
   
-  <!-- EN: Battery -->
+  <!-- EN: battery -->
   <USAC_Battery.label>电池</USAC_Battery.label>
   
   <!-- EN: chassis -->
@@ -16,7 +16,7 @@
   <!-- EN: phased scanning sensor -->
   <USAC_HeadRadar.label>相控扫描传感器</USAC_HeadRadar.label>
   
-  <!-- EN: chassis -->
+  <!-- EN: heavy chassis -->
   <USAC_HeavyChassis.label>重型底盘</USAC_HeavyChassis.label>
   
 </LanguageData>

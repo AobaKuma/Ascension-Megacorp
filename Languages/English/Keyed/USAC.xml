@@ -3,9 +3,9 @@
 
     <!-- USAC Faction -->
 
-    <USAC_FactionName>A Rising Giant</USAC_FactionName>
+    <USAC_FactionName>Ascension Megacorp</USAC_FactionName>
 
-    <USAC_FactionDesc>A vast corporation born out of this world's enlightenment. After the colonial fleet departed, it used its hold on information and technology to monopolize the local energy industry, then expanded across the rim on the back of its cultural dominance.</USAC_FactionDesc>
+    <USAC_FactionDesc>A megacorporation that rose from an enlightened world. After the colonial fleet departed, it used its advantages in information and technology to monopolize the local energy industry, then expanded rapidly on the back of cultural hegemony and launched frontier projects to extend its reach to new worlds.</USAC_FactionDesc>
 
     <!-- Body Bag -->
 
@@ -29,7 +29,7 @@
 
     <USAC_HostilityReset>USAC hostility reset</USAC_HostilityReset>
 
-    <USAC_HostilityResetDesc>USAC has called off its hostility. They are neutral toward you once again.</USAC_HostilityResetDesc>
+    <USAC_HostilityResetDesc>Following a compliance reassessment by the Debt Management Department, your risk rating has returned to neutral. Restricted trade nodes will reopen.</USAC_HostilityResetDesc>
 
     <!-- Illegal Mining Drop -->
 
@@ -51,7 +51,7 @@
 
     <!-- Maintenance System -->
 
-    <USAC_Readiness>Maintenance</USAC_Readiness>
+    <USAC_Readiness>Readiness</USAC_Readiness>
 
     <USAC_ReadinessConsumption>Daily consumption: {0}%</USAC_ReadinessConsumption>
 
@@ -87,7 +87,7 @@
 
     <USAC_Bond_Label>USAC credit bonds</USAC_Bond_Label>
 
-    <USAC_Bond_Desc>A registered certificate of value, printed on high-strength fiber paper and issued by USAC corporate dealers to those who trade with their ground forces. Special inks give it an intricate anti-counterfeiting pattern, alongside the registered holder's details.\n\nOnce goods are bought and equipment sold, whatever residual value remains can be converted into these certificates, locking in fixed purchasing power for the next deal. Since each bond is registered, nobody but its holder can spend it - which makes this very durable piece of paper all but worthless to anyone else on the rim.</USAC_Bond_Desc>
+    <USAC_Bond_Desc>A registered certificate of value, printed on high-strength fiber paper and issued by USAC corporate dealers to the ground factions they trade with. Special inks give it an intricate anti-counterfeiting pattern, alongside the registered holder's details.\n\nOnce goods are bought and equipment sold, whatever residual value remains can be converted into these certificates, locking in fixed purchasing power for the next deal. Since each bond is registered, nobody but its holder can spend it - which makes this very durable piece of paper all but worthless to anyone else on the rim.</USAC_Bond_Desc>
 
     <!-- USAC Monetary System -->
 
@@ -134,9 +134,7 @@
   <USAC_LetterTextCoverup>{0} covered for your operation. Several outposts were attacked and destroyed by {1}, and nothing ever pointed back to you. The elimination was a complete success.</USAC_LetterTextCoverup>
   <USAC_Coverup>Cover-up successful</USAC_Coverup>
 
-  <USAC_FourPersonStart_GameStartDialog>The emergency siren cuts through the roar of reentry. USAC has already written this loss off as acceptable risk.
-
-You are four survivors, each from a different contract chain: inherited debt, automation layoffs, penal security work, and frontier hazard labor. Supplies are short, support is gone, and every promise ever made to you now depends on what you can build and defend on this rimworld.</USAC_FourPersonStart_GameStartDialog>
+  <USAC_FourPersonStart_GameStartDialog>The reentry alarm tears through the hull. The Debt Management Department has already written this accident off as force majeure and refuses to pay out on any claim.\n\nThe four of you come from different contract chains: an heir to debt, a mechanic replaced by automated mechs, an armed hand who once worked as a prison guard. All of you signed the full waiver and joined the frontier project. Supplies are limited and support is cut off. From now on, every promise depends only on what you can build and hold on this rimworld.\n\nAnd remember to keep up your credit record for every settlement cycle.</USAC_FourPersonStart_GameStartDialog>
 
   <USAC_DebtSite_CommercialRaid>USAC asset protection operation</USAC_DebtSite_CommercialRaid>
   <USAC_DebtSite_CommercialRaid_Desc>Intelligence gathered at a USAC commercial site shows that it sold details of the weak points in your defenses, baiting a pirate assault on your colony.</USAC_DebtSite_CommercialRaid_Desc>

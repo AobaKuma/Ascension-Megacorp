@@ -3,14 +3,14 @@
   
   <!-- EN: neuro-booster dependence -->
   <USAC_NeuroBoosterAddiction.label>神经强化剂依赖</USAC_NeuroBoosterAddiction.label>
-  <!-- EN: Permanent alteration of neural pathways. Withdrawal causes severe instability and lethal neural collapse. -->
+  <!-- EN: The neural pathways have been permanently altered. Withdrawal brings severe instability, and eventually fatal neural collapse. -->
   <USAC_NeuroBoosterAddiction.description>神经通路的永久改变。戒断会导致严重的不稳定性和致命的神经崩溃。</USAC_NeuroBoosterAddiction.description>
   <!-- EN: unmet -->
   <USAC_NeuroBoosterAddiction.stages.unmet.label>未满足</USAC_NeuroBoosterAddiction.stages.unmet.label>
   
   <!-- EN: neural enhancement -->
   <USAC_NeuroBoosterHigh.label>神经增强</USAC_NeuroBoosterHigh.label>
-  <!-- EN: Enhanced neural pathways via nanomachines. Increases bandwidth and consciousness at the cost of pain. -->
+  <!-- EN: Nanomachines are enhancing the neural pathways, raising bandwidth and awareness at the cost of pain. -->
   <USAC_NeuroBoosterHigh.description>通过纳米机器增强的神经通路。以疼痛为代价增加带宽和意识。</USAC_NeuroBoosterHigh.description>
   <!-- EN: layer 1 -->
   <USAC_NeuroBoosterHigh.stages.layer_1.label>层级 1</USAC_NeuroBoosterHigh.stages.layer_1.label>

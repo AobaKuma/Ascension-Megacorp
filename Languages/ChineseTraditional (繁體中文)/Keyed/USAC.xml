@@ -3,10 +3,10 @@
 
     <!-- USAC Faction -->
 
-    <!-- EN: A Rising Giant -->
+    <!-- EN: Ascension Megacorp -->
   <USAC_FactionName>飛昇巨企</USAC_FactionName>
 
-    <!-- EN: A giant corporation that emerged from the enlightenment of the world, after the departure of the colonial fleet, it monopolized the local energy industry through information and technological advantages, and rapidly expanded through cultural hegemony.  -->
+    <!-- EN: A megacorporation that rose from an enlightened world. After the colonial fleet departed, it used its advantages in information and technology to monopolize the local energy industry, then expanded rapidly on the back of cultural hegemony and launched frontier projects to extend its reach to new worlds. -->
   <USAC_FactionDesc>來自啟迪世界崛起的巨企，在殖民艦隊離開之後透過訊息與技術優勢來壟斷當地的能源產業，並且透過文化霸權來快速的擴張並開展邊疆計畫來將勢力範圍擴張到新的世界。</USAC_FactionDesc>
 
     <!-- Body Bag -->
@@ -20,134 +20,134 @@
     <!-- EN: Empty -->
   <USAC_CorpseBag_Empty>空</USAC_CorpseBag_Empty>
 
-    <!-- EN: Eject the body -->
+    <!-- EN: Eject body -->
   <USAC_CorpseBag_Eject>彈出屍體</USAC_CorpseBag_Eject>
 
-    <!-- EN: Ejects the body from the bag.  -->
+    <!-- EN: Eject the body from this bag. -->
   <USAC_CorpseBag_EjectDesc>將屍體從袋子中彈出。</USAC_CorpseBag_EjectDesc>
 
-    <!-- EN: Pack {0} into body bags -->
+    <!-- EN: Pack {0} into body bag -->
   <USAC_CorpseBag_PackCorpse>打包{0}到屍體袋</USAC_CorpseBag_PackCorpse>
 
     <!-- EN: Body bag value -->
   <USAC_CorpseBag_Currency>屍體袋價值</USAC_CorpseBag_Currency>
 
-    <!-- EN: Total market value of body bags. USAC traders accept body bags as currency. -->
+    <!-- EN: The total market value of your body bags. USAC traders accept body bags as currency. -->
   <USAC_CorpseBag_CurrencyDesc>屍體袋的總市場價值。USAC貿易商接受屍體袋作為交易價值替代物。</USAC_CorpseBag_CurrencyDesc>
 
     <!-- Message -->
 
-    <!-- EN: USAC hostility has been reset to neutral. -->
+    <!-- EN: USAC hostility reset -->
   <USAC_HostilityReset>敵對狀態已重置</USAC_HostilityReset>
 
-    <!-- EN: The USAC faction has reset its hostility. They are now neutral towards you. -->
+    <!-- EN: Following a compliance reassessment by the Debt Management Department, your risk rating has returned to neutral. Restricted trade nodes will reopen. -->
   <USAC_HostilityResetDesc>經債務管理部門的合規性重評，您的派系風險等級已迴歸中立區間。受限的貿易節點將重新開放。</USAC_HostilityResetDesc>
 
     <!-- Illegal Mining Drop -->
 
-    <!-- EN: Deep Resources in Range: -->
+    <!-- EN: Deep resources in range: -->
   <USAC_ResourcesInRange>範圍內深層資源:</USAC_ResourcesInRange>
 
-    <!-- EN: Mining Target: {0} -->
+    <!-- EN: Mining target: {0} -->
   <USAC_MiningTarget>挖掘目標: {0}</USAC_MiningTarget>
 
-    <!-- EN: Mining Progress: {0} -->
+    <!-- EN: Mining progress: {0} -->
   <USAC_MiningPortionProgress>挖掘進度: {0}</USAC_MiningPortionProgress>
 
-    <!-- EN: No Deep Resources in Range -->
+    <!-- EN: No deep resources in range -->
   <USAC_NoResourcesInRange>範圍內無深層資源</USAC_NoResourcesInRange>
 
-    <!-- EN: Stored Minerals: -->
+    <!-- EN: Stored minerals: -->
   <USAC_StoredMineralsHeader>已開採礦物:</USAC_StoredMineralsHeader>
 
-    <!-- EN: Evacuation Countdown: {0} -->
+    <!-- EN: Evacuation countdown: {0} -->
   <USAC_ExtractionCountdown>撤離倒計時: {0}</USAC_ExtractionCountdown>
 
-    <!-- EN: USAC mining machine is preparing to evacuate.  -->
+    <!-- EN: The USAC mining rig is preparing to evacuate. -->
   <USAC_MiningRigExtracting>軌道突擊鑽機正在準備升空撤離。</USAC_MiningRigExtracting>
 
-    <!-- EN: USAC Mining Raid Failed. No valid deep resource found. -->
+    <!-- EN: The USAC mining raid failed. No usable deep resources were found. -->
   <USAC_MiningRaidFailed>USAC盜採空降觸發失敗。未找到有效的深層資源。</USAC_MiningRaidFailed>
 
     <!-- Maintenance System -->
 
-    <!-- EN: Maintenance -->
+    <!-- EN: Readiness -->
   <USAC_Readiness>整備</USAC_Readiness>
 
-    <!-- EN: Daily Consumption Percentage: {0}% -->
+    <!-- EN: Daily consumption: {0}% -->
   <USAC_ReadinessConsumption>每日消耗百分比: {0}%</USAC_ReadinessConsumption>
 
     <!-- Mech Trade -->
 
-    <!-- EN: {0} Delivered via drop pod. -->
+    <!-- EN: {0} delivered by drop pod. -->
   <USAC_MechDelivered>{0}已通過空投艙送達。</USAC_MechDelivered>
 
-    <!-- EN: Call in Mech Drop -->
+    <!-- EN: Call in mech drop -->
   <USAC_UseMechOrder>呼叫機兵空投</USAC_UseMechOrder>
 
-    <!-- EN: Requires Biotech DLC.  -->
+    <!-- EN: Requires the Biotech DLC. -->
   <USAC_RequiresBiotech>需要生物科技DLC</USAC_RequiresBiotech>
 
     <!-- Mech control not activated -->
 
-    <!-- EN: Control {0} -->
+    <!-- EN: Take control of {0} -->
   <USAC_ControlMech>控制{0}</USAC_ControlMech>
 
-    <!-- EN: Unable to reach the mech. -->
+    <!-- EN: Cannot reach the mech. -->
   <USAC_ControlMech_NoPath>無法到達機兵</USAC_ControlMech_NoPath>
 
-    <!-- EN: Not a mechanic. -->
+    <!-- EN: Not a mechanitor. -->
   <USAC_ControlMech_NotMechanitor>不是機械師</USAC_ControlMech_NotMechanitor>
 
     <!-- EN: Requires {0} bandwidth. -->
   <USAC_ControlMech_NeedBandwidth>需要{0}帶寬。</USAC_ControlMech_NeedBandwidth>
 
-    <!-- EN: Destroy the mech -->
+    <!-- EN: Destroy mech -->
   <USAC_DeactivatedMech_Destroy>銷燬機兵</USAC_DeactivatedMech_Destroy>
 
-    <!-- EN: {0} is now controlled by {1}.  -->
+    <!-- EN: {0} is now controlled by {1}. -->
   <USAC_MechControlled>{0}現在由{1}控制。</USAC_MechControlled>
 
     <!-- EN: Hibernate -->
   <USAC_DeactivateMech>休眠</USAC_DeactivateMech>
 
-    <!-- EN: Puts the mech into hibernation mode. It can be moved and reactivated later. -->
+    <!-- EN: Put this mech into hibernation. It can still be moved, and reactivated later. -->
   <USAC_DeactivateMechDesc>讓機兵進入休眠模式。可以搬運移動並在之後重新激活。</USAC_DeactivateMechDesc>
 
-    <!-- EN: {0} Hibernated. -->
+    <!-- EN: {0} has entered hibernation. -->
   <USAC_MechDeactivated>{0}已進入休眠模式。</USAC_MechDeactivated>
 
     <!-- Credit Bonds -->
 
-    <!-- EN: USAC Credit Bonds -->
+    <!-- EN: USAC credit bonds -->
   <USAC_Bond_Label>信用債券</USAC_Bond_Label>
 
-    <!-- EN: A special type of paper made of high-strength fibers, a physical registered certificate issued by USAC corporate dealers in transactions with the ground forces. Its surface is printed with special ink, featuring exquisite anti-counterfeiting marks and the registered owner's information. \n\nAfter the acquisition of goods and the sale of equipment, the remaining residual value can be used to purchase this certificate with fixed purchasing power for the next transaction. Because the certificate is registered, it cannot be used by anyone other than the registered owner. Therefore, this highly durable piece of paper is of virtually no practical use to other factions in the Edge World.  -->
+    <!-- EN: A registered certificate of value, printed on high-strength fiber paper and issued by USAC corporate dealers to the ground factions they trade with. Special inks give it an intricate anti-counterfeiting pattern, alongside the registered holder's details.\n\nOnce goods are bought and equipment sold, whatever residual value remains can be converted into these certificates, locking in fixed purchasing power for the next deal. Since each bond is registered, nobody but its holder can spend it - which makes this very durable piece of paper all but worthless to anyone else on the rim. -->
   <USAC_Bond_Desc>一種由高韌度纖維製成的特殊紙張，是USAC企業經銷商與地面陣營交易時所印發的實體記名憑證，其表面採用特殊油墨印刷，具有精美的防偽標識與記名所有者訊息。\n\n在商品收購與裝備銷售後，結餘的剩餘價值能被用來買入這種具備固定購買力的憑證用於下次交易。由於憑證具有記名性因此無法由記名所有人以外的人使用，因此對邊緣世界中的其他陣營來說，這張十分耐磨損的紙基本沒有任何實際用途。</USAC_Bond_Desc>
 
     <!-- USAC Monetary System -->
 
-    <!-- EN: USAC Currency -->
+    <!-- EN: USAC currency -->
   <USAC_Currency_Label>USAC貨幣</USAC_Currency_Label>
 
-    <!-- EN: Lower Bag: {0} (Including Bonds x{1}) -->
+    <!-- EN: Bodies x{0}, bonds x{1} -->
   <USAC_Currency_LabelFull>屍體 x{0}，債券 x{1}</USAC_Currency_LabelFull>
 
     <!-- EN: Bonds x{0} -->
   <USAC_Currency_LabelBondOnly>債券 x{0}</USAC_Currency_LabelBondOnly>
 
-    <!-- EN: Lower Bag: {0} -->
+    <!-- EN: Bodies x{0} -->
   <USAC_Currency_LabelCorpseBagOnly>屍體 x{0}</USAC_Currency_LabelCorpseBagOnly>
 
-    <!-- EN: Available Until Next Bag: {0} -->
+    <!-- EN: lowest body: ₿{0} -->
   <USAC_Currency_UntilNextBag>最低單具: ₿{0}</USAC_Currency_UntilNextBag>
 
 
     <!-- Consumable Interaction -->
-    <!-- EN: The target must be a machine. -->
+    <!-- EN: The target must be a mechanoid. -->
   <MessageTargetMustBeMechanoid>目標必須是機械體</MessageTargetMustBeMechanoid>
 
-    <!-- EN: The target must be an allied machine. -->
+    <!-- EN: The target must be one of your own mechanoids. -->
   <MessageTargetMustBePlayerMech>目標必須是己方機械體</MessageTargetMustBePlayerMech>
 
     <!-- EN: {0} has been fully charged. -->
@@ -158,38 +158,38 @@
 
     <!-- Merchant ship arrives -->
 
-    <!-- EN: {0} ({1}) has entered communication orbit. {2} -->
+    <!-- EN: {0} ({1}) has moved into communications range. {2} -->
   <TraderArrival>{0}({1})已進入通訊軌道。{2}</TraderArrival>
 
     <!-- EN: They come from {FACTION}. -->
   <TraderArrivalFromFaction>他們來自{FACTION}。</TraderArrivalFromFaction>
 
-    <!-- EN: They do not belong to any known faction. -->
+    <!-- EN: They belong to no known faction. -->
   <TraderArrivalNoFaction>他們不屬於任何已知派系。</TraderArrivalNoFaction>
 
     <!-- Site 站點標籤 -->
-  <!-- EN: Hostile Outpost -->
+  <!-- EN: hostile outpost -->
   <USAC_SiteLabel_HostileOutpost>敵方前哨</USAC_SiteLabel_HostileOutpost>
-  <!-- EN: Enemy Camp -->
+  <!-- EN: enemy camp -->
   <USAC_SiteLabel_EnemyCamp>敵軍營地</USAC_SiteLabel_EnemyCamp>
-  <!-- EN: Rogue Base -->
+  <!-- EN: rogue base -->
   <USAC_SiteLabel_RogueBase>叛軍據點</USAC_SiteLabel_RogueBase>
-  <!-- EN: Forward Post -->
+  <!-- EN: forward post -->
   <USAC_SiteLabel_ForwardPost>前方哨所</USAC_SiteLabel_ForwardPost>
-  <!-- EN: Resort Camp -->
+  <!-- EN: resort camp -->
   <USAC_SiteLabel_Resort>度假營地</USAC_SiteLabel_Resort>
-  <!-- EN: Retreat Site -->
+  <!-- EN: retreat site -->
   <USAC_SiteLabel_Retreat>休憩驛站</USAC_SiteLabel_Retreat>
-  <!-- EN: Remote Lodge -->
+  <!-- EN: remote lodge -->
   <USAC_SiteLabel_Lodge>邊境旅舍</USAC_SiteLabel_Lodge>
-  <!-- EN: Frontier Outpost -->
+  <!-- EN: frontier outpost -->
   <USAC_SiteLabel_Outpost>邊陲哨所</USAC_SiteLabel_Outpost>
 
-  <!-- EN: Coverup Successful -->
+  <!-- EN: Cover-up successful -->
   <USAC_LetterLabelCoverup>罪跡掩蓋</USAC_LetterLabelCoverup>
-  <!-- EN: {0} provided cover for your operation, several outputs were attacked and destroyed by {1}, they couldn't uncover your involvement. The elimination was a complete success. -->
+  <!-- EN: {0} covered for your operation. Several outposts were attacked and destroyed by {1}, and nothing ever pointed back to you. The elimination was a complete success. -->
   <USAC_LetterTextCoverup>{0}為你的行動提供了遮掩，數個據點被{1}攻擊和摧毀，他們沒能發現是你做了這一切，滅口行動很成功。</USAC_LetterTextCoverup>
-  <!-- EN: Coverup Successful -->
+  <!-- EN: Cover-up successful -->
   <USAC_Coverup>罪跡掩蓋</USAC_Coverup>
 
   <!-- EN: The emergency siren cuts through reentry. USAC has already written this loss off as acceptable risk.

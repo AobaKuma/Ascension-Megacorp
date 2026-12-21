@@ -49,19 +49,19 @@
   <USAC_Bipedal.corePart.parts.USAC_HeadRadar.parts.right_weapon_mount.parts.horizontal_rotor.parts.vertical_rotor.parts.mount_lock.customLabel>挂架锁</USAC_Bipedal.corePart.parts.USAC_HeadRadar.parts.right_weapon_mount.parts.horizontal_rotor.parts.vertical_rotor.parts.mount_lock.customLabel>
   <!-- EN: left leg -->
   <USAC_Bipedal.corePart.parts.left_leg.customLabel>左腿</USAC_Bipedal.corePart.parts.left_leg.customLabel>
-  <!-- EN: leg armour plate -->
+  <!-- EN: leg armor plate -->
   <USAC_Bipedal.corePart.parts.left_leg.parts.leg_armor_plate.customLabel>腿部装甲板</USAC_Bipedal.corePart.parts.left_leg.parts.leg_armor_plate.customLabel>
   <!-- EN: left foot -->
   <USAC_Bipedal.corePart.parts.left_leg.parts.left_foot.customLabel>左脚</USAC_Bipedal.corePart.parts.left_leg.parts.left_foot.customLabel>
   <!-- EN: right leg -->
   <USAC_Bipedal.corePart.parts.right_leg.customLabel>右腿</USAC_Bipedal.corePart.parts.right_leg.customLabel>
-  <!-- EN: leg armour plate -->
+  <!-- EN: leg armor plate -->
   <USAC_Bipedal.corePart.parts.right_leg.parts.leg_armor_plate.customLabel>腿部装甲板</USAC_Bipedal.corePart.parts.right_leg.parts.leg_armor_plate.customLabel>
   <!-- EN: right foot -->
   <USAC_Bipedal.corePart.parts.right_leg.parts.right_foot.customLabel>右脚</USAC_Bipedal.corePart.parts.right_leg.parts.right_foot.customLabel>
-  <!-- EN: waist armour plate -->
+  <!-- EN: waist armor plate -->
   <USAC_Bipedal.corePart.parts.waist_armor_plate.customLabel>腰部装甲板</USAC_Bipedal.corePart.parts.waist_armor_plate.customLabel>
-  <!-- EN: chest armour plate -->
+  <!-- EN: chest armor plate -->
   <USAC_Bipedal.corePart.parts.chest_armor_plate.customLabel>胸部装甲板</USAC_Bipedal.corePart.parts.chest_armor_plate.customLabel>
   <!-- EN: main battery array -->
   <USAC_Bipedal.corePart.parts.main_battery_array.customLabel>主电池阵列</USAC_Bipedal.corePart.parts.main_battery_array.customLabel>
@@ -97,17 +97,17 @@
   <!-- EN: left front foot -->
   <USAC_Hound.corePart.parts.left_front_leg.parts.left_front_foot.customLabel>左前脚</USAC_Hound.corePart.parts.left_front_leg.parts.left_front_foot.customLabel>
   <!-- EN: left back leg -->
-  <USAC_Hound.corePart.parts.left_back_leg.customLabel>左後腿</USAC_Hound.corePart.parts.left_back_leg.customLabel>
+  <USAC_Hound.corePart.parts.left_back_leg.customLabel>左后腿</USAC_Hound.corePart.parts.left_back_leg.customLabel>
   <!-- EN: left back foot -->
-  <USAC_Hound.corePart.parts.left_back_leg.parts.left_back_foot.customLabel>左後脚</USAC_Hound.corePart.parts.left_back_leg.parts.left_back_foot.customLabel>
+  <USAC_Hound.corePart.parts.left_back_leg.parts.left_back_foot.customLabel>左后脚</USAC_Hound.corePart.parts.left_back_leg.parts.left_back_foot.customLabel>
   <!-- EN: right front leg -->
   <USAC_Hound.corePart.parts.right_front_leg.customLabel>右前腿</USAC_Hound.corePart.parts.right_front_leg.customLabel>
   <!-- EN: right front foot -->
   <USAC_Hound.corePart.parts.right_front_leg.parts.right_front_foot.customLabel>右前脚</USAC_Hound.corePart.parts.right_front_leg.parts.right_front_foot.customLabel>
   <!-- EN: right back leg -->
-  <USAC_Hound.corePart.parts.right_back_leg.customLabel>右後腿</USAC_Hound.corePart.parts.right_back_leg.customLabel>
+  <USAC_Hound.corePart.parts.right_back_leg.customLabel>右后腿</USAC_Hound.corePart.parts.right_back_leg.customLabel>
   <!-- EN: right back foot -->
-  <USAC_Hound.corePart.parts.right_back_leg.parts.right_back_foot.customLabel>右後脚</USAC_Hound.corePart.parts.right_back_leg.parts.right_back_foot.customLabel>
+  <USAC_Hound.corePart.parts.right_back_leg.parts.right_back_foot.customLabel>右后脚</USAC_Hound.corePart.parts.right_back_leg.parts.right_back_foot.customLabel>
   
   <!-- EN: erectus soldat -->
   <USAC_Humanoid_Soldat.label>直立士兵</USAC_Humanoid_Soldat.label>
@@ -157,9 +157,9 @@
   <USAC_Humanoid_Soldat.corePart.parts.right_leg.customLabel>右腿</USAC_Humanoid_Soldat.corePart.parts.right_leg.customLabel>
   <!-- EN: right foot -->
   <USAC_Humanoid_Soldat.corePart.parts.right_leg.parts.right_foot.customLabel>右脚</USAC_Humanoid_Soldat.corePart.parts.right_leg.parts.right_foot.customLabel>
-  <!-- EN: waist armour plate -->
+  <!-- EN: waist armor plate -->
   <USAC_Humanoid_Soldat.corePart.parts.waist_armor_plate.customLabel>腰部装甲板</USAC_Humanoid_Soldat.corePart.parts.waist_armor_plate.customLabel>
-  <!-- EN: chest armour plate -->
+  <!-- EN: chest armor plate -->
   <USAC_Humanoid_Soldat.corePart.parts.chest_armor_plate.customLabel>胸部装甲板</USAC_Humanoid_Soldat.corePart.parts.chest_armor_plate.customLabel>
   <!-- EN: main battery -->
   <USAC_Humanoid_Soldat.corePart.parts.main_battery.customLabel>主电池</USAC_Humanoid_Soldat.corePart.parts.main_battery.customLabel>

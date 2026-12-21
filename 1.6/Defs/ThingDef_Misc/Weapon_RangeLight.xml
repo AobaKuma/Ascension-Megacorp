@@ -169,7 +169,7 @@
   <ThingDef ParentName="USAC_BaseGun">
     <defName>USAC_Gun_MarksmanRifle</defName>
     <label>advanced marksman rifle</label>
-    <description>A precision rifle modified for rapid follow-up shots at long range. Its full-power ammunition still defeats conventional ballistic protection at distance, which makes it an ideal marksman's weapon.</description>
+    <description>A precision rifle modified for rapid follow-up shots at long range. Its full-power ammunition still defeats conventional ballistic protection at distance, which makes it an ideal marksman's rifle for security forces.</description>
     <graphicData>
       <texPath>Things/Item/Equipment/WeaponRanged/USAC_Gun_MarksmanRifle</texPath>
       <drawSize>1.2</drawSize>

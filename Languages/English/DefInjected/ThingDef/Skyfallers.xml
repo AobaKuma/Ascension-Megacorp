@@ -4,8 +4,8 @@
   <!-- EN: crate (incoming) -->
   <USAC_CrateIncoming.label>crate (incoming)</USAC_CrateIncoming.label>
   
-  <!-- EN: USAC orbital drill shell -->
-  <USAC_DrillShellProjectile.label>USAC orbital drill shell</USAC_DrillShellProjectile.label>
+  <!-- EN: orbital drill shell (incoming) -->
+  <USAC_DrillShellProjectile.label>orbital drill shell (incoming)</USAC_DrillShellProjectile.label>
   
   <!-- EN: orbital gripper (incoming) -->
   <USAC_GripperIncoming.label>orbital gripper (incoming)</USAC_GripperIncoming.label>
@@ -13,7 +13,7 @@
   <!-- EN: mech (incoming) -->
   <USAC_MechIncoming.label>mech (incoming)</USAC_MechIncoming.label>
   
-  <!-- EN: orbital transport (incoming) -->
-  <USAC_TransportIncoming.label>orbital transport (incoming)</USAC_TransportIncoming.label>
+  <!-- EN: orbital transport clamp (incoming) -->
+  <USAC_TransportIncoming.label>orbital transport clamp (incoming)</USAC_TransportIncoming.label>
   
 </LanguageData>

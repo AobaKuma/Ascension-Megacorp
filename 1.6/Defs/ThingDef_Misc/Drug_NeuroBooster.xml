@@ -5,7 +5,7 @@
   <ThingDef ParentName="MakeableDrugBase">
     <defName>USAC_NeuroBooster</defName>
     <label>neuro-booster</label>
-    <description>A potent neuro-augment serum that enhances neural activity and rational thinking. Widely used by USAC technical workers and soldiers. It is highly addictive and must be taken regularly to keep the user stable, but it delivers a substantial boost to bandwidth and awareness.\\n\\nA small number of susceptible individuals have died of unexplained anaphylactic shock while nanomachine activity was low. USAC maintains that it holds substantial evidence of the product's harmlessness.</description>
+    <description>An enhancement drug that acts on the brain. The nanomachines it contains heighten the user's neural activity and capacity for rational thought, and it is a very common work aid among the technicians and soldiers of USAC. The nanomachines slowly deactivate over time, leaving the user agitated and emotionally unstable, and a small number of cases among susceptible people suggest that low activity may trigger unexplained anaphylactic shock. After the first dose, it must therefore be taken regularly to keep the nanomachines active.</description>
     <descriptionHyperlinks>
       <HediffDef>USAC_NeuroBoosterHigh</HediffDef>
       <HediffDef>USAC_NeuroBoosterAddiction</HediffDef>
@@ -76,7 +76,7 @@
     <defName>USAC_NeuroBoosterHigh</defName>
     <hediffClass>HediffWithComps</hediffClass>
     <label>neural enhancement</label>
-    <description>Nanomachines are enhancing the neural pathways, raising bandwidth and awareness at the cost of constant pain.</description>
+    <description>Nanomachines are enhancing the neural pathways, raising bandwidth and awareness at the cost of pain.</description>
     <defaultLabelColor>(0.4,0.8,1.0)</defaultLabelColor>
     <scenarioCanAdd>false</scenarioCanAdd>
     <maxSeverity>20.0</maxSeverity>

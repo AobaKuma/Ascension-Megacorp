@@ -8,11 +8,11 @@
 
   
   <!-- EN: questDescription(usacRelation==neutral)->A low-level liaison of [asker_faction_name] has contacted you via encrypted channel. A hostile outpost belonging to [siteFaction_name] has been identified near your position. Their [siteFaction_pawnsPlural] have been [hostileAction] [asker_faction_name]'s [targetAsset] in the region.\n\n[asker_faction_name] demands you to assault and eliminate all hostiles at the site. In return, they will provide compensation for the operation. According to recon data, [sitePart0_description]. -->
-  <USAC_OpportunitySite_OutpostRaid.questDescriptionRules.rulesStrings.0>questDescription(usacRelation==neutral)->[asker_faction_name]的低级联络员透过加密频道联系了你。在你的阵地附近发现了一处隶属於[siteFaction_name]的前哨站。他们的[siteFaction_pawnsPlural]一直在[hostileAction][asker_faction_name]在该区域的[targetAsset]。\n\n[asker_faction_name]要求你突击并消灭该据点的所有敌人。作为回报，他们将为此次行动提供报酬。根据侦察数据，[sitePart0_description]。</USAC_OpportunitySite_OutpostRaid.questDescriptionRules.rulesStrings.0>
+  <USAC_OpportunitySite_OutpostRaid.questDescriptionRules.rulesStrings.0>questDescription(usacRelation==neutral)->[asker_faction_name]的低级联络员通过加密频道联系了你。在你的阵地附近发现了一处隶属于[siteFaction_name]的前哨站。他们的[siteFaction_pawnsPlural]一直在[hostileAction][asker_faction_name]在该区域的[targetAsset]。\n\n[asker_faction_name]要求你突击并消灭该据点的所有敌人。作为回报，他们将为此次行动提供报酬。根据侦察数据，[sitePart0_description]。</USAC_OpportunitySite_OutpostRaid.questDescriptionRules.rulesStrings.0>
   <!-- EN: questDescription(usacRelation==ally,targetRelation==hostile)->A liaison of [asker_faction_name] has contacted you via encrypted channel. A hostile outpost belonging to [siteFaction_name] has been identified near your position. Their [siteFaction_pawnsPlural] have been [hostileAction] [asker_faction_name]'s [targetAsset] in the region.\n\n[asker_faction_name] is requesting you to assault and eliminate all hostiles at the site. In return, they will provide compensation for the operation. According to recon data, [sitePart0_description]. -->
-  <USAC_OpportunitySite_OutpostRaid.questDescriptionRules.rulesStrings.1>questDescription(usacRelation==ally,targetRelation==hostile)->[asker_faction_name]的联络员透过加密频道联系了你。在你的阵地附近发现了一处隶属於[siteFaction_name]的前哨站。他们的[siteFaction_pawnsPlural]一直在[hostileAction][asker_faction_name]在该区域的[targetAsset]。\n\n[asker_faction_name]请求你突击并消灭该据点的所有敌人。作为回报，他们将为此次行动提供报酬。根据侦察数据，[sitePart0_description]。</USAC_OpportunitySite_OutpostRaid.questDescriptionRules.rulesStrings.1>
+  <USAC_OpportunitySite_OutpostRaid.questDescriptionRules.rulesStrings.1>questDescription(usacRelation==ally,targetRelation==hostile)->[asker_faction_name]的联络员通过加密频道联系了你。在你的阵地附近发现了一处隶属于[siteFaction_name]的前哨站。他们的[siteFaction_pawnsPlural]一直在[hostileAction][asker_faction_name]在该区域的[targetAsset]。\n\n[asker_faction_name]请求你突击并消灭该据点的所有敌人。作为回报，他们将为此次行动提供报酬。根据侦察数据，[sitePart0_description]。</USAC_OpportunitySite_OutpostRaid.questDescriptionRules.rulesStrings.1>
   <!-- EN: questDescription(usacRelation==ally,targetRelation==neutral)->A senior liaison of [asker_faction_name] has contacted you via encrypted channel. An outpost belonging to [siteFaction_name] has been identified near your position. Their [siteFaction_pawnsPlural] have been assessed as a target of strategic value to [asker_faction_name].\n\n[asker_faction_name] is requesting your assistance to assault and eliminate everyone at the site. In return, they will provide compensation for the operation. According to recon data, [sitePart0_description]. -->
-  <USAC_OpportunitySite_OutpostRaid.questDescriptionRules.rulesStrings.2>questDescription(usacRelation==ally,targetRelation==neutral)->[asker_faction_name]的高级联络员透过加密频道联系了你。在你的阵地附近发现了一处隶属於[siteFaction_name]的前哨站。他们的[siteFaction_pawnsPlural]被评估为对[asker_faction_name]具有战略价值的目标。\n\n[asker_faction_name]请求你协助突击并消灭该据点的所有人。作为回报，他们将为此次行动提供报酬。根据侦察数据，[sitePart0_description]。</USAC_OpportunitySite_OutpostRaid.questDescriptionRules.rulesStrings.2>
+  <USAC_OpportunitySite_OutpostRaid.questDescriptionRules.rulesStrings.2>questDescription(usacRelation==ally,targetRelation==neutral)->[asker_faction_name]的高级联络员通过加密频道联系了你。在你的阵地附近发现了一处隶属于[siteFaction_name]的前哨站。他们的[siteFaction_pawnsPlural]被评估为对[asker_faction_name]具有战略价值的目标。\n\n[asker_faction_name]请求你协助突击并消灭该据点的所有人。作为回报，他们将为此次行动提供报酬。根据侦察数据，[sitePart0_description]。</USAC_OpportunitySite_OutpostRaid.questDescriptionRules.rulesStrings.2>
   <!-- EN: hostileAction->disrupting -->
   <USAC_OpportunitySite_OutpostRaid.questDescriptionRules.rulesStrings.3>hostileAction->骚扰</USAC_OpportunitySite_OutpostRaid.questDescriptionRules.rulesStrings.3>
   <!-- EN: hostileAction->harassing -->
@@ -24,7 +24,7 @@
   <!-- EN: hostileAction->intercepting -->
   <USAC_OpportunitySite_OutpostRaid.questDescriptionRules.rulesStrings.7>hostileAction->破坏</USAC_OpportunitySite_OutpostRaid.questDescriptionRules.rulesStrings.7>
   <!-- EN: targetAsset->logistics and supply routes -->
-  <USAC_OpportunitySite_OutpostRaid.questDescriptionRules.rulesStrings.8>targetAsset->後勤补给线</USAC_OpportunitySite_OutpostRaid.questDescriptionRules.rulesStrings.8>
+  <USAC_OpportunitySite_OutpostRaid.questDescriptionRules.rulesStrings.8>targetAsset->后勤补给线</USAC_OpportunitySite_OutpostRaid.questDescriptionRules.rulesStrings.8>
   <!-- EN: targetAsset->forward outposts -->
   <USAC_OpportunitySite_OutpostRaid.questDescriptionRules.rulesStrings.9>targetAsset->前沿哨站</USAC_OpportunitySite_OutpostRaid.questDescriptionRules.rulesStrings.9>
   <!-- EN: targetAsset->comm relays -->
@@ -84,15 +84,15 @@
   <!-- EN: <rulesStrings><li TKey="USAC_SitePart_NeutralOutpost">root(priority=1,sitePart==USAC_NeutralOutpost)->there's an outpost at the site guarded by (*Threat)[enemiesCount] [enemiesLabel](/Threat)</li><li TKey="USAC_SitePart_BanditCamp">root(priority=1,sitePart==BanditCamp)->there's a bandit camp at the site guarded by (*Threat)[enemiesCount] [enemiesLabel](/Threat)</li><li TKey="USAC_SitePart_Outpost">root(priority=1,sitePart==Outpost)->there's an enemy outpost at the site guarded by (*Threat)[enemiesCount] [enemiesLabel](/Threat)</li><li TKey="USAC_SitePart_Fallback">root->there's a [label]</li></rulesStrings> -->
   <USAC_OpportunitySite_OutpostRaid.root.nodes.GenerateSite.singleSitePartRules.slateRef>
     <rulesStrings>
-      <li TKey="USAC_SitePart_NeutralOutpost">root(priority=1,sitePart==USAC_NeutralOutpost)->该位置存在一座由[enemiesCount]名[enemiesLabel]所把守的站点</li>
-      <li TKey="USAC_SitePart_BanditCamp">root(priority=1,sitePart==BanditCamp)->那里有一座强盗营地由[enemiesCount]名[enemiesLabel]所把守</li>
-      <li TKey="USAC_SitePart_Outpost">root(priority=1,sitePart==Outpost)->那里存在一座由敌对阵营所驻守的营地，据悉守军可能有[enemiesCount]名[enemiesLabel]</li>
+      <li TKey="USAC_SitePart_NeutralOutpost">root(priority=1,sitePart==USAC_NeutralOutpost)->该位置有一座由[enemiesCount]名[enemiesLabel]把守的站点</li>
+      <li TKey="USAC_SitePart_BanditCamp">root(priority=1,sitePart==BanditCamp)->那里有一座由[enemiesCount]名[enemiesLabel]把守的强盗营地</li>
+      <li TKey="USAC_SitePart_Outpost">root(priority=1,sitePart==Outpost)->那里有一座由敌对派系驻守的营地，据悉守军可能有[enemiesCount]名[enemiesLabel]</li>
       <li TKey="USAC_SitePart_Fallback">root->那里有一座[label]</li>
     </rulesStrings>
   </USAC_OpportunitySite_OutpostRaid.root.nodes.GenerateSite.singleSitePartRules.slateRef>
   <!-- EN: Operation compromised: [resolvedQuestName] -->
   <USAC_OpportunitySite_OutpostRaid.root.nodes.EnemyEscaped.node.nodes.Letter.label.slateRef>行动暴露：[resolvedQuestName]</USAC_OpportunitySite_OutpostRaid.root.nodes.EnemyEscaped.node.nodes.Letter.label.slateRef>
-  <!-- EN: Hostiles have escaped from the target site. The operation has been compromised. [siteFaction_name] will learn of your attack. -->
+  <!-- EN: At least one hostile witness has escaped from the target site. The operation has failed. [siteFaction_name] will learn of your attack. -->
   <USAC_OpportunitySite_OutpostRaid.root.nodes.EnemyEscaped.node.nodes.Letter.text.slateRef>至少一名敌对目击者从目标地点逃脱。行动已失败。[siteFaction_name]将会得知你的攻击行为。</USAC_OpportunitySite_OutpostRaid.root.nodes.EnemyEscaped.node.nodes.Letter.text.slateRef>
   <!-- EN: Quest expired: [resolvedQuestName] -->
   <USAC_OpportunitySite_OutpostRaid.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>任务过期：[resolvedQuestName]</USAC_OpportunitySite_OutpostRaid.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>
@@ -101,7 +101,7 @@
   <!-- EN: Quest failed: [resolvedQuestName] -->
   <USAC_OpportunitySite_OutpostRaid.root.nodes.siteDestroyed.node.nodes.Letter.label.slateRef>任务失败：[resolvedQuestName]</USAC_OpportunitySite_OutpostRaid.root.nodes.siteDestroyed.node.nodes.Letter.label.slateRef>
   <!-- EN: The target outpost has detected your approach and dispersed. The operation [resolvedQuestName] has failed. -->
-  <USAC_OpportunitySite_OutpostRaid.root.nodes.siteDestroyed.node.nodes.Letter.text.slateRef>目标前哨站察觉到你的接近後已四散撤离。行动[resolvedQuestName]已失败。</USAC_OpportunitySite_OutpostRaid.root.nodes.siteDestroyed.node.nodes.Letter.text.slateRef>
+  <USAC_OpportunitySite_OutpostRaid.root.nodes.siteDestroyed.node.nodes.Letter.text.slateRef>目标前哨站察觉到你的接近后已四散撤离。行动[resolvedQuestName]已失败。</USAC_OpportunitySite_OutpostRaid.root.nodes.siteDestroyed.node.nodes.Letter.text.slateRef>
   <!-- EN: USAC payment arrived -->
   <USAC_OpportunitySite_OutpostRaid.root.nodes.allKilledSignal.node.nodes.GiveRewards.customLetterLabel.slateRef>USAC报酬已送达</USAC_OpportunitySite_OutpostRaid.root.nodes.allKilledSignal.node.nodes.GiveRewards.customLetterLabel.slateRef>
   <!-- EN: You have eliminated the target outpost!\n\nUSAC has sent the agreed compensation from [asker_faction_name]. -->

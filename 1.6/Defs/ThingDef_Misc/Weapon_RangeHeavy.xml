@@ -58,7 +58,7 @@
 
   <ThingDef ParentName="BaseBullet">
     <defName>USAC_Bullet_BushmasterRound</defName>
-    <label>35mm chain round</label>
+    <label>35mm chain gun round</label>
     <projectile>
       <damageDef>Bullet</damageDef>
       <damageAmountBase>28</damageAmountBase>
@@ -443,7 +443,7 @@
   <ThingDef ParentName="USAC_BaseHeavyGun">
     <defName>USAC_Gun_TorchwoodRR</defName>
     <label>Torchwood recoilless rifle</label>
-    <description>The M40A3 "Torchwood", a heavy recoilless rifle with an automatic loading system. Recoilless operation keeps it light for its caliber, and its explosive fragmentation shell makes it a superb anti-fortification weapon - devastating against massed infantry and structures alike.</description>
+    <description>The M40A3 "Torchwood", a recoilless weapon system with an automatic loader. Recoilless operation keeps it light, which makes it a highly effective weapon against fortifications and infantry. Its explosive fragmentation shells devastate infantry and destroy structures.</description>
     <graphicData>
       <texPath>Things/Item/Equipment/WeaponRanged/USAC_Gun_TorchwoodRR</texPath>
       <drawSize>3</drawSize>

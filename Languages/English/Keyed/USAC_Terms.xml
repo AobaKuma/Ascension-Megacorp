@@ -45,6 +45,10 @@ During the validity period of the Service authorization, the User is expressly p
   <USAC.Terms.DeclineMessage>[USAC] You declined the user agreement and cannot use the USAC trade terminal.</USAC.Terms.DeclineMessage>
 
   <!-- Settings -->
+  <USAC.Settings.CategoryName>Ascension Megacorp</USAC.Settings.CategoryName>
+  <USAC.Settings.ResetAgreement>Clear and reset the service agreement popup</USAC.Settings.ResetAgreement>
+  <USAC.Settings.ResetAgreementSuccess>Agreement record reset. The service agreement will appear again at your next trade.</USAC.Settings.ResetAgreementSuccess>
+  <USAC.Settings.ResetAgreementDesc>This makes the system ask for your compliance signature again before the next time you access the USAC terminal. Asset agreements already in effect are not affected.</USAC.Settings.ResetAgreementDesc>
   <USAC.Settings.EnableUSACTerminal>Enable USAC trade terminal and agreement popup</USAC.Settings.EnableUSACTerminal>
   <USAC.Settings.EnableUSACTerminalDesc>If enabled, the vanilla comms console will be intercepted and the USAC agreement will appear before the first trade. If you decline the agreement in-game, this option will be automatically unchecked. If disabled, the game will permanently revert to the default vanilla or third-party trading interface.</USAC.Settings.EnableUSACTerminalDesc>
 

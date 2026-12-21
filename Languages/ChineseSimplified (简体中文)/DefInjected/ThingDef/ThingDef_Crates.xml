@@ -4,7 +4,7 @@
   <!-- EN: USAC supply crate (L) -->
   <USAC_Crate_Large.label>USAC供应箱 (L)</USAC_Crate_Large.label>
   <!-- EN: A sealed supply crate used by USAC for air-dropping equipment and materials. Left behind after mining operations. Can be opened to claim the contents. -->
-  <USAC_Crate_Large.description>由USAC用於空投设备和材料的密封供应箱。采矿作业後留下。可以打开以获取内容。</USAC_Crate_Large.description>
+  <USAC_Crate_Large.description>USAC用于空投设备和材料的密封供应箱。采矿作业后留下。可以打开以获取内容物。</USAC_Crate_Large.description>
   
   <!-- EN: empty USAC supply crate (L) -->
   <USAC_Crate_Large_Empty.label>空USAC供应箱 (L)</USAC_Crate_Large_Empty.label>
@@ -14,7 +14,7 @@
   <!-- EN: USAC supply crate (M) -->
   <USAC_Crate_Medium.label>USAC供应箱(M)</USAC_Crate_Medium.label>
   <!-- EN: A sealed supply crate used by USAC for air-dropping equipment and materials. Left behind after mining operations. Can be opened to claim the contents. -->
-  <USAC_Crate_Medium.description>由USAC用於空投设备和材料的密封供应箱。采矿作业後留下。可以打开以获取内容。</USAC_Crate_Medium.description>
+  <USAC_Crate_Medium.description>USAC用于空投设备和材料的密封供应箱。采矿作业后留下。可以打开以获取内容物。</USAC_Crate_Medium.description>
   
   <!-- EN: empty USAC supply crate (M) -->
   <USAC_Crate_Medium_Empty.label>空USAC供应箱 (M)</USAC_Crate_Medium_Empty.label>
@@ -24,7 +24,7 @@
   <!-- EN: USAC supply crate (S) -->
   <USAC_Crate_Small.label>USAC供应箱(S)</USAC_Crate_Small.label>
   <!-- EN: A sealed supply crate used by USAC for air-dropping equipment and materials. Left behind after mining operations. Can be opened to claim the contents. -->
-  <USAC_Crate_Small.description>由USAC用於空投设备和材料的密封供应箱。采矿作业後留下。可以打开以获取内容。</USAC_Crate_Small.description>
+  <USAC_Crate_Small.description>USAC用于空投设备和材料的密封供应箱。采矿作业后留下。可以打开以获取内容物。</USAC_Crate_Small.description>
   
   <!-- EN: empty USAC supply crate (S) -->
   <USAC_Crate_Small_Empty.label>空USAC供应箱 (S)</USAC_Crate_Small_Empty.label>

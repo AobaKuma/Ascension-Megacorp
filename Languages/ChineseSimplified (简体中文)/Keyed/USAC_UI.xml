@@ -11,7 +11,7 @@
   <USAC.UI.Home.Bento.Assets.Title>FINANCIAL_TERMINAL</USAC.UI.Home.Bento.Assets.Title>
   <USAC.UI.Home.Bento.Assets.Desc>信用资产与债务杠杆管理</USAC.UI.Home.Bento.Assets.Desc>
   <USAC.UI.Home.Bento.Legal.Title>COMPLIANCE</USAC.UI.Home.Bento.Legal.Title>
-  <USAC.UI.Home.Bento.Legal.Desc>法律条款与自动化徵收协议</USAC.UI.Home.Bento.Legal.Desc>
+  <USAC.UI.Home.Bento.Legal.Desc>法律条款与自动化征收协议</USAC.UI.Home.Bento.Legal.Desc>
   <USAC.UI.Home.Bento.Services.Title>CORPORATE_SERVICES</USAC.UI.Home.Bento.Services.Title>
   <USAC.UI.Home.Bento.Services.Desc>定制化企业支援与远程资产维护</USAC.UI.Home.Bento.Services.Desc>
   <USAC.UI.Products.Title>AUTHORIZED_PRODUCT_CATALOG//授权目录</USAC.UI.Products.Title>
@@ -19,7 +19,7 @@
   <USAC.UI.Products.Tab.Weapon>战术武器</USAC.UI.Products.Tab.Weapon>
   <USAC.UI.Products.Tab.Ammo>弹药</USAC.UI.Products.Tab.Ammo>
   <USAC.UI.Products.Tab.Apparel>战术装备</USAC.UI.Products.Tab.Apparel>
-  <USAC.UI.Products.Tab.Supply>後勤配给</USAC.UI.Products.Tab.Supply>
+  <USAC.UI.Products.Tab.Supply>后勤配给</USAC.UI.Products.Tab.Supply>
   <USAC.UI.Detail.Title>PRODUCT_SPECIFICATION//产品规格</USAC.UI.Detail.Title>
   <USAC.UI.Detail.Summary>EXECUTIVE_SUMMARY//执行摘要</USAC.UI.Detail.Summary>
   <USAC.UI.Detail.Btn>查看详情</USAC.UI.Detail.Btn>
@@ -45,11 +45,11 @@
   <USAC.UI.Stat.MedPotency>MED_POTENCY</USAC.UI.Stat.MedPotency>
   <USAC.UI.Stat.Mass>LOGISTICS_MASS</USAC.UI.Stat.Mass>
   <USAC.UI.Assets.Title>ASSET_TERMINAL//资产终端</USAC.UI.Assets.Title>
-  <USAC.UI.Assets.SyncStatus>正在实时同步轨道结算网络数据库...</USAC.UI.Assets.SyncStatus>
-  <USAC.UI.Assets.CreditLevel>当前信用等级: [UNREGISTERED / NONE]</USAC.UI.Assets.CreditLevel>
-  <USAC.UI.Assets.NoAgreement>警告: 尚未建立合法的资产抵押协议</USAC.UI.Assets.NoAgreement>
-  <USAC.UI.Assets.CreditScore>CREDIT_SCORE//信用评分: {0}</USAC.UI.Assets.CreditScore>
-  <USAC.UI.Assets.TotalDebt>OUTSTANDING_BALANCE//待结算总额: ₿{0}</USAC.UI.Assets.TotalDebt>
+  <USAC.UI.Assets.SyncStatus>正在实时同步轨道结算网络数据库……</USAC.UI.Assets.SyncStatus>
+  <USAC.UI.Assets.CreditLevel>当前信用等级：[UNREGISTERED / NONE]</USAC.UI.Assets.CreditLevel>
+  <USAC.UI.Assets.NoAgreement>警告：尚未建立合法的资产抵押协议</USAC.UI.Assets.NoAgreement>
+  <USAC.UI.Assets.CreditScore>CREDIT_SCORE//信用评分：{0}</USAC.UI.Assets.CreditScore>
+  <USAC.UI.Assets.TotalDebt>OUTSTANDING_BALANCE//待结算总额：₿{0}</USAC.UI.Assets.TotalDebt>
   <USAC.UI.Assets.ActiveContracts>ACTIVE_CONTRACTS//活动合同</USAC.UI.Assets.ActiveContracts>
   <USAC.UI.Assets.Apply.Title>RISK_PRICING_APPLICATION//风险定价申请</USAC.UI.Assets.Apply.Title>
   <USAC.UI.Assets.InterestRate>基础方案利率</USAC.UI.Assets.InterestRate>
@@ -58,9 +58,9 @@
   <USAC.UI.Assets.Stat.ActualInterest>实际执行利率</USAC.UI.Assets.Stat.ActualInterest>
   <USAC.UI.Assets.Stat.CreditDiscount>信用折扣优惠</USAC.UI.Assets.Stat.CreditDiscount>
   <USAC.UI.Assets.Apply.Confirm>确认签署合同</USAC.UI.Assets.Apply.Confirm>
-  <USAC.UI.Assets.Apply.Warning>警告: 您正在通过提高利率方案换取授信。请知悉，一旦签署，债务管理部门将介入资产的实时评估。任何违约行为都将导致系统自动执行预设的风险对冲程序，其后果往往是不可逆且无法干预的。</USAC.UI.Assets.Apply.Warning>
+  <USAC.UI.Assets.Apply.Warning>警告：您正在通过接受更高的利率方案换取授信。请知悉，一旦签署，债务管理部门将介入资产的实时评估。任何违约行为都将导致系统自动执行预设的风险对冲程序，其后果往往是不可逆且无法干预的。</USAC.UI.Assets.Apply.Warning>
   <USAC.UI.Assets.NextSettlement>距结算</USAC.UI.Assets.NextSettlement>
-  <USAC.UI.Assets.MissedWarning>⚠ 已欠缴 {0} 次！再次欠缴将触发强制徵收！</USAC.UI.Assets.MissedWarning>
+  <USAC.UI.Assets.MissedWarning>⚠ 已欠缴 {0} 次！再次欠缴将触发强制征收！</USAC.UI.Assets.MissedWarning>
   <USAC.UI.Assets.Cycle>每周期</USAC.UI.Assets.Cycle>
   <USAC.UI.Assets.GrowthMode.WealthBased>按地图财富增长（财富×{0}%/周期）</USAC.UI.Assets.GrowthMode.WealthBased>
   <USAC.UI.Assets.GrowthMode.PrincipalBased>按当前本金增长（本金×{0}%/周期）</USAC.UI.Assets.GrowthMode.PrincipalBased>
@@ -70,37 +70,37 @@
   <USAC.UI.Assets.Stat.Wealth>地图总财富</USAC.UI.Assets.Stat.Wealth>
   <USAC.UI.Assets.Stat.MaxAmount>最高评估额度</USAC.UI.Assets.Stat.MaxAmount>
   <USAC.UI.Assets.Stat.Growth>负债预测</USAC.UI.Assets.Stat.Growth>
-  <USAC.UI.Assets.MaxAmount>授信额度: ₿{0}</USAC.UI.Assets.MaxAmount>
+  <USAC.UI.Assets.MaxAmount>授信额度：₿{0}</USAC.UI.Assets.MaxAmount>
   <USAC.UI.Assets.Contract.Details>CONTRACT_SPECIFICATIONS//合同细节</USAC.UI.Assets.Contract.Details>
-  <USAC.UI.Assets.Contract.ID>合同编号: {0}</USAC.UI.Assets.Contract.ID>
-  <USAC.UI.Assets.Contract.Type>抵押模式: {0}</USAC.UI.Assets.Contract.Type>
-  <USAC.UI.Assets.Contract.Status>执行状态: [ IN_EFFECT / 运行中 ]</USAC.UI.Assets.Contract.Status>
-  <USAC.UI.Assets.Contract.PaidQuarter>本季度已偿还: ₿{0}</USAC.UI.Assets.Contract.PaidQuarter>
+  <USAC.UI.Assets.Contract.ID>合同编号：{0}</USAC.UI.Assets.Contract.ID>
+  <USAC.UI.Assets.Contract.Type>抵押模式：{0}</USAC.UI.Assets.Contract.Type>
+  <USAC.UI.Assets.Contract.Status>执行状态：[ IN_EFFECT / 运行中 ]</USAC.UI.Assets.Contract.Status>
+  <USAC.UI.Assets.Contract.PaidQuarter>本季度已偿还：₿{0}</USAC.UI.Assets.Contract.PaidQuarter>
   <USAC.UI.Assets.Principal>本金余额</USAC.UI.Assets.Principal>
   <USAC.UI.Assets.Stat.Principal>本金基准联动</USAC.UI.Assets.Stat.Principal>
   <USAC.UI.Assets.Interest>本期利息</USAC.UI.Assets.Interest>
   <USAC.UI.Assets.Stat.InterestRate>利率</USAC.UI.Assets.Stat.InterestRate>
   <USAC.UI.Assets.Imminent>即将结算</USAC.UI.Assets.Imminent>
   <USAC.UI.Assets.Warning.Caution>已欠缴 {0} 次，信用评分持续下滑，请尽快缴纳。</USAC.UI.Assets.Warning.Caution>
-  <USAC.UI.Assets.Warning.Critical>⚠ 已欠缴 {0} 次！再次欠缴将立即触发强制徵收程序！</USAC.UI.Assets.Warning.Critical>
-  <USAC.UI.Assets.Warning.FinalWarning>⚠⚠ 再次欠缴将立即触发强制徵收程序！</USAC.UI.Assets.Warning.FinalWarning>
+  <USAC.UI.Assets.Warning.Critical>⚠ 已欠缴 {0} 次！再次欠缴将立即触发强制征收程序！</USAC.UI.Assets.Warning.Critical>
+  <USAC.UI.Assets.Warning.FinalWarning>⚠⚠ 再次欠缴将立即触发强制征收程序！</USAC.UI.Assets.Warning.FinalWarning>
   <USAC.UI.Assets.InterestPanel.Title>INTEREST_SETTLEMENT//利息结算</USAC.UI.Assets.InterestPanel.Title>
   <USAC.UI.Assets.InterestPaid>✓ 本期无挂账利息</USAC.UI.Assets.InterestPaid>
   <USAC.UI.Assets.BondsNeeded>需 {0} 张债券</USAC.UI.Assets.BondsNeeded>
-  <USAC.UI.Assets.BondsOwned>当前持有债券: {0} 张</USAC.UI.Assets.BondsOwned>
+  <USAC.UI.Assets.BondsOwned>当前持有债券：{0} 张</USAC.UI.Assets.BondsOwned>
   <USAC.UI.Assets.PayInterest>缴纳利息 ({0} 张债券)</USAC.UI.Assets.PayInterest>
   <USAC.UI.Assets.RepayPanel.Title>PRINCIPAL_REPAYMENT//本金偿还</USAC.UI.Assets.RepayPanel.Title>
   <USAC.UI.Assets.QuarterFree>本季免费额度</USAC.UI.Assets.QuarterFree>
   <USAC.UI.Assets.Used>已使用</USAC.UI.Assets.Used>
   <USAC.UI.Assets.Repay>偿还本金 ({0} 张债券)</USAC.UI.Assets.Repay>
   <USAC.UI.Assets.RepaySurcharge>偿还本金 ({0} 张, 含手续费 {1} 张)</USAC.UI.Assets.RepaySurcharge>
-  <USAC.UI.Assets.GrowthForecast>GROWTH_FORECAST//本金增长预测</USAC.UI.Assets.GrowthForecast>
+  <USAC.UI.Assets.GrowthForecast>GROWTH_FORECAST // 本金增长预测</USAC.UI.Assets.GrowthForecast>
   <USAC.UI.Assets.CycleForecast>CYCLE_FORECAST//周期预测</USAC.UI.Assets.CycleForecast>
   <USAC.UI.Assets.NextInterest>下周期利息</USAC.UI.Assets.NextInterest>
   <USAC.UI.Assets.GrowthNote>本金增长将在每个周期直接加到本金中</USAC.UI.Assets.GrowthNote>
   <USAC.UI.Assets.GrowthMode.Wealth>本金增加 = 地图财富 × {0}% / 周期</USAC.UI.Assets.GrowthMode.Wealth>
   <USAC.UI.Assets.GrowthMode.Principal>本金增加 = 当前本金 × {0}% / 周期</USAC.UI.Assets.GrowthMode.Principal>
-  <USAC.UI.Assets.CurrentWealth>当前地图财富: ₿{0}</USAC.UI.Assets.CurrentWealth>
+  <USAC.UI.Assets.CurrentWealth>当前地图财富：₿{0}</USAC.UI.Assets.CurrentWealth>
   <USAC.UI.Nav.Home>战略概览</USAC.UI.Nav.Home>
   <USAC.UI.Nav.Assets>资产终端</USAC.UI.Nav.Assets>
   <USAC.UI.Nav.Products>授权目录</USAC.UI.Nav.Products>
@@ -110,7 +110,7 @@
   <USAC.UI.Nav.Services>企业服务</USAC.UI.Nav.Services>
   <USAC.UI.StatusBar>● TUNNEL_ACTIVE//ENCRYPTION: SECURE</USAC.UI.StatusBar>
   <USAC.UI.Legal.Title>LEGAL_COMPLIANCE//法律合规</USAC.UI.Legal.Title>
-  <USAC.UI.Legal.Ordinance>COLLECTION_ORDINANCE_V1.1//徵收条例</USAC.UI.Legal.Ordinance>
+  <USAC.UI.Legal.Ordinance>COLLECTION_ORDINANCE_V1.1//征收条例</USAC.UI.Legal.Ordinance>
   <USAC.UI.Legal.Clause01.Title>条款 01: 资产优先权</USAC.UI.Legal.Clause01.Title>
   <USAC.UI.Legal.Clause01.Desc>在任何违约情况下，USAC拥有对本地所有物质资产的绝对优先回收权。</USAC.UI.Legal.Clause01.Desc>
   <USAC.UI.Legal.Clause02.Title>条款 02: 自动化执行</USAC.UI.Legal.Clause02.Title>
@@ -118,11 +118,11 @@
   <USAC.UI.Legal.Footer>警告：访问本门户即代表您已默认并签署了上述所有协议。债务管理部门仅负责资产价值的强制性归位，不对回收路径上的任何环境阻碍或附带损坏承担责任。</USAC.UI.Legal.Footer>
   <USAC_PaymentSuccess>[USAC]{0}核销完成，信用评分已上调。</USAC_PaymentSuccess>
   <USAC_InsufficientBonds>[USAC]支付失败：轨道卫星未在该区域信标范围内检测到足够的信用债券。</USAC_InsufficientBonds>
-  <USAC_LoanApproved>[USAC]合同签署成功：{0}资产已通过轨道投放投递至贸易信标附近。</USAC_LoanApproved>
+  <USAC_LoanApproved>[USAC]合同签署成功：{0}资产已通过轨道投放投递至交易信标附近。</USAC_LoanApproved>
   <USAC_FunctionInProgress>[USAC]访问受限：该功能模块正在升级，或者您的信用等级尚未解锁此权限。</USAC_FunctionInProgress>
   <USAC.UI.Error.404.Title>CONNECTION_LOST//连接中断</USAC.UI.Error.404.Title>
   <USAC.UI.Error.404.Text>请求的资源未在USAC内网中注册，或者您的访问权限已被剥夺。</USAC.UI.Error.404.Text>
-  <USAC.UI.Error.ProductNotFound>错误: 找不到指定产品</USAC.UI.Error.ProductNotFound>
+  <USAC.UI.Error.ProductNotFound>错误：找不到指定产品</USAC.UI.Error.ProductNotFound>
   <USAC.UI.Services.Title>CORPORATE_SERVICES//企业服务</USAC.UI.Services.Title>
   <USAC.UI.Services.Lease.Title>LEASE_SERVICES//租赁服务</USAC.UI.Services.Lease.Title>
   <USAC.UI.Services.Lease.Desc>USAC资产租赁方案。由轨道平台投送重型突击采矿机至指定区域。1,000信用点/24小时作业周期。支持动态周期配置与自动续期功能。</USAC.UI.Services.Lease.Desc>
@@ -135,7 +135,7 @@
   <USAC.UI.Services.Renewal.Btn>续订带宽通道</USAC.UI.Services.Renewal.Btn>
   <USAC.UI.Services.Renewal.Header>已登记的临时带宽链接</USAC.UI.Services.Renewal.Header>
   <USAC.UI.Services.Renewal.NoMechnitor>未检测到受控范围内的临时机控带宽链接。</USAC.UI.Services.Renewal.NoMechnitor>
-  <USAC.UI.Services.Renewal.Remaining>剩余链路时长: {0}</USAC.UI.Services.Renewal.Remaining>
+  <USAC.UI.Services.Renewal.Remaining>剩余链路时长：{0}</USAC.UI.Services.Renewal.Remaining>
   <USAC.Settings.CategoryName>Ascension Megacorp</USAC.Settings.CategoryName>
   <USAC.Settings.ResetAgreement>清空并重置服务协议弹出状态</USAC.Settings.ResetAgreement>
   <USAC.Settings.ResetAgreementSuccess>已重置协议处理记录。下次贸易将重新弹出服务协议说明。</USAC.Settings.ResetAgreementSuccess>
@@ -143,11 +143,11 @@
   <USAC.Message.Renewed>[USAC]续期成功：已为 {0} 续订 30 周期带宽链路。</USAC.Message.Renewed>
   <USAC.Message.AutoRenewed>[USAC]自动续期：已自动为 {0} 续订 30 周期链路时长。</USAC.Message.AutoRenewed>
   <USAC.Message.AutoRenewFailed>[USAC]续期中止：因信标范围内债券余额不足，已停用 {0} 的自动续订服务。</USAC.Message.AutoRenewFailed>
-  <USAC.Message.InsufficientBonds>[USAC]支付失败：贸易信标范围内储备的信用债券不足。</USAC.Message.InsufficientBonds>
+  <USAC.Message.InsufficientBonds>[USAC]支付失败：交易信标范围内储备的信用债券不足。</USAC.Message.InsufficientBonds>
   <USAC.Message.InsufficientBondsForLease>[USAC]租赁中止：当前储备的信用债券不足以支持选定的起始租赁时长。</USAC.Message.InsufficientBondsForLease>
   <USAC.Message.LeaseAutoRenewed>[USAC]自动续签：已通过轨道结算网络为采矿机续订了 24 小时的部署时长。</USAC.Message.LeaseAutoRenewed>
   <USAC.Message.LeaseAutoRenewFailed>[USAC]续签失败：因轨道信标附近债券储备不足，已停用该采矿机的自动续期功能并将按期回收。</USAC.Message.LeaseAutoRenewFailed>
-  <USAC_LeaseDurationLeft>租期剩余时间: {0}</USAC_LeaseDurationLeft>
+  <USAC_LeaseDurationLeft>租期剩余时间：{0}</USAC_LeaseDurationLeft>
   <USAC.UI.Drill.EmptyMinerals>清空矿仓</USAC.UI.Drill.EmptyMinerals>
   <USAC.UI.Drill.EmptyMinerals.Desc>手动将已采集的矿物从密封舱中弹出。注意：如果在撤离前未清空，USAC轨道平台将直接回收所有机内物资。</USAC.UI.Drill.EmptyMinerals.Desc>
 
@@ -164,10 +164,10 @@
   <USAC.Alert.DebtRepayment.Label>USAC债务结算</USAC.Alert.DebtRepayment.Label>
   <USAC.Alert.DebtRepayment.LabelWithTime>USAC结算：{0}天（{1}笔）</USAC.Alert.DebtRepayment.LabelWithTime>
   <USAC.Alert.DebtRepayment.Explanation.Header>信用评分：{0}\n信标范围债券：{1}张\n\n</USAC.Alert.DebtRepayment.Explanation.Header>
-  <USAC.Alert.DebtRepayment.Explanation.ContractEntry>▸ {0}\n  本金：₿{1}  预估利息：₿{2}\n  到期：{3}天  欠缴：{4}次\n\n</USAC.Alert.DebtRepayment.Explanation.ContractEntry>
-  <USAC.Alert.DebtRepayment.Explanation.ContractEntryWithGrowth>▸ {0}\n  本金：₿{1}  预估利息：₿{2}\n  预计本金增长：+₿{5}\n  到期：{3}天  欠缴：{4}次\n\n</USAC.Alert.DebtRepayment.Explanation.ContractEntryWithGrowth>
+  <USAC.Alert.DebtRepayment.Explanation.ContractEntry>▸ {0}\n 本金：₿{1} 预估利息：₿{2}\n 到期：{3}天 欠缴：{4}次\n\n</USAC.Alert.DebtRepayment.Explanation.ContractEntry>
+  <USAC.Alert.DebtRepayment.Explanation.ContractEntryWithGrowth>▸ {0}\n 本金：₿{1} 预估利息：₿{2}\n 预计本金增长：+₿{5}\n 到期：{3}天 欠缴：{4}次\n\n</USAC.Alert.DebtRepayment.Explanation.ContractEntryWithGrowth>
   <USAC.Alert.DebtRepayment.Explanation.ImminentWarning>⚠ 最近合同即将到期！请准备足够USAC债券。</USAC.Alert.DebtRepayment.Explanation.ImminentWarning>
-  <USAC.Debt.Dialog.Repayment.Text>[USAC 金融节点] {0}审计完成\n\n本期应付利息：₿{1}（需 {2} 张债券）\n当前合同本金：₿{3}\n累计欠缴：{4} 次\n\n请确认是否使用贸易信标范围内的“USAC信用债券”进行核销。\n</USAC.Debt.Dialog.Repayment.Text>
+  <USAC.Debt.Dialog.Repayment.Text>[USAC 金融节点] {0}审计完成\n\n本期应付利息：₿{1}（需 {2} 张债券）\n当前合同本金：₿{3}\n累计欠缴：{4} 次\n\n请确认是否使用交易信标范围内的“USAC信用债券”进行核销。\n</USAC.Debt.Dialog.Repayment.Text>
   <USAC.Debt.Dialog.Repayment.Warning>⚠ 再次违约将导致信用评估系统判定常规回收失效，进而转入自动化资产保全程序。</USAC.Debt.Dialog.Repayment.Warning>
   <USAC.Debt.Dialog.Repayment.Option.Pay>执行核销（使用债券）</USAC.Debt.Dialog.Repayment.Option.Pay>
   <USAC.Debt.Dialog.Repayment.Option.Refuse>无力偿还/拒绝</USAC.Debt.Dialog.Repayment.Option.Refuse>
@@ -190,11 +190,11 @@
   <USAC.Debt.Transaction.PrincipalRepay>{0} 本金偿还</USAC.Debt.Transaction.PrincipalRepay>
   <USAC.Debt.Transaction.RepaySurcharge>{0} 超额还款手续费</USAC.Debt.Transaction.RepaySurcharge>
   <USAC.Debt.Message.ContractSettled>[USAC] {0} 已结清！</USAC.Debt.Message.ContractSettled>
-  <USAC.Debt.GrowthMode.WealthBase>按地图财富</USAC.Debt.GrowthMode.WealthBase>
-  <USAC.Debt.GrowthMode.PrincipalBase>按当前本金</USAC.Debt.GrowthMode.PrincipalBase>
   <USAC.Debt.ScenPart.Summary>USAC{0}：₿{1}\n周期增长：{2}%（{3}）\n周期利率：{4}%</USAC.Debt.ScenPart.Summary>
   <USAC.Debt.ScenPart.InitialDebt>初始债务本金：</USAC.Debt.ScenPart.InitialDebt>
   <USAC.Debt.ScenPart.DebtType>贷款类型：</USAC.Debt.ScenPart.DebtType>
+  <USAC.Debt.GrowthMode.WealthBase>按地图财富</USAC.Debt.GrowthMode.WealthBase>
+  <USAC.Debt.GrowthMode.PrincipalBase>按当前本金</USAC.Debt.GrowthMode.PrincipalBase>
   <USAC.Debt.ScenPart.DynamicLoanReserved>动态信贷（预留）</USAC.Debt.ScenPart.DynamicLoanReserved>
   <USAC.Debt.ScenPart.GrowthBase>增长基准：</USAC.Debt.ScenPart.GrowthBase>
   <USAC.Debt.ScenPart.GrowthRatePct>周期增长率（%）：</USAC.Debt.ScenPart.GrowthRatePct>
@@ -208,10 +208,10 @@
   <USAC.Debt.Message.CreditDanger>[USAC]信用等级已触发风险警报，债务管理部门将对审批通道采取预防性冻结。</USAC.Debt.Message.CreditDanger>
   <USAC.Debt.Message.CreditPenalty>[USAC]信用贷欠缴，信用分 -25（当前：{0}）</USAC.Debt.Message.CreditPenalty>
   <USAC.UI.Assets.SurchargeHint>季度免费额 ₿{0}（剩余 ₿{4}）  ▸  本次手续费 ₿{2}  →  实付 ₿{3}</USAC.UI.Assets.SurchargeHint>
-  <USAC.UI.Assets.AccessDenied>ACCESS_DENIED//拒绝访问\n\n您的权限无法访问此页面。。</USAC.UI.Assets.AccessDenied>
+  <USAC.UI.Assets.AccessDenied>ACCESS_DENIED//拒绝访问\n\n您的权限无法访问此页面。</USAC.UI.Assets.AccessDenied>
 
   <!-- 债务清偿结局 (Settled) -->
-  <USAC.Ending.Settled.Loading>正在生成结算报告...</USAC.Ending.Settled.Loading>
+  <USAC.Ending.Settled.Loading>正在生成结算报告……</USAC.Ending.Settled.Loading>
   <USAC.Ending.Settled.Title>DEBT_SETTLED//债务核销报告</USAC.Ending.Settled.Title>
   <USAC.Ending.Settled.Intro>尊敬的星际公民：\n\n我们非常荣幸地通知您，您在债务管理部门备案的所有资产抵押协议已正式核销。在漫长的结算周期中，您表现出了极其罕见的履约精神。尽管这片边缘世界充满了不可控的风险，但您用行动证明了信用才是最通用的货币。</USAC.Ending.Settled.Intro>
   <USAC.Ending.Settled.CreditScore>最终信用评级：{0} </USAC.Ending.Settled.CreditScore>
@@ -219,14 +219,14 @@
   <USAC.Ending.Settled.Ending>“契约终结，繁荣永存。”</USAC.Ending.Settled.Ending>
 
   <!-- 债务清算结局 (Liquidation) -->
-  <USAC.Ending.Liquidation.Loading>正在生成清算核照...</USAC.Ending.Liquidation.Loading>
+  <USAC.Ending.Liquidation.Loading>正在生成清算核照……</USAC.Ending.Liquidation.Loading>
   <USAC.Ending.Liquidation.Title>LIQUIDATION_COMPLETE//资产清算确认</USAC.Ending.Liquidation.Title>
   <USAC.Ending.Liquidation.Intro>程序启动。资产定位信标已锁定，债务管理部门将开始执行最终的资产清算。一切都在按规章执行。</USAC.Ending.Liquidation.Intro>
-  <USAC.Ending.Liquidation.Body>刺耳的警报声被天际传来的尖啸瞬间撕碎。你抬头仰望，数十台巨大的钢铁夹具正拖着橘红色的尾迹贯穿云层。随着剧烈的金属撞击声，你所在的屋顶被瞬间震碎，烟尘弥漫中，液压钳闭合的沉重嗡鸣成为了家园最后的遗留。你感到身体被粗暴地被夹具抓取，冰冷的氧气面罩和涂层喷雾包裹在脸上和身上，伴随着推进器再次点火的轰鸣，重力在这一刻彻底逆转。你看到那些曾经悉心照料的庄稼、亲手垒起的石砖，连同惊恐的同伴们，都在视野中飞速坠落....\n\n或者说，是你们在向着无垠的深空急速升起。在窒息的静默夺走一切之前，你最后看到的画面是下方荒凉的土地上，往昔的一切正随着漫天尘埃一同消散。</USAC.Ending.Liquidation.Body>
+  <USAC.Ending.Liquidation.Body>刺耳的警报声被天际传来的尖啸瞬间撕碎。你抬头仰望，数十台巨大的钢铁夹具正拖着橘红色的尾迹贯穿云层。随着剧烈的金属撞击声，你所在的屋顶被瞬间震碎，烟尘弥漫中，液压钳闭合的沉重嗡鸣成了家园最后的声音。你感到身体被夹具粗暴地抓起，冰冷的氧气面罩和涂层喷雾包裹在脸上和身上，伴随着推进器再次点火的轰鸣，重力在这一刻彻底逆转。你看到那些曾经悉心照料的庄稼、亲手垒起的石砖，连同惊恐的同伴们，都在视野中飞速坠落……\n\n或者说，是你们在向着无垠的深空急速升起。在窒息的静默夺走一切之前，你最后看到的画面是下方荒凉的土地上，往昔的一切正随着漫天尘埃一同消散。</USAC.Ending.Liquidation.Body>
   <USAC.Ending.Liquidation.FinancialReport>资产清算财务汇总：</USAC.Ending.Liquidation.FinancialReport>
   <USAC.Ending.Liquidation.TotalDebtLiquidated>核销总额</USAC.Ending.Liquidation.TotalDebtLiquidated>
   <USAC.Ending.Liquidation.CapturedAssets>{0} 已作为逾期担保物完成交付。</USAC.Ending.Liquidation.CapturedAssets>
-  <USAC.Ending.Liquidation.Close>尘埃落定。土地再次重归寂静，等待着下一个不知情的灵魂。</USAC.Ending.Liquidation.Close>
+  <USAC.Ending.Liquidation.Close>尘埃落定。土地重归寂静，等待着下一个不知情的灵魂。</USAC.Ending.Liquidation.Close>
   <USAC.Ending.Liquidation.Ending>“债务已核销。”</USAC.Ending.Liquidation.Ending>
 
   <!-- 债权转移结局 (Transfer) -->
@@ -242,7 +242,7 @@
   <USAC.Ending.Transfer.SiegeStartText>{0} 派出的武装收债队已经抵达！他们计划在接下来的 {1} 天内通过持续不断的进攻彻底摧毁您的意志。坚持下去，或者在余烬中支付代价。</USAC.Ending.Transfer.SiegeStartText>
   <USAC.Ending.Transfer.VictoryLabel>债权废止</USAC.Ending.Transfer.VictoryLabel>
   <USAC.Ending.Transfer.VictoryText>在付出了惨重的代价后，{0} 由于损失过大，已正式宣布放弃该笔债权的强制执行。您的债务状态已更新为“逾期作废”，自此以后，没有任何派系会再为了这笔陈年旧账找您的麻烦。</USAC.Ending.Transfer.VictoryText>
-  
+
   <USAC.Ending.Transfer.Credits.Title>DEBT_ASSIGNMENT//债权转移报告</USAC.Ending.Transfer.Credits.Title>
   <USAC.Ending.Transfer.Credits.Intro>派系 {0} 已通过二级市场购入了您在债务管理部门备案的价值 ₿{1} 的欠款。</USAC.Ending.Transfer.Credits.Intro>
   <USAC.Ending.Transfer.Credits.Body>注：债务管理部门始终追求效率与平衡。当风险对冲的成本效益比失衡时，将资产包移交给本地具备接收能力的第三方是标准流程。\n\n感谢您曾作为我们的信贷客户，祝在后续的资产重组中好运。</USAC.Ending.Transfer.Credits.Body>
@@ -250,23 +250,23 @@
 
   <USAC.Ending.Transfer.Victory.Title>WAR_OF_DEBT//债务终战</USAC.Ending.Transfer.Victory.Title>
   <USAC.Ending.Transfer.Victory.Body>您用最原始也最彻底的方式解决了财务问题：消灭债权人。\n\n在数日的血腥防御后，债权持有者终于意识到，向一群武装到牙齿的狂热殖民者讨债是一笔亏本买卖。随着最后一支突击队的溃退，那些由于债务产生的枷锁正式崩断。\n\n自由是有代价的，而您已经在血泊中支付了全额。</USAC.Ending.Transfer.Victory.Body>
-  <USAC.Ending.Transfer.Victory.Close>”债务已消亡。”</USAC.Ending.Transfer.Victory.Close>
+  <USAC.Ending.Transfer.Victory.Close>“债务已消亡。”</USAC.Ending.Transfer.Victory.Close>
 
   <!-- 白银赎买结局 -->
   <USAC.Ending.Transfer.SilverBuyout.Title>SILVER_SETTLEMENT//白银清偿报告</USAC.Ending.Transfer.SilverBuyout.Title>
-  <USAC.Ending.Transfer.SilverBuyout.Body>派系 {0} 已确认收到 {1} 白银的全额支付。您的债务状态已更新为”已核销”。
+  <USAC.Ending.Transfer.SilverBuyout.Body>派系 {0} 已确认收到 {1} 白银的全额支付。您的债务状态已更新为“已核销”。
 
-USAC网络的数据流似乎在这一刻陷入了短暂的停滞。债务管理部门的风控算法反复验证着这笔交易的合法性，却始终无法理解其中的逻辑：您手握如此庞大的白银储备，本有无数种方式将其转化为我们认可的支付手段，却在数个结算周期内选择按兵不动，反而死扛到债权转移，然后用现金一次性买断。
+轨道结算网络的数据流在这一刻陷入了短暂的停滞。债务管理部门的风控算法反复验证着这笔交易的合法性，却始终无法理解其中的逻辑：您手握如此庞大的白银储备，本有无数种方式将其转化为我们认可的支付手段，却在数个结算周期内选择按兵不动，反而死扛到债权转移，然后用现金一次性买断。
 
-白银本身对USAC的轨道结算网络毫无价值——我们的系统只认可特定的支付凭证。但 {0} 显然不介意这一点。他们会将这批白银投入本地贸易网络，通过漫长而低效的转手流程，最终回收成本。对于一个刚刚接手”不良资产”的派系来说，这笔意外之财足以让他们的财务主管当场愣住三分钟。
+白银本身对USAC的轨道结算网络毫无价值——我们的系统只认可特定的支付凭证。但 {0} 显然不介意这一点。他们会将这批白银投入本地贸易网络，通过漫长而低效的转手流程，最终回收成本。对于一个刚刚接手“不良资产”的派系来说，这笔意外之财足以让他们的财务主管当场愣住三分钟。
 
-这种操作在我们的历史记录中极为罕见。通常只有两种人会这么做：要么是精于计算的金融天才，在债权转移的灰色地带中找到了套利空间；要么是单纯享受被追债刺激感的赌徒，用最昂贵的方式证明”只要钱够多，规则就只是个建议”。
+这种操作在我们的历史记录中极为罕见。通常只有两种人会这么做：要么是精于计算的金融天才，在债权转移的灰色地带中找到了套利空间；要么是单纯享受被追债刺激感的赌徒，用最昂贵的方式证明“只要钱够多，规则就只是个建议”。
 
 无论您属于哪一种，至少证明了一件事：在这片边缘世界，总有人能用最离谱的方式达成目的。</USAC.Ending.Transfer.SilverBuyout.Body>
-  <USAC.Ending.Transfer.SilverBuyout.Close>债务管理部门已将此案例归档为”非典型清偿行为”，并建议未来的风控模型增加”蓄意拖延但有支付能力”这一评估维度。
+  <USAC.Ending.Transfer.SilverBuyout.Close>债务管理部门已将此案例归档为“非典型清偿行为”，并建议未来的风控模型增加“蓄意拖延但有支付能力”这一评估维度。
 
-尘埃落定。您的信贷记录已从系统中抹除，取而代之的是一个标注着”已核销（白银买断）”的冷冰冰的数据条目。</USAC.Ending.Transfer.SilverBuyout.Close>
-  <USAC.Ending.Transfer.SilverBuyout.Ending>”有钱，任性。”</USAC.Ending.Transfer.SilverBuyout.Ending>
+尘埃落定。您的信贷记录已从系统中抹除，取而代之的是一个标注着“已核销（白银买断）”的冷冰冰的数据条目。</USAC.Ending.Transfer.SilverBuyout.Close>
+  <USAC.Ending.Transfer.SilverBuyout.Ending>“有钱，任性。”</USAC.Ending.Transfer.SilverBuyout.Ending>
 
   <!-- 围攻相关提示 -->
   <USAC.Alert.SiegeCountdown.Label>资产收缴倒计时</USAC.Alert.SiegeCountdown.Label>
@@ -293,23 +293,23 @@ USAC网络的数据流似乎在这一刻陷入了短暂的停滞。债务管理�
   <!-- 和谈系统 -->
   <USAC.UI.Assets.Negotiation.Title>QUASI-LEGAL_SETTLEMENT//违约和解提案</USAC.UI.Assets.Negotiation.Title>
   <USAC.UI.Assets.Negotiation.Available>系统检测到您的账户展现出积极的现金流。债务管理部门已特别授权开启“二次机会”资产恢复窗口。我们可以聊聊如何重新建立合作伙伴关系。</USAC.UI.Assets.Negotiation.Available>
-  <USAC.UI.Assets.Negotiation.Locked>根据《爱国者金融安全法》，您的账户目前处于惩罚性管制。我们需要观察到至少 2 次连续的主动履约行为（当前评估进度: {0}/2）后，合规官才会介入您的风险重评。请继续表现您的诚意。</USAC.UI.Assets.Negotiation.Locked>
+  <USAC.UI.Assets.Negotiation.Locked>根据《爱国者金融安全法》，您的账户目前处于惩罚性管制。我们需要观察到至少 2 次连续的主动履约行为（当前评估进度：{0}/2）后，合规官才会介入您的风险重评。请继续表现您的诚意。</USAC.UI.Assets.Negotiation.Locked>
   <USAC.UI.Assets.Negotiation.Btn>呈交《资产恢复与违约和解申请书》</USAC.UI.Assets.Negotiation.Btn>
   <USAC.UI.Assets.Negotiation.Success>祝贺！您的违约豁免协议已通过审核。我们决定重新评估您的风险模型，金融通道已恢复至标准级别。记住：信用优于生命。</USAC.UI.Assets.Negotiation.Success>
 
   <!-- 尸体储存货柜相关 -->
-  <USAC.UI.Storage.Contents>包含资产: {0}/ {1}</USAC.UI.Storage.Contents>
+  <USAC.UI.Storage.Contents>包含资产：{0}/ {1}</USAC.UI.Storage.Contents>
 
 
   <!-- 贸易终端 -->
   <USAC.Trade.Terminal>TRADE_TERMINAL//轨道交易终端</USAC.Trade.Terminal>
-  <USAC.Trade.SearchPlaceholder>搜索物品、分类或描述...</USAC.Trade.SearchPlaceholder>
+  <USAC.Trade.SearchPlaceholder>搜索物品、分类或描述……</USAC.Trade.SearchPlaceholder>
   <USAC.Trade.PlayerItems>殖民地物品</USAC.Trade.PlayerItems>
   <USAC.Trade.TraderItems>商人物品</USAC.Trade.TraderItems>
   <USAC.Trade.Summary>交易摘要</USAC.Trade.Summary>
   <USAC.Trade.NoActiveTrades>暂无交易项目</USAC.Trade.NoActiveTrades>
   <USAC.Trade.SelectCount>选择 {0} 的交易数量</USAC.Trade.SelectCount>
-  
+
   <USAC.Trade.Summary.Buy>购买总额</USAC.Trade.Summary.Buy>
   <USAC.Trade.Summary.Sell>出售总额</USAC.Trade.Summary.Sell>
   <USAC.Trade.Summary.Net>净支出</USAC.Trade.Summary.Net>
@@ -321,16 +321,16 @@ USAC网络的数据流似乎在这一刻陷入了短暂的停滞。债务管理�
   <USAC.Trade.Summary.AfterTransaction>交易后</USAC.Trade.Summary.AfterTransaction>
   <USAC.Trade.Summary.AfterRemain>交易后剩余</USAC.Trade.Summary.AfterRemain>
   <USAC.Trade.Summary.NoChange>无资产变动</USAC.Trade.Summary.NoChange>
-  <USAC.Trade.Summary.Wastage>找零损失: ₿{0}</USAC.Trade.Summary.Wastage>
-  <USAC.Trade.Summary.BuyingFrom>购自: {0}</USAC.Trade.Summary.BuyingFrom>
-  <USAC.Trade.Summary.SellingTo>售予: {0}</USAC.Trade.Summary.SellingTo>
+  <USAC.Trade.Summary.Wastage>货币找零损失：₿{0}</USAC.Trade.Summary.Wastage>
+  <USAC.Trade.Summary.BuyingFrom>购自：{0}</USAC.Trade.Summary.BuyingFrom>
+  <USAC.Trade.Summary.SellingTo>售予：{0}</USAC.Trade.Summary.SellingTo>
 
   <USAC.Trade.Summary.Tip_0>点击物品图标可查看详情</USAC.Trade.Summary.Tip_0>
   <USAC.Trade.Summary.Tip_1>你说你不想在这里~《USAC董事长选集3:43》</USAC.Trade.Summary.Tip_1>
   <USAC.Trade.Summary.Tip_2>USAC不提供货币拆分与找零服务</USAC.Trade.Summary.Tip_2>
   <USAC.Trade.Summary.Tip_3>咕咕嘎嘎</USAC.Trade.Summary.Tip_3>
   <USAC.Trade.Summary.Tip_4>点击输入框可以进行精确数字输入</USAC.Trade.Summary.Tip_4>
-  
+
   <USAC.Trade.Header.Item>物品</USAC.Trade.Header.Item>
   <USAC.Trade.Header.Held>持有</USAC.Trade.Header.Held>
   <USAC.Trade.Header.Stock>库存</USAC.Trade.Header.Stock>
@@ -338,14 +338,14 @@ USAC网络的数据流似乎在这一刻陷入了短暂的停滞。债务管理�
 
   <USAC.Trade.Dialog.Cancel>取消</USAC.Trade.Dialog.Cancel>
   <USAC.Trade.Dialog.Confirm>确定</USAC.Trade.Dialog.Confirm>
-  <USAC.Trade.Dialog.Available>可用数量: {0}</USAC.Trade.Dialog.Available>
+  <USAC.Trade.Dialog.Available>可用数量：{0}</USAC.Trade.Dialog.Available>
 
   <USAC.Trade.Currency.Combined>{0} x{1} + {2} x{3}</USAC.Trade.Currency.Combined>
   <USAC.Trade.Currency.Single>{0} x{1}</USAC.Trade.Currency.Single>
   <USAC.Trade.Currency.CorpseBag>尸体袋</USAC.Trade.Currency.CorpseBag>
   <USAC.Trade.Currency.Bond>信用债券</USAC.Trade.Currency.Bond>
   <USAC.Trade.Currency.Empty>轨道网络未检测到在该区域信标范围内的合法资产</USAC.Trade.Currency.Empty>
-  
+
   <USAC_Currency_Breakdown>资产明细：</USAC_Currency_Breakdown>
   <USAC_Currency_CorpseBagValue>尸体总值：₿{0}</USAC_Currency_CorpseBagValue>
   <USAC_Currency_BondValue>信用债券（{0}张）：₿{1}</USAC_Currency_BondValue>
@@ -353,8 +353,8 @@ USAC网络的数据流似乎在这一刻陷入了短暂的停滞。债务管理�
   <USAC_Currency_SmallestBag>价值最低的尸体：₿{0}</USAC_Currency_SmallestBag>
   <USAC_Currency_Desc>USAC只接受信标范围内的尸体袋、仓储中的尸体，以及信用债券。\n\n默认先扣债券（每张₿1000），不足时再从价值最低的尸体开始扣。关闭“优先使用债券支付”则先扣尸体。\n\n付款以整张债券、整具尸体计算，USAC不找零，超出的价值会损失。\n\n卖出物品的盈余不会保留，请在成交前用来购买债券。</USAC_Currency_Desc>
   <USAC_Currency_LabelEmpty>USAC货币</USAC_Currency_LabelEmpty>
-  
-  <USAC.UI.Storage.Capacity>容量: {0}/{1}</USAC.UI.Storage.Capacity>
+
+  <USAC.UI.Storage.Capacity>容量：{0}/{1}</USAC.UI.Storage.Capacity>
   <USAC.UI.Storage.RefrigerationActive>冷藏运行中</USAC.UI.Storage.RefrigerationActive>
   <USAC.UI.Storage.NoPower>无电力</USAC.UI.Storage.NoPower>
 
@@ -373,12 +373,6 @@ USAC网络的数据流似乎在这一刻陷入了短暂的停滞。债务管理�
 
   <USAC.Trade.NotEnoughCurrency>支付失败：您的信标范围内没有足够的货币（尸体袋或债券）来结清此账单。</USAC.Trade.NotEnoughCurrency>
 
-  
-  <!-- USAC 据点行动倒计时 -->
-  <USAC.Alert.SiteBatch.Label>USAC据点行动预警</USAC.Alert.SiteBatch.Label>
-  <USAC.Alert.SiteBatch.LabelWithTime>计划行动：{0}天后</USAC.Alert.SiteBatch.LabelWithTime>
-  <USAC.Alert.SiteBatch.Explanation>根据情报，USAC将在接下来的 {0} 内在您的定居点附近部署 1~2 个武装据点，用于强制资产清算。</USAC.Alert.SiteBatch.Explanation>
-
   <!-- Mining raid -->
   <USAC.Message.LeaseInvalidSpot>[USAC]钻机无法降落在该处，未扣除债券。</USAC.Message.LeaseInvalidSpot>
   <USAC.MiningRaid.ReinforcementsCalled.Label>USAC增援已呼叫</USAC.MiningRaid.ReinforcementsCalled.Label>
@@ -386,18 +380,18 @@ USAC网络的数据流似乎在这一刻陷入了短暂的停滞。债务管理�
   <USAC.MiningRaid.ReinforcementsArrived.Label>USAC增援抵达</USAC.MiningRaid.ReinforcementsArrived.Label>
   <USAC.MiningRaid.ReinforcementsArrived.Text>{0}的增援正在空降，前来保卫钻机。\n\n摧毁钻机可取消后续增援，但已落地的机兵仍会继续战斗。</USAC.MiningRaid.ReinforcementsArrived.Text>
   <USAC.MiningRaid.ReinforcementsCancelled>USAC增援已取消。</USAC.MiningRaid.ReinforcementsCancelled>
-  <USAC.MiningRaid.Cargo>舱内物资箱: {0}</USAC.MiningRaid.Cargo>
-  <USAC.MiningRaid.ReinforcementsIn>增援抵达倒计时: {0}</USAC.MiningRaid.ReinforcementsIn>
-  <USAC.Alert.Reinforcements.Label>USAC增援: {0}</USAC.Alert.Reinforcements.Label>
+  <USAC.MiningRaid.Cargo>舱内物资箱：{0}</USAC.MiningRaid.Cargo>
+  <USAC.MiningRaid.ReinforcementsIn>增援抵达倒计时：{0}</USAC.MiningRaid.ReinforcementsIn>
+  <USAC.Alert.Reinforcements.Label>USAC增援：{0}</USAC.Alert.Reinforcements.Label>
   <USAC.Alert.Reinforcements.Explanation>遭到攻击的USAC钻机已呼叫增援，将在{0}后抵达。\n\n在此之前摧毁钻机即可取消增援。</USAC.Alert.Reinforcements.Explanation>
 
   <!-- Orders -->
   <USAC.UI.Orders.Title>ORDER_TRACKING//订单查询</USAC.UI.Orders.Title>
   <USAC.UI.Orders.Empty>目前没有订单。可在授权目录的产品页下单。</USAC.UI.Orders.Empty>
-  <USAC.UI.Orders.ETA>预计送达: {0}</USAC.UI.Orders.ETA>
+  <USAC.UI.Orders.ETA>预计送达：{0}</USAC.UI.Orders.ETA>
   <USAC.UI.Orders.Arriving>等待投放</USAC.UI.Orders.Arriving>
-  <USAC.UI.Orders.Held>已暂停: 与USAC敌对，恢复中立后送达</USAC.UI.Orders.Held>
-  <USAC.UI.Orders.Info>已付 {0} 张债券 | 目的地: {1}</USAC.UI.Orders.Info>
+  <USAC.UI.Orders.Held>已暂停：与USAC敌对，恢复中立后送达</USAC.UI.Orders.Held>
+  <USAC.UI.Orders.Info>已付 {0} 张债券 | 目的地：{1}</USAC.UI.Orders.Info>
   <USAC.UI.Orders.Cancel>取消订单</USAC.UI.Orders.Cancel>
   <USAC.UI.Orders.CannotCancel>剩余不足12小时，或与USAC敌对时，无法取消。</USAC.UI.Orders.CannotCancel>
   <USAC.UI.Orders.CancelConfirm>要取消{0}吗？\n\n将退还 {1} 张债券（已付 {2} 张）。</USAC.UI.Orders.CancelConfirm>
@@ -405,21 +399,21 @@ USAC网络的数据流似乎在这一刻陷入了短暂的停滞。债务管理�
   <USAC.UI.Order.Material>选择材质</USAC.UI.Order.Material>
   <USAC.UI.Order.Limit>单笔上限 {0}</USAC.UI.Order.Limit>
   <USAC.UI.Order.Price>单价 ₿{0}  |  总价 ₿{1}</USAC.UI.Order.Price>
-  <USAC.UI.Order.Bonds>需 {0} 张债券（信标范围内 {1} 张）  |  交期 {2}</USAC.UI.Order.Bonds>
+  <USAC.UI.Order.Bonds>需 {0} 张债券（信标范围内 {1} 张）  |  交货期 {2}</USAC.UI.Order.Bonds>
   <USAC.UI.Order.Rush>加急</USAC.UI.Order.Rush>
-  <USAC.UI.Order.RushTip>加付25%费用，交期减半。</USAC.UI.Order.RushTip>
+  <USAC.UI.Order.RushTip>加付25%费用，交货期减半。</USAC.UI.Order.RushTip>
   <USAC.UI.Order.Btn>提交订单</USAC.UI.Order.Btn>
-  <USAC.UI.Order.Confirm>订购{0}？\n\n费用: {1} 张债券，现在付清，不找零\n交期: {2}\n\n送达前取消只退还八成债券。</USAC.UI.Order.Confirm>
+  <USAC.UI.Order.Confirm>订购{0}？\n\n费用：{1} 张债券，现在付清，不找零\n交货期：{2}\n\n送达前取消只退还八成债券。</USAC.UI.Order.Confirm>
   <USAC.Order.Reject.Hostile>与USAC敌对，无法订购。</USAC.Order.Reject.Hostile>
   <USAC.Order.Reject.NotHome>只能从殖民地下单。</USAC.Order.Reject.NotHome>
-  <USAC.Order.Reject.Goodwill>需要与USAC的好感达到 {0}。</USAC.Order.Reject.Goodwill>
-  <USAC.Order.Placed>[USAC]订单已受理: {0}，预计{1}后送达。</USAC.Order.Placed>
-  <USAC.Order.Cancelled>[USAC]订单已取消: {0}，退还 {1} 张债券。</USAC.Order.Cancelled>
-  <USAC.Order.Held>[USAC]因双方敌对，订单暂停交付: {0}。恢复中立后将继续送达。</USAC.Order.Held>
+  <USAC.Order.Reject.Goodwill>需要与USAC的好感度达到 {0}。</USAC.Order.Reject.Goodwill>
+  <USAC.Order.Placed>[USAC]订单已受理：{0}，预计{1}后送达。</USAC.Order.Placed>
+  <USAC.Order.Cancelled>[USAC]订单已取消：{0}，退还 {1} 张债券。</USAC.Order.Cancelled>
+  <USAC.Order.Held>[USAC]因双方敌对，订单暂停交付：{0}。恢复中立后将继续送达。</USAC.Order.Held>
   <USAC.Order.Delivered.Label>USAC订单送达</USAC.Order.Delivered.Label>
-  <USAC.Order.Delivered.Text>你向USAC订购的货物正以空投舱送达:\n\n{0}</USAC.Order.Delivered.Text>
+  <USAC.Order.Delivered.Text>你向USAC订购的货物正以空投舱送达：\n\n{0}</USAC.Order.Delivered.Text>
   <USAC.Order.Unavailable.Label>USAC订单退款</USAC.Order.Unavailable.Label>
-  <USAC.Order.Unavailable.Text>USAC已停产你订购的货物:\n\n{0}\n\n已全额退还 {1} 张债券。</USAC.Order.Unavailable.Text>
+  <USAC.Order.Unavailable.Text>USAC已停产你订购的货物：\n\n{0}\n\n已全额退还 {1} 张债券。</USAC.Order.Unavailable.Text>
 
   <!-- Contracts -->
   <USAC.UI.Contracts.Title>CONTRACT_BOARD//合约</USAC.UI.Contracts.Title>
@@ -428,23 +422,23 @@ USAC网络的数据流似乎在这一刻陷入了短暂的停滞。债务管理�
   <USAC.UI.Contracts.NoOffers>目前没有合约，下次更新后再来查看。</USAC.UI.Contracts.NoOffers>
   <USAC.UI.Contracts.NoActive>没有进行中的任务。</USAC.UI.Contracts.NoActive>
   <USAC.UI.Contracts.HostileNote>你与USAC处于敌对状态，只能承接和解合约。</USAC.UI.Contracts.HostileNote>
-  <USAC.UI.Contracts.NextRefresh>下次更新: {0}</USAC.UI.Contracts.NextRefresh>
+  <USAC.UI.Contracts.NextRefresh>下次更新：{0}</USAC.UI.Contracts.NextRefresh>
   <USAC.UI.Contracts.Refresh>立即更新（{0} 张债券）</USAC.UI.Contracts.Refresh>
-  <USAC.UI.Contracts.Requirement>要求: {0}</USAC.UI.Contracts.Requirement>
-  <USAC.UI.Contracts.Reward>报酬: {0}</USAC.UI.Contracts.Reward>
-  <USAC.UI.Contracts.Goodwill>好感 {0}</USAC.UI.Contracts.Goodwill>
+  <USAC.UI.Contracts.Requirement>要求：{0}</USAC.UI.Contracts.Requirement>
+  <USAC.UI.Contracts.Reward>报酬：{0}</USAC.UI.Contracts.Reward>
+  <USAC.UI.Contracts.Goodwill>好感度 {0}</USAC.UI.Contracts.Goodwill>
   <USAC.UI.Contracts.Accept>接下合约</USAC.UI.Contracts.Accept>
   <USAC.UI.Contracts.Request>索取任务</USAC.UI.Contracts.Request>
   <USAC.UI.Contracts.Details>任务详情</USAC.UI.Contracts.Details>
   <USAC.UI.Contracts.Deliver>交付</USAC.UI.Contracts.Deliver>
   <USAC.UI.Contracts.AwaitingAcceptance>待你在任务页接受</USAC.UI.Contracts.AwaitingAcceptance>
   <USAC.UI.Contracts.Ongoing>进行中</USAC.UI.Contracts.Ongoing>
-  <USAC.UI.Contracts.Progress>{0}: 贸易信标范围内 {1} / {2}</USAC.UI.Contracts.Progress>
-  <USAC.Contract.Accepted>[USAC] 已接下合约: {0}</USAC.Contract.Accepted>
+  <USAC.UI.Contracts.Progress>{0}: 交易信标范围内 {1} / {2}</USAC.UI.Contracts.Progress>
+  <USAC.Contract.Accepted>[USAC] 已接下合约：{0}</USAC.Contract.Accepted>
   <USAC.Contract.Unavailable>[USAC] 目前无法开始这份合约。</USAC.Contract.Unavailable>
-  <USAC.Contract.TimeLeft>剩余时间: {0}</USAC.Contract.TimeLeft>
+  <USAC.Contract.TimeLeft>剩余时间：{0}</USAC.Contract.TimeLeft>
   <USAC.Contract.FreshCorpses>新鲜人类遗体</USAC.Contract.FreshCorpses>
-  <USAC.Contract.GoodwillBonus>完成后另外获得与{1}的 {0} 点好感。</USAC.Contract.GoodwillBonus>
+  <USAC.Contract.GoodwillBonus>完成后另外获得与{1}的 {0} 点好感度。</USAC.Contract.GoodwillBonus>
   <USAC.Contract.Requirement.SeeQuest>详见任务页</USAC.Contract.Requirement.SeeQuest>
   <USAC.Contract.Requirement.Deliver>{1} 天内交付{0}</USAC.Contract.Requirement.Deliver>
   <USAC.Contract.Requirement.Corpses>{1} 天内交付 {0} 具新鲜人类遗体</USAC.Contract.Requirement.Corpses>
@@ -453,33 +447,37 @@ USAC网络的数据流似乎在这一刻陷入了短暂的停滞。债务管理�
   <USAC.Contract.Reward.Bonds>债券 x{0}</USAC.Contract.Reward.Bonds>
   <USAC.Contract.Reward.Reconcile>结束敌对</USAC.Contract.Reward.Reconcile>
   <USAC.Contract.Reward.Mining>所采矿物的 {0}</USAC.Contract.Reward.Mining>
-  <USAC.Contract.Supply.HowTo>将全部物资放在通电的轨道贸易信标范围内，再到USAC门户的合约页按“交付”。</USAC.Contract.Supply.HowTo>
-  <USAC.Contract.Supply.HowToCorpses>将遗体装入尸体袋或尸体储存设施，并放在通电的轨道贸易信标范围内，再到USAC门户的合约页按“交付”。腐败的遗体不计入。</USAC.Contract.Supply.HowToCorpses>
-  <USAC.Contract.Supply.Insufficient>[USAC] 贸易信标范围内的物资不足。</USAC.Contract.Supply.Insufficient>
+  <USAC.Contract.Supply.HowTo>将全部物资放在通电的轨道交易信标范围内，再到USAC门户的合约页按“交付”。</USAC.Contract.Supply.HowTo>
+  <USAC.Contract.Supply.HowToCorpses>将遗体装入尸体袋或尸体储存设施，并放在通电的轨道交易信标范围内，再到USAC门户的合约页按“交付”。腐败的遗体不计入。</USAC.Contract.Supply.HowToCorpses>
+  <USAC.Contract.Supply.Insufficient>[USAC] 交易信标范围内的物资不足。</USAC.Contract.Supply.Insufficient>
   <USAC.Contract.Mining.Arriving>[USAC] 授权采矿机正在降落。</USAC.Contract.Mining.Arriving>
   <USAC.Contract.Mining.Attacked>[USAC] {0}正冲着采矿机而来。</USAC.Contract.Mining.Attacked>
-  <USAC.Contract.Failed.Hostile>[USAC] 双方已转为敌对，合约作废: {0}</USAC.Contract.Failed.Hostile>
-  <USAC.Contract.Failed.Deadline>[USAC] 逾期未交付: {0}</USAC.Contract.Failed.Deadline>
-  <USAC.Contract.Failed.Unavailable>[USAC] 要求的物资已不存在: {0}</USAC.Contract.Failed.Unavailable>
-  <USAC.Contract.Failed.RigLost>[USAC] 授权采矿机已损失: {0}</USAC.Contract.Failed.RigLost>
+  <USAC.Contract.Failed.Hostile>[USAC] 双方已转为敌对，合约作废：{0}</USAC.Contract.Failed.Hostile>
+  <USAC.Contract.Failed.Deadline>[USAC] 逾期未交付：{0}</USAC.Contract.Failed.Deadline>
+  <USAC.Contract.Failed.Unavailable>[USAC] 要求的物资已不存在：{0}</USAC.Contract.Failed.Unavailable>
+  <USAC.Contract.Failed.RigLost>[USAC] 授权采矿机已损失：{0}</USAC.Contract.Failed.RigLost>
 
   <!-- Reputation -->
   <USAC.UI.Reputation.Title>与USAC的关系</USAC.UI.Reputation.Title>
-  <USAC.UI.Reputation.Next>下一个门槛: {0}（还差 {1}）</USAC.UI.Reputation.Next>
+  <USAC.UI.Reputation.Next>下一个门槛：{0}（还差 {1}）</USAC.UI.Reputation.Next>
   <USAC.UI.Reputation.Max>已解锁全部优惠</USAC.UI.Reputation.Max>
   <USAC.UI.Reputation.Locked>{0}（未解锁）</USAC.UI.Reputation.Locked>
-  <USAC.UI.Reputation.Perk.Neutral>一般交易、订购良好与极佳品质</USAC.UI.Reputation.Perk.Neutral>
-  <USAC.UI.Reputation.Perk.Priority>订购交期缩短25%、合约多一份可选</USAC.UI.Reputation.Perk.Priority>
+  <USAC.UI.Reputation.Perk.Neutral>一般交易、可订购良好与极佳品质</USAC.UI.Reputation.Perk.Neutral>
+  <USAC.UI.Reputation.Perk.Priority>订购交货期缩短25%、多一份可选合约</USAC.UI.Reputation.Perk.Priority>
   <USAC.UI.Reputation.Perk.Partner>订购大师级品质、呼叫商船半价</USAC.UI.Reputation.Perk.Partner>
-  <USAC.UI.Reputation.BondPrice>债券买入价: 每张 ₿{0}，好感越高越便宜</USAC.UI.Reputation.BondPrice>
-  <USAC.UI.Reputation.HowTo>如何提升好感</USAC.UI.Reputation.HowTo>
+  <USAC.UI.Reputation.BondPrice>债券买入价：每张 ₿{0}，好感度越高越便宜</USAC.UI.Reputation.BondPrice>
+  <USAC.UI.Reputation.HowTo>如何提升好感度</USAC.UI.Reputation.HowTo>
   <USAC.UI.Reputation.HowTo.Contracts>・完成USAC的合约与任务。</USAC.UI.Reputation.HowTo.Contracts>
-  <USAC.UI.Reputation.HowTo.Business>・向USAC消费: 每 ₿{0} 好感 +1，每季最多 +{1}。目前累积 ₿{2}，本季已得 {3}。</USAC.UI.Reputation.HowTo.Business>
+  <USAC.UI.Reputation.HowTo.Business>・向USAC消费：每 ₿{0} 好感度 +1，每季最多 +{1}。目前累积 ₿{2}，本季已得 {3}。</USAC.UI.Reputation.HowTo.Business>
   <USAC.UI.Reputation.HowTo.Ineffective>赠礼、释放俘虏等示好行为无效。公司只认合约与营收。</USAC.UI.Reputation.HowTo.Ineffective>
-  <USAC.UI.Reputation.HowTo.Decay>好感高于 50 时会随时间缓慢下降。</USAC.UI.Reputation.HowTo.Decay>
+  <USAC.UI.Reputation.HowTo.Decay>好感度高于 50 时会随时间缓慢下降。</USAC.UI.Reputation.HowTo.Decay>
   <USAC.UI.Reputation.Recent>近期变动</USAC.UI.Reputation.Recent>
   <USAC.UI.Reputation.NoRecent>尚无记录。</USAC.UI.Reputation.NoRecent>
   <USAC.UI.Reputation.Ago>{0}前</USAC.UI.Reputation.Ago>
   <USAC.UI.Reputation.UnknownReason>未注明原因</USAC.UI.Reputation.UnknownReason>
 
+  <!-- USAC 据点行动倒计时 -->
+  <USAC.Alert.SiteBatch.Label>USAC据点行动预警</USAC.Alert.SiteBatch.Label>
+  <USAC.Alert.SiteBatch.LabelWithTime>计划行动：{0}天后</USAC.Alert.SiteBatch.LabelWithTime>
+  <USAC.Alert.SiteBatch.Explanation>根据情报，USAC将在接下来的 {0} 内在您的定居点附近部署 1~2 个武装据点，用于强制资产清算。</USAC.Alert.SiteBatch.Explanation>
 </LanguageData>

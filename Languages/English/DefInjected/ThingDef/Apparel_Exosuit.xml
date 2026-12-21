@@ -1,20 +1,20 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
   
-  <!-- EN: hardiman powered unit -->
-  <USAC_Apparel_ExoSkeleton.label>hardiman powered unit</USAC_Apparel_ExoSkeleton.label>
-  <!-- EN: A powered exoskeleton suit driven by an electric motor. It lets its wearer lift and operate heavy weapons and equipment, and features bulletproof plate mounting points for protection. The design traces back to the Cold War on ancient Earth, and may be the earliest known prototype of a powered exoskeleton. -->
-  <USAC_Apparel_ExoSkeleton.description>A powered exoskeleton suit driven by an electric motor. It lets its wearer lift and operate heavy weapons and equipment, and features bulletproof plate mounting points for protection. The design traces back to the Cold War on ancient Earth, and may be the earliest known prototype of a powered exoskeleton.</USAC_Apparel_ExoSkeleton.description>
+  <!-- EN: Hardiman powered exoskeleton -->
+  <USAC_Apparel_ExoSkeleton.label>Hardiman powered exoskeleton</USAC_Apparel_ExoSkeleton.label>
+  <!-- EN: A powered exoskeleton suit driven by an electric motor. It lets its wearer lift and operate heavy weapons and equipment, and carries quick-release plates for protection. The design traces back to the Cold War on ancient Earth. -->
+  <USAC_Apparel_ExoSkeleton.description>A powered exoskeleton suit driven by an electric motor. It lets its wearer lift and operate heavy weapons and equipment, and carries quick-release plates for protection. The design traces back to the Cold War on ancient Earth.</USAC_Apparel_ExoSkeleton.description>
   <!-- EN: exosuit top -->
   <USAC_Apparel_ExoSkeleton.apparel.renderNodeProperties.0.debugLabel>exosuit top</USAC_Apparel_ExoSkeleton.apparel.renderNodeProperties.0.debugLabel>
   <!-- EN: exosuit bottom -->
   <USAC_Apparel_ExoSkeleton.apparel.renderNodeProperties.1.debugLabel>exosuit bottom</USAC_Apparel_ExoSkeleton.apparel.renderNodeProperties.1.debugLabel>
-  <!-- EN: adds {0} to covered body parts. The plates lose durability as they take damage.\n{1} -->
+  <!-- EN: Once taken off, its durability can be replenished with {0}, restoring {1} points per unit. -->
   <USAC_Apparel_ExoSkeleton.comps.CompBulletproofPlate.durabilityDescKey>adds {0} to covered body parts. The plates lose durability as they take damage.
 {1}</USAC_Apparel_ExoSkeleton.comps.CompBulletproofPlate.durabilityDescKey>
-  <!-- EN: Durability can be replenished with {0}, restoring {1} points per unit. -->
-  <USAC_Apparel_ExoSkeleton.comps.CompBulletproofPlate.refillDescKey>Durability can be replenished with {0}, restoring {1} points per unit.</USAC_Apparel_ExoSkeleton.comps.CompBulletproofPlate.refillDescKey>
-  <!-- EN: replenish plates {0} ({1}x {2}) -->
-  <USAC_Apparel_ExoSkeleton.comps.CompBulletproofPlate.refillVerbKey>replenish plates {0} ({1}x {2})</USAC_Apparel_ExoSkeleton.comps.CompBulletproofPlate.refillVerbKey>
+  <!-- EN: Once taken off, its durability can be replenished with {0}, restoring {1} points per unit. -->
+  <USAC_Apparel_ExoSkeleton.comps.CompBulletproofPlate.refillDescKey>Once taken off, its durability can be replenished with {0}, restoring {1} points per unit.</USAC_Apparel_ExoSkeleton.comps.CompBulletproofPlate.refillDescKey>
+  <!-- EN: replace ballistic plates of {0} ({1}x {2}) -->
+  <USAC_Apparel_ExoSkeleton.comps.CompBulletproofPlate.refillVerbKey>replace ballistic plates of {0} ({1}x {2})</USAC_Apparel_ExoSkeleton.comps.CompBulletproofPlate.refillVerbKey>
   
 </LanguageData>

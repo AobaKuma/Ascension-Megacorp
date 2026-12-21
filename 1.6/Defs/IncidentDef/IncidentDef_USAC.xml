@@ -33,9 +33,7 @@ Use the comms console to contact them.</letterText>
         <minThreatPoints>300</minThreatPoints>
         <requireColonistsPresent>true</requireColonistsPresent>
         <letterLabel>USAC mining raid</letterLabel>
-        <letterText>USAC has detected valuable deep resources on your map and is sending an assault mining rig to extract them, with a light mech escort on board.
-
-Left alone, the rig will fly off once the vein is exhausted. If you attack it or its escort, it will call for reinforcements, which arrive in two waves. Destroying the rig cancels any wave that has not yet landed, and the supply crates on board are yours.</letterText>
+        <letterText>USAC has detected valuable deep resources on your map and is sending an assault mining rig to extract them, with a light mech escort on board.\n\nLeft alone, the rig will fly off once the vein is exhausted. If you attack it or its escort, the defense system will call for reinforcements.\n\nDestroying the rig cancels any reinforcements that have not yet arrived, and the supply crates left behind are yours.</letterText>
         <letterDef>ThreatBig</letterDef>
         <modExtensions>
             <li Class="USAC.ModExtension_MiningRaid">

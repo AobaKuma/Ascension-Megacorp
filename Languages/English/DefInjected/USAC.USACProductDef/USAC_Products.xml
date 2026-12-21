@@ -17,27 +17,27 @@
   
   <!-- EN: Advanced auto rifle -->
   <USAC_Product_AssaultRifle.label>Advanced auto rifle</USAC_Product_AssaultRifle.label>
-  <!-- EN: An advanced automatic rifle. Standard issue for USAC infantry, it strikes what marketing calls the perfect "corporate balance" between accuracy, firepower and weight. -->
-  <USAC_Product_AssaultRifle.description>An advanced automatic rifle. Standard issue for USAC infantry, it strikes what marketing calls the perfect "corporate balance" between accuracy, firepower and weight.</USAC_Product_AssaultRifle.description>
+  <!-- EN: Standard issue for USAC marines and hired riflemen, it strikes the perfect "corporate balance" between accuracy, firepower and weight. -->
+  <USAC_Product_AssaultRifle.description>Standard issue for USAC marines and hired riflemen, it strikes the perfect "corporate balance" between accuracy, firepower and weight.</USAC_Product_AssaultRifle.description>
   <!-- EN: RIFLE // Infantry Light -->
   <USAC_Product_AssaultRifle.subLabel>RIFLE // Infantry Light</USAC_Product_AssaultRifle.subLabel>
   
-  <!-- EN: Disposable battery -->
-  <USAC_Product_Battery.label>Disposable battery</USAC_Product_Battery.label>
-  <!-- EN: A round single-use battery that can rapidly fully charge mechanized units. To prevent users from illegally modifying and reusing charging hardware, it is designed to short-circuit and self-destruct after discharge. -->
-  <USAC_Product_Battery.description>A round single-use battery that can rapidly fully charge mechanized units. To prevent users from illegally modifying and reusing charging hardware, it is designed to short-circuit and self-destruct after discharge.</USAC_Product_Battery.description>
+  <!-- EN: Disposable fast-charge battery -->
+  <USAC_Product_Battery.label>Disposable fast-charge battery</USAC_Product_Battery.label>
+  <!-- EN: A round single-use battery that can rapidly bring mechanoids to full charge. To keep users from modifying the charging unit for reuse and creating a safety hazard, it is designed to short-circuit and melt down once discharged. -->
+  <USAC_Product_Battery.description>A round single-use battery that can rapidly bring mechanoids to full charge. To keep users from modifying the charging unit for reuse and creating a safety hazard, it is designed to short-circuit and melt down once discharged.</USAC_Product_Battery.description>
   <!-- EN: ELECTRONICS // Power Module -->
   <USAC_Product_Battery.subLabel>ELECTRONICS // Power Module</USAC_Product_Battery.subLabel>
   
   <!-- EN: Credit bonds -->
   <USAC_Product_Bond.label>Credit bonds</USAC_Product_Bond.label>
-  <!-- EN: A special high-toughness fiber paper voucher issued by USAC dealers during trade with ground factions. Printed with special ink, it includes anti-counterfeit markings and registered ownership data. Remaining value from purchases and equipment sales can be converted into this fixed-purchasing-power certificate for future transactions. Because it is registered, only the listed owner can use it, which makes this remarkably durable piece of paper all but useless to any other faction on the rim. -->
-  <USAC_Product_Bond.description>A special high-toughness fiber paper voucher issued by USAC dealers during trade with ground factions. Printed with special ink, it includes anti-counterfeit markings and registered ownership data. Remaining value from purchases and equipment sales can be converted into this fixed-purchasing-power certificate for future transactions. Because it is registered, only the listed owner can use it, which makes this remarkably durable piece of paper all but useless to any other faction on the rim.</USAC_Product_Bond.description>
+  <!-- EN: A special high-toughness fiber paper voucher issued by USAC dealers during trade with ground factions. Printed with special ink, it includes anti-counterfeit markings and registered ownership data. Remaining value from purchases and equipment sales can be converted into this fixed-purchasing-power certificate for future transactions. -->
+  <USAC_Product_Bond.description>A special high-toughness fiber paper voucher issued by USAC dealers during trade with ground factions. Printed with special ink, it includes anti-counterfeit markings and registered ownership data. Remaining value from purchases and equipment sales can be converted into this fixed-purchasing-power certificate for future transactions.</USAC_Product_Bond.description>
   <!-- EN: DOCUMENTS // Credit Assets -->
   <USAC_Product_Bond.subLabel>DOCUMENTS // Credit Assets</USAC_Product_Bond.subLabel>
   
-  <!-- EN: Bushmaster III -->
-  <USAC_Product_Bushmaster.label>Bushmaster III</USAC_Product_Bushmaster.label>
+  <!-- EN: Bushmaster III chain gun -->
+  <USAC_Product_Bushmaster.label>Bushmaster III chain gun</USAC_Product_Bushmaster.label>
   <!-- EN: A large-caliber chain cannon. Core armament for USAC air platforms and heavy units, capable of penetrating even light ship armor. -->
   <USAC_Product_Bushmaster.description>A large-caliber chain cannon. Core armament for USAC air platforms and heavy units, capable of penetrating even light ship armor.</USAC_Product_Bushmaster.description>
   <!-- EN: CHAIN-CANNON // Chain Cannon -->
@@ -52,15 +52,15 @@
   
   <!-- EN: Cobra assault cannon -->
   <USAC_Product_Cobra.label>Cobra assault cannon</USAC_Product_Cobra.label>
-  <!-- EN: The Cobra autocannon. Commonly mounted on mech infantry or heavy exoskeletons, delivering devastating sustained area fire. -->
-  <USAC_Product_Cobra.description>The Cobra autocannon. Commonly mounted on mech infantry or heavy exoskeletons, delivering devastating sustained area fire.</USAC_Product_Cobra.description>
-  <!-- EN: AUTOCANNON // Suppression Cannon -->
-  <USAC_Product_Cobra.subLabel>AUTOCANNON // Suppression Cannon</USAC_Product_Cobra.subLabel>
+  <!-- EN: A large assault rifle mostly carried by mechs or heavy exoskeletons, delivering devastating sustained area fire. -->
+  <USAC_Product_Cobra.description>A large assault rifle mostly carried by mechs or heavy exoskeletons, delivering devastating sustained area fire.</USAC_Product_Cobra.description>
+  <!-- EN: AUTOCANNON // Assault Cannon -->
+  <USAC_Product_Cobra.subLabel>AUTOCANNON // Assault Cannon</USAC_Product_Cobra.subLabel>
   
   <!-- EN: Hardiman unit -->
   <USAC_Product_ExoSkeleton.label>Hardiman unit</USAC_Product_ExoSkeleton.label>
-  <!-- EN: An exoskeleton unit that can mount plasteel inserts for defense, though its protection falls off as the inserts wear down. This motor-driven powered frame allows personnel to lift and operate heavy weapon systems. -->
-  <USAC_Product_ExoSkeleton.description>An exoskeleton unit that can mount plasteel inserts for defense, though its protection falls off as the inserts wear down. This motor-driven powered frame allows personnel to lift and operate heavy weapon systems.</USAC_Product_ExoSkeleton.description>
+  <!-- EN: A medium powered exoskeleton that can mount plasteel plates for protection. This motor-driven powered frame allows personnel to lift and operate heavy weapon systems. -->
+  <USAC_Product_ExoSkeleton.description>A medium powered exoskeleton that can mount plasteel plates for protection. This motor-driven powered frame allows personnel to lift and operate heavy weapon systems.</USAC_Product_ExoSkeleton.description>
   <!-- EN: EXO-SKELETON // Powered Frame -->
   <USAC_Product_ExoSkeleton.subLabel>EXO-SKELETON // Powered Frame</USAC_Product_ExoSkeleton.subLabel>
   
@@ -92,8 +92,8 @@
   <!-- EN: DMR // Long-Range Precision -->
   <USAC_Product_Marksman.subLabel>DMR // Long-Range Precision</USAC_Product_Marksman.subLabel>
   
-  <!-- EN: Gladiator helmet -->
-  <USAC_Product_MeleeHelmet.label>Gladiator helmet</USAC_Product_MeleeHelmet.label>
+  <!-- EN: Close-combat helmet -->
+  <USAC_Product_MeleeHelmet.label>Close-combat helmet</USAC_Product_MeleeHelmet.label>
   <!-- EN: A tactical helmet for indoor operations equipped with ballistic goggles that protect the eyes from fragments and burns. Reflections off the visor can hamper aiming slightly, but at close quarters the eye protection is excellent. -->
   <USAC_Product_MeleeHelmet.description>A tactical helmet for indoor operations equipped with ballistic goggles that protect the eyes from fragments and burns. Reflections off the visor can hamper aiming slightly, but at close quarters the eye protection is excellent.</USAC_Product_MeleeHelmet.description>
   <!-- EN: HEADWEAR // Close-Quarters -->
@@ -101,8 +101,8 @@
   
   <!-- EN: Neuro-booster -->
   <USAC_Product_NeuroBooster.label>Neuro-booster</USAC_Product_NeuroBooster.label>
-  <!-- EN: A neural enhancement drug (Neuro Augment Serum). Embedded nanomachines improve neural activity and rational cognition, making it a common performance enhancer for USAC technical workers and military personnel. As nanomachines gradually deactivate over time, users may experience agitation and emotional instability, and in rare susceptible individuals, low nanomachine activity has been known to trigger unexplained anaphylactic shock. After first use, regular continued dosing is required to maintain nanomachine activity. -->
-  <USAC_Product_NeuroBooster.description>A neural enhancement drug (Neuro Augment Serum). Embedded nanomachines improve neural activity and rational cognition, making it a common performance enhancer for USAC technical workers and military personnel. As nanomachines gradually deactivate over time, users may experience agitation and emotional instability, and in rare susceptible individuals, low nanomachine activity has been known to trigger unexplained anaphylactic shock. After first use, regular continued dosing is required to maintain nanomachine activity.</USAC_Product_NeuroBooster.description>
+  <!-- EN: A neural enhancement drug that increases control bandwidth. The nanomachines it contains heighten neural activity and rational thought, making it a very common work aid among USAC technicians and military personnel. -->
+  <USAC_Product_NeuroBooster.description>A neural enhancement drug that increases control bandwidth. The nanomachines it contains heighten neural activity and rational thought, making it a very common work aid among USAC technicians and military personnel.</USAC_Product_NeuroBooster.description>
   <!-- EN: PHARMACEUTICAL // Neural Regulation -->
   <USAC_Product_NeuroBooster.subLabel>PHARMACEUTICAL // Neural Regulation</USAC_Product_NeuroBooster.subLabel>
   
@@ -141,8 +141,8 @@
   <!-- EN: RATIONS // Field Supply -->
   <USAC_Product_Ration.subLabel>RATIONS // Field Supply</USAC_Product_Ration.subLabel>
   
-  <!-- EN: Repair tool -->
-  <USAC_Product_RepairKit.label>Repair tool</USAC_Product_RepairKit.label>
+  <!-- EN: Nano repair tool -->
+  <USAC_Product_RepairKit.label>Nano repair tool</USAC_Product_RepairKit.label>
   <!-- EN: A square nano-storage container that releases nanomachines to automatically analyze target structures and repair damaged sections. To prevent unsafe user modifications, this tool is designed for single use. -->
   <USAC_Product_RepairKit.description>A square nano-storage container that releases nanomachines to automatically analyze target structures and repair damaged sections. To prevent unsafe user modifications, this tool is designed for single use.</USAC_Product_RepairKit.description>
   <!-- EN: CONSUMABLES // Nano Repair -->
@@ -155,17 +155,17 @@
   <!-- EN: INFANTRY // Tactical Mech -->
   <USAC_Product_Rocky.subLabel>INFANTRY // Tactical Mech</USAC_Product_Rocky.subLabel>
   
-  <!-- EN: M29 SABR -->
-  <USAC_Product_SABR.label>M29 SABR</USAC_Product_SABR.label>
-  <!-- EN: A modular integrated rifle system. It combines a high-precision rifle with a 20mm grenade launcher, enabling engagement of threats at multiple ranges and behind cover. -->
-  <USAC_Product_SABR.description>A modular integrated rifle system. It combines a high-precision rifle with a 20mm grenade launcher, enabling engagement of threats at multiple ranges and behind cover.</USAC_Product_SABR.description>
+  <!-- EN: Advanced battle rifle -->
+  <USAC_Product_SABR.label>Advanced battle rifle</USAC_Product_SABR.label>
+  <!-- EN: The M29 "SABR" modular integrated rifle system. It combines a high-precision rifle with a 25mm grenade launcher, able to deal with threats at any range and behind cover. -->
+  <USAC_Product_SABR.description>The M29 "SABR" modular integrated rifle system. It combines a high-precision rifle with a 25mm grenade launcher, able to deal with threats at any range and behind cover.</USAC_Product_SABR.description>
   <!-- EN: OICW // Composite System -->
   <USAC_Product_SABR.subLabel>OICW // Composite System</USAC_Product_SABR.subLabel>
   
   <!-- EN: Mechlink serum -->
   <USAC_Product_Subscription.label>Mechlink serum</USAC_Product_Subscription.label>
-  <!-- EN: A neural enhancement drug (Neuro Augment Serum). Its neural nanomachines form a direct brain interface and open psychic communication with the USAC orbital satellite network. It provides mech control and bandwidth VPN proxy services through a quarterly subscription model. Additional doses can extend service duration during active coverage, but if the user's brain activity ceases, mech-control services terminate immediately and all remaining subscription time is cleared. -->
-  <USAC_Product_Subscription.description>A neural enhancement drug (Neuro Augment Serum). Its neural nanomachines form a direct brain interface and open psychic communication with the USAC orbital satellite network. It provides mech control and bandwidth VPN proxy services through a quarterly subscription model. Additional doses can extend service duration during active coverage, but if the user's brain activity ceases, mech-control services terminate immediately and all remaining subscription time is cleared.</USAC_Product_Subscription.description>
+  <!-- EN: A neural enhancement drug that lets its user control mechanoids. Its neural nanomachines form an interface in the brain and use psychic communication to link with the USAC satellite network in orbit. It provides mech control and bandwidth VPN proxy services through a quarterly subscription. Additional doses can extend the service while it is active. -->
+  <USAC_Product_Subscription.description>A neural enhancement drug that lets its user control mechanoids. Its neural nanomachines form an interface in the brain and use psychic communication to link with the USAC satellite network in orbit. It provides mech control and bandwidth VPN proxy services through a quarterly subscription. Additional doses can extend the service while it is active.</USAC_Product_Subscription.description>
   <!-- EN: SYSTEM // Key Protocol -->
   <USAC_Product_Subscription.subLabel>SYSTEM // Key Protocol</USAC_Product_Subscription.subLabel>
   
@@ -176,8 +176,8 @@
   <!-- EN: RECOILLESS // Anti-Armor Assault -->
   <USAC_Product_Torchwood.subLabel>RECOILLESS // Anti-Armor Assault</USAC_Product_Torchwood.subLabel>
   
-  <!-- EN: Viper DMR -->
-  <USAC_Product_Viper.label>Viper DMR</USAC_Product_Viper.label>
+  <!-- EN: Viper anti-materiel rifle -->
+  <USAC_Product_Viper.label>Viper anti-materiel rifle</USAC_Product_Viper.label>
   <!-- EN: The Viper long-range anti-materiel weapon. It uses 35mm autocannon ammunition and is purpose-built for precise long-range destruction of enemy armor and electronic equipment. -->
   <USAC_Product_Viper.description>The Viper long-range anti-materiel weapon. It uses 35mm autocannon ammunition and is purpose-built for precise long-range destruction of enemy armor and electronic equipment.</USAC_Product_Viper.description>
   <!-- EN: AMR // Anti-Materiel Interdiction -->

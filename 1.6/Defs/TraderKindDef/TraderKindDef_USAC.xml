@@ -4,7 +4,7 @@
     <!-- USAC 轨道商船 -->
     <TraderKindDef>
         <defName>USAC_Trader_Orbital</defName>
-        <label>USAC orbital trader</label>
+        <label>military-industrial contractor</label>
         <commonality>1</commonality>
         <orbital>true</orbital>
         <faction>USAC_Faction</faction>

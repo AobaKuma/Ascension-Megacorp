@@ -4,7 +4,7 @@
         <defName>USAC_Military01</defName>
         <title>reformed bandit</title>
         <titleShort>bandit</titleShort>
-        <description>[PAWN_nameDef] made a poor bandit, and was eventually caught by a mercenary company. Serving out a labor sentence among them, [PAWN_pronoun] noticed how much better these people lived than [PAWN_pronoun] ever had - and chose to stay on once released.</description>
+        <description>[PAWN_nameDef] made a poor bandit, and was eventually caught by an armed group and sentenced to compulsory labor. Fortunately, the work hardly changed at all.</description>
         <slot>Adulthood</slot>
         <spawnCategories>
             <li>USAC_Fighter</li>
@@ -115,7 +115,7 @@
         <defName>USAC_Military06</defName>
         <title>frontier worker</title>
         <titleShort>worker</titleShort>
-        <description>The money and opportunity promised by frontier projects drew in crowds of out-of-work laborers like [PAWN_nameDef]. Like all the rest of them, [PAWN_pronoun] signed the liability waivers and shipped out to the rimworld.</description>
+        <description>The money and opportunity promised by the first frontier project drew in crowds of out-of-work laborers like [PAWN_nameDef]. Like all the rest of them, [PAWN_nameDef] signed the liability waivers and shipped out to the rimworld.</description>
         <slot>Adulthood</slot>
         <spawnCategories>
             <li>USAC_Fighter</li>
@@ -137,7 +137,7 @@
         <defName>USAC_Military07</defName>
         <title>megacorp coroner</title>
         <titleShort>coroner</titleShort>
-        <description>[PAWN_nameDef] worked for a megacorporation as a forensic assistant, processing the bodies posted as credit collateral. With no connections to protect [PAWN_objective], the daily workload pushed [PAWN_objective] to the edge of collapse - but it also sharpened [PAWN_possessive] medical skills to a fine edge.</description>
+        <description>[PAWN_nameDef] worked for a megacorporation as a forensic assistant, appraising on site what the bodies posted as credit collateral were worth. Unlike those with a special interest in such work, [PAWN_nameDef] was pushed to the edge of collapse by the daily workload - but it also sharpened [PAWN_possessive] medical skills to a fine edge.</description>
         <slot>Adulthood</slot>
         <spawnCategories>
             <li>USAC_Fighter</li>

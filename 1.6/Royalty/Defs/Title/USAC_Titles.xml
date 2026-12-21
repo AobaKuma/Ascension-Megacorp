@@ -52,7 +52,7 @@
   <RoyalTitleDef ParentName="BaseUSACTitle">
     <defName>USAC_Corporal</defName>
     <label>corporal</label>
-    <description>A frontline soldier assigned limited team-level responsibility in active operations.</description>
+    <description>The backbone of the frontline soldiery, carrying limited squad-level responsibility.</description>
     <seniority>70</seniority>
     <favorCost>18</favorCost>
     <permitPointsAwarded>1</permitPointsAwarded>

@@ -11,10 +11,10 @@
   <!-- EN: executives -->
   <USAC_Executive.labelPlural>executives</USAC_Executive.labelPlural>
   
-  <!-- EN: exo infantry -->
-  <USAC_Heavy.label>exo infantry</USAC_Heavy.label>
-  <!-- EN: exo infantries -->
-  <USAC_Heavy.labelPlural>exo infantry</USAC_Heavy.labelPlural>
+  <!-- EN: heavy infantry -->
+  <USAC_Heavy.label>heavy infantry</USAC_Heavy.label>
+  <!-- EN: heavy infantry -->
+  <USAC_Heavy.labelPlural>heavy infantry</USAC_Heavy.labelPlural>
   
   <!-- EN: heavy sniper -->
   <USAC_Heavy_Sniper.label>heavy sniper</USAC_Heavy_Sniper.label>

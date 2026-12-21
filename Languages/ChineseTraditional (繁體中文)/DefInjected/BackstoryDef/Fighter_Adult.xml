@@ -1,88 +1,88 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
   
-  <!-- EN: [PAWN_nameDef] failed as a bandit and was unfortunately captured by a merc group. While serving a labor sentence, [PAWN_nameDef] realized how much better the life of these people had and decided to stay after being released. -->
+  <!-- EN: [PAWN_nameDef] made a poor bandit, and was eventually caught by an armed group and sentenced to compulsory labor. Fortunately, the work hardly changed at all. -->
   <USAC_Military01.description>[PAWN_nameDef]作為盜匪十分失敗，不幸被武裝集團抓獲後被判處義務勞動，但好在工作內容幾乎沒有變化。</USAC_Military01.description>
-  <!-- EN: Reformed Bandit -->
+  <!-- EN: reformed bandit -->
   <USAC_Military01.title>從良盜匪</USAC_Military01.title>
-  <!-- EN: Bandit -->
+  <!-- EN: bandit -->
   <USAC_Military01.titleShort>盜匪</USAC_Military01.titleShort>
   
-  <!-- EN: [PAWN_nameDef] served as a medic in the Armed Forces and retired from military life prematurely after a serious injury. -->
+  <!-- EN: [PAWN_nameDef] served as a medic in the armed forces, and was invalided out of the service early after a serious injury. -->
   <USAC_Military02.description>[PAWN_nameDef]在武裝部隊中擔任軍醫，直到在一次嚴重傷害後提前從軍事生涯中退役。</USAC_Military02.description>
-  <!-- EN: Retired Medic -->
+  <!-- EN: retired medic -->
   <USAC_Military02.title>退休軍醫</USAC_Military02.title>
-  <!-- EN: Medic -->
+  <!-- EN: medic -->
   <USAC_Military02.titleShort>軍醫</USAC_Military02.titleShort>
   
-  <!-- EN: [PAWN_nameDef] was a security for guarding the bandits and raiders who were captured, Supervising them until they were free to go after serving their sentences. -->
+  <!-- EN: [PAWN_nameDef] guarded captured bandits and raiders, keeping watch over them until their sentences ran out and they walked free. -->
   <USAC_Military03.description>[PAWN_nameDef]是看守被捕的盜匪和搶匪的安全保衛員，監督[PAWN_pronoun]們直到[PAWN_pronoun]們服完刑期被釋放。</USAC_Military03.description>
-  <!-- EN: Correctional Officer -->
+  <!-- EN: correctional officer -->
   <USAC_Military03.title>懲教官員</USAC_Military03.title>
-  <!-- EN: Deputy -->
+  <!-- EN: deputy -->
   <USAC_Military03.titleShort>副官</USAC_Military03.titleShort>
   
-  <!-- EN: [PAWN_nameDef] was once a bodyguard for military contractor groups, but was laid off because Automatroids proved to be stronger in competitive combat capability. [PAWN_nameDef] eventually had to follow a frontier project to the rimworld to seek a living. -->
+  <!-- EN: [PAWN_nameDef] worked as a bodyguard for military contractors until automatroids proved they could do the job better, and [PAWN_pronoun] was laid off. In the end [PAWN_pronoun] signed onto a frontier project and came to the rimworld to make a living. -->
   <USAC_Military04.description>[PAWN_nameDef]曾是軍事承包商集團長期聘用的持槍保鏢，但由於機兵的普及而被解僱。[PAWN_nameDef]最終不得不跟隨邊疆計畫來到邊緣世界謀求生計。</USAC_Military04.description>
-  <!-- EN: Fired Bodyguard -->
+  <!-- EN: laid-off bodyguard -->
   <USAC_Military04.title>被解僱的保鏢</USAC_Military04.title>
-  <!-- EN: Bodyguard -->
+  <!-- EN: bodyguard -->
   <USAC_Military04.titleShort>保鏢</USAC_Military04.titleShort>
   
-  <!-- EN: [PAWN_nameDef] was a mercenary in armed groups. However, Automatroids have squeezed out the mercenaries' living space with both superior combat power and cost efficiency. [PAWN_nameDef] proved that [PAWN_pronoun]'s blood and sweat could be cheaper than an Automatroid's lubricant oil. -->
+  <!-- EN: [PAWN_nameDef] fought as a mercenary for hire, but automatroids squeezed the mercenary trade out of existence - better in a fight, and cheaper by the hour. [PAWN_nameDef] proved that [PAWN_possessive] blood and sweat could still undercut an automatroid's lubricant. -->
   <USAC_Military05.description>[PAWN_nameDef]是武裝集團中的傭兵。然而機兵以優越的戰鬥力和成本效益擠壓了傭兵的生存空間。但[PAWN_nameDef]證明了[PAWN_pronoun]的血汗可以比機兵的潤滑油還便宜。</USAC_Military05.description>
-  <!-- EN: Struggling Mercenary -->
+  <!-- EN: struggling mercenary -->
   <USAC_Military05.title>掙扎的傭兵</USAC_Military05.title>
-  <!-- EN: Mercenary -->
+  <!-- EN: mercenary -->
   <USAC_Military05.titleShort>傭兵</USAC_Military05.titleShort>
   
-  <!-- EN: The profits and opportunities brought by frontier projects attracted many unemployed laborers like [PAWN_nameDef]. Like many others following the frontier project, [PAWN_nameDef] signed liability waivers to come to the rimworld. -->
+  <!-- EN: The money and opportunity promised by the first frontier project drew in crowds of out-of-work laborers like [PAWN_nameDef]. Like all the rest of them, [PAWN_nameDef] signed the liability waivers and shipped out to the rimworld. -->
   <USAC_Military06.description>第一次邊疆計畫帶來的利潤和機會吸引了許多像[PAWN_nameDef]這樣的失業勞動者。像許多其他跟隨邊疆計畫的參與者一樣，[PAWN_nameDef]簽署了責任豁免書來到邊緣世界。</USAC_Military06.description>
-  <!-- EN: Frontier Worker -->
+  <!-- EN: frontier worker -->
   <USAC_Military06.title>邊疆工人</USAC_Military06.title>
-  <!-- EN: Worker -->
+  <!-- EN: worker -->
   <USAC_Military06.titleShort>工人</USAC_Military06.titleShort>
   
-  <!-- EN: [PAWN_nameDef] worked for a megacorporation as a forensic assistant accepting credit collateral. Unlike those with special interests, [PAWN_nameDef] was pushed to the brink of collapse by daily work pressure, but also honed advanced medical skills in the process. -->
+  <!-- EN: [PAWN_nameDef] worked for a megacorporation as a forensic assistant, appraising on site what the bodies posted as credit collateral were worth. Unlike those with a special interest in such work, [PAWN_nameDef] was pushed to the edge of collapse by the daily workload - but it also sharpened [PAWN_possessive] medical skills to a fine edge. -->
   <USAC_Military07.description>[PAWN_nameDef]曾在一家巨型企業擔任法醫助理，在現場為信用抵押品評估收購價值。與那些有特殊利益的人不同，[PAWN_nameDef]被日常工作壓力推到了崩潰的邊緣，但在這個過程中也磨練了先進的醫療技能。</USAC_Military07.description>
-  <!-- EN: Megacorp Coroner -->
+  <!-- EN: megacorp coroner -->
   <USAC_Military07.title>巨型企業驗屍官</USAC_Military07.title>
-  <!-- EN: Coroner -->
+  <!-- EN: coroner -->
   <USAC_Military07.titleShort>驗屍官</USAC_Military07.titleShort>
   
-  <!-- EN: As technology and Automatroids continued to iterate, [PAWN_nameDef] was eventually laid off from maintaining Automatroids. However, in an era where Automatroids run rampant, the laid-off [PAWN_nameDef] remains an important talent for mercenaries, pirates, and private armed groups. -->
+  <!-- EN: As automatroid designs kept iterating, [PAWN_nameDef] was finally laid off from maintaining them. In an age overrun by automatroids, though, a technician who knows their insides is exactly what mercenaries, pirates and private armies are looking for. -->
   <USAC_Military08.description>隨著技術和機兵的不斷迭代，[PAWN_nameDef]最終被解僱而流離失所。然而在機兵猖獗的時代，被解僱的[PAWN_nameDef]仍然是傭兵、海盜和私人武裝集團的重要人才。</USAC_Military08.description>
-  <!-- EN: Automatroid Maintenance Tech -->
+  <!-- EN: automatroid maintenance tech -->
   <USAC_Military08.title>機兵維護技術員</USAC_Military08.title>
-  <!-- EN: Mech Tech -->
+  <!-- EN: mech tech -->
   <USAC_Military08.titleShort>機兵技術員</USAC_Military08.titleShort>
   
-  <!-- EN: [PAWN_nameDef] came to the rimworld with a frontier project, doing whatever [PAWN_pronoun] wanted. Because [PAWN_pronoun] offended many people and violated most contract terms, [PAWN_pronoun] is now being hunted. But this kind of life is exactly what [PAWN_pronoun] pursues. -->
+  <!-- EN: [PAWN_nameDef] arrived on the rimworld with a frontier project and proceeded to do exactly as [PAWN_pronoun] pleased. Having offended a great many people and broken most of the contract, [PAWN_pronoun] is now hunted - which is very much the life [PAWN_pronoun] was after. -->
   <USAC_Military09.description>[PAWN_nameDef]跟隨邊疆計畫來到邊緣世界，做[PAWN_pronoun]想做的任何事。因為[PAWN_pronoun]冒犯了許多人並違反了大多數合同條款，[PAWN_pronoun]現在被追捕。但這種生活正是[PAWN_pronoun]所追求的。</USAC_Military09.description>
-  <!-- EN: Lawless Rogue -->
+  <!-- EN: lawless rogue -->
   <USAC_Military09.title>無法無天的無賴</USAC_Military09.title>
-  <!-- EN: Rogue -->
+  <!-- EN: rogue -->
   <USAC_Military09.titleShort>無賴</USAC_Military09.titleShort>
   
-  <!-- EN: [PAWN_nameDef] was once a high-ranking officer in the military, but became a political scapegoat in the factional struggles within the military and military-industrial complex. Although [PAWN_nameDef] kept [PAWN_pronoun]'s life through military connections, [PAWN_pronoun] had to follow a frontier project to the rimworld. -->
+  <!-- EN: [PAWN_nameDef] once held high rank, until the infighting between the military and the arms industry needed a scapegoat. Old connections were enough to keep [PAWN_objective] alive, but not enough to keep [PAWN_objective] home - [PAWN_pronoun] left with a frontier project bound for the rimworld. -->
   <USAC_Military10.description>[PAWN_nameDef]曾是軍隊中的高級軍官，但在軍隊和軍工複合體內部的派系鬥爭中成為了政治替罪羊。雖然[PAWN_nameDef]通過軍事關係保住了[PAWN_pronoun]的生命，但[PAWN_pronoun]不得不跟隨邊疆計畫到邊緣世界。</USAC_Military10.description>
-  <!-- EN: Retired General -->
+  <!-- EN: retired general -->
   <USAC_Military10.title>退休將軍</USAC_Military10.title>
-  <!-- EN: General -->
+  <!-- EN: general -->
   <USAC_Military10.titleShort>將軍</USAC_Military10.titleShort>
   
-  <!-- EN: [PAWN_nameDef] dedicated [PAWN_pronoun]'s youth to [PAWN_pronoun]'s country. However, the brutality of the battlefield left [PAWN_nameDef] with post-traumatic stress disorder. After the war, [PAWN_pronoun] received no proper treatment, and the difficulties of daily life forced [PAWN_pronoun] to come to the rimworld to seek a living. -->
+  <!-- EN: [PAWN_nameDef] gave [PAWN_possessive] youth to [PAWN_possessive] country, and the battlefield gave back post-traumatic stress. No proper treatment ever came after the war, and the grind of ordinary life eventually drove [PAWN_objective] out to the rimworld to make a living. -->
   <USAC_Military11.description>[PAWN_nameDef]將[PAWN_pronoun]的青春獻給了[PAWN_pronoun]的國家。然而，戰場的殘酷給[PAWN_nameDef]留下了創傷後應激障礙。戰爭結束後，[PAWN_pronoun]沒有得到適當的治療，日常生活的困難迫使[PAWN_pronoun]參與邊疆計畫謀求生計。</USAC_Military11.description>
-  <!-- EN: Traumatized Veteran -->
+  <!-- EN: traumatized veteran -->
   <USAC_Military11.title>創傷退伍軍人</USAC_Military11.title>
-  <!-- EN: Veteran -->
+  <!-- EN: veteran -->
   <USAC_Military11.titleShort>退伍軍人</USAC_Military11.titleShort>
   
-  <!-- EN: [PAWN_nameDef] once hired and sheltered technicians to help Automatroids learn the knowledge of self-maintenance. [PAWN_pronoun] also frequently taught Automatroids life philosophy. [PAWN_pronoun]'s powerful Automatroid armed group is viewed as an eyesore by many, but none can shake [PAWN_pronoun]'s position. -->
+  <!-- EN: [PAWN_nameDef] hired and sheltered technicians to teach automatroids how to maintain themselves, and spent just as much time teaching them a philosophy of life. Plenty of people resent the automatroid outfit [PAWN_pronoun] built, but nobody has managed to shift [PAWN_objective] yet. -->
   <USAC_Military12.description>[PAWN_nameDef]曾聘用並庇護技術人員幫助機兵學習自我維護知識。[PAWN_pronoun]還經常教機兵生活哲學。[PAWN_pronoun]強大的機兵武裝集團被許多人視為眼中釘，但沒有人能撼動[PAWN_pronoun]的地位。</USAC_Military12.description>
-  <!-- EN: Automatroid Godfather -->
+  <!-- EN: automatroid godfather -->
   <USAC_Military12.title>機兵教父</USAC_Military12.title>
-  <!-- EN: Godfather -->
+  <!-- EN: godfather -->
   <USAC_Military12.titleShort>教父</USAC_Military12.titleShort>
   
 </LanguageData>

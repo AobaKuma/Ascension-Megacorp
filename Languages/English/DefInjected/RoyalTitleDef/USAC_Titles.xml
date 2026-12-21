@@ -14,7 +14,7 @@
   <USAC_Private.description>The first true soldier rank, formally enlisted for frontline and field operations.</USAC_Private.description>
 
   <USAC_Corporal.label>corporal</USAC_Corporal.label>
-  <USAC_Corporal.description>A frontline soldier assigned limited team-level responsibility in active operations.</USAC_Corporal.description>
+  <USAC_Corporal.description>The backbone of the frontline soldiery, carrying limited squad-level responsibility.</USAC_Corporal.description>
 
   <USAC_Sergeant.label>ceremonial sergeant</USAC_Sergeant.label>
   <USAC_Sergeant.description>A nominal final rank, awarded for loyalty and appearances. It carries no additional command authority.</USAC_Sergeant.description>

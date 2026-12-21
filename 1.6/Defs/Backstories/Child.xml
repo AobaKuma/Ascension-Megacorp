@@ -22,7 +22,7 @@
         <titleFemale>officer cadet</titleFemale>
         <titleShort>cadet</titleShort>
         <titleShortFemale>cadet</titleShortFemale>
-        <description>[PAWN_nameDef] performed well enough at the colonial military academy to be trained as an officer cadet while still a child, and made warrant officer on reaching adulthood.</description>
+        <description>[PAWN_nameDef] was trained as an officer cadet while still a child. Unable to repay the military academy's student loans, [PAWN_nameDef] was assigned to a frontier project.</description>
         <slot>Childhood</slot>
         <spawnCategories>
             <li>USAC_Officer</li>
@@ -55,7 +55,7 @@
         <title>son of martyrs</title>
         <titleFemale>daughter of martyrs</titleFemale>
         <titleShort>martyrs' child</titleShort>
-        <description>Both of [PAWN_nameDef]'s parents were declared missing in action on deployment while [PAWN_pronoun] was very young. Under the colonial fleet's military martyrdom clause, [PAWN_pronoun] received a scholarship that carried [PAWN_objective] through the officer academy course.</description>
+        <description>[PAWN_nameDef]'s parents went missing on a mission while [PAWN_pronoun] was very young. With no way to prove their deaths, [PAWN_pronoun] was left to pay off the rental fees on their military equipment.</description>
         <slot>Childhood</slot>
         <spawnCategories>
             <li>USAC_Officer</li>
@@ -73,8 +73,8 @@
     <BackstoryDef>
         <defName>USAC_MilitaryChild01</defName>
         <title>camp bastard</title>
-        <titleShort>bastard</titleShort>
-        <description>[PAWN_nameDef] was born out of wedlock in a colonial fleet camp on the planet's surface, and [PAWN_possessive] biological father was never named. The soldiers stationed there raised [PAWN_objective] as one of their own, which gave [PAWN_objective] something close to a whole childhood.</description>
+        <titleShort>camp child</titleShort>
+        <description>Nobody knows who [PAWN_nameDef]'s biological father was. The soldiers at the garrison treated [PAWN_objective] as one of their own children, which gave [PAWN_objective] something close to a whole childhood.</description>
         <slot>Childhood</slot>
         <spawnCategories>
             <li>USAC_Officer</li>
@@ -89,7 +89,7 @@
         <defName>USAC_CivilianChild05</defName>
         <title>debt inheritor</title>
         <titleShort>debt child</titleShort>
-        <description>[PAWN_nameDef]'s family could not repay their loans, and were shipped out to the rimworld along with [PAWN_possessive] parents. The rimworld killed them both without ceremony, and [PAWN_nameDef] somehow inherited the family debt along with everything else.</description>
+        <description>[PAWN_nameDef]'s family could not repay their loans and were shipped out to the rimworld to work. The rimworld killed [PAWN_nameDef]'s parents without ceremony, and [PAWN_nameDef] found [PAWN_objective]self the heir to a family debt that could hardly ever be paid off.</description>
         <slot>Childhood</slot>
         <spawnCategories>
             <li>USAC_Common</li>
@@ -167,7 +167,7 @@
         <defName>USAC_MilitaryChild05</defName>
         <title>child of war</title>
         <titleShort>war child</titleShort>
-        <description>[PAWN_nameDef] was born in a conflict zone in the middle of a nationalist surge. The talent for combat [PAWN_pronoun] showed there made the outcome obvious, and [PAWN_pronoun] ended up a mercenary. [PAWN_pronoun] rarely thinks about much beyond the fight in front of [PAWN_objective].</description>
+        <description>[PAWN_nameDef] was born in a conflict zone in the middle of a nationalist surge. An outstanding talent for fighting made [PAWN_objective] a mercenary, and one who lived to see the end of the war in one piece. The battlefield was cruel enough that [PAWN_pronoun] rarely thinks about anything beyond combat.</description>
         <slot>Childhood</slot>
         <spawnCategories>
             <li>USAC_Fighter</li>
@@ -204,7 +204,7 @@
         <defName>USAC_OfficerChild06</defName>
         <title>automatroid enthusiast</title>
         <titleShort>tech enthusiast</titleShort>
-        <description>[PAWN_nameDef] thought automatroids were the coolest thing in existence, and studied everything about them that could be scraped together under difficult circumstances. That work eventually earned [PAWN_objective] an invitation from the academic faction.</description>
+        <description>[PAWN_nameDef] thought automatroids were the coolest thing in existence, and studied everything about them that could be scraped together under difficult circumstances. That work eventually earned [PAWN_objective] an internship offer from the academic faction.</description>
         <slot>Childhood</slot>
         <spawnCategories>
             <li>USAC_Officer</li>

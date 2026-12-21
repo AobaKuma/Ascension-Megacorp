@@ -188,7 +188,7 @@
                         <nodes>
                             <li Class="QuestNode_Letter">
                                 <label TKey="USAC_LetterLabelEscaped">Operation compromised: [resolvedQuestName]</label>
-                                <text TKey="USAC_LetterTextEscaped">Hostiles have escaped from the target site. The operation has been compromised. [siteFaction_name] will learn of your attack.</text>
+                                <text TKey="USAC_LetterTextEscaped">At least one hostile witness has escaped from the target site. The operation has failed. [siteFaction_name] will learn of your attack.</text>
                             </li>
                             <li Class="QuestNode_End">
                                 <outcome>Fail</outcome>

@@ -3,9 +3,9 @@
   
   <!-- EN: analgesic effect -->
   <USAC_PainReliefIngestion.label>镇痛作用</USAC_PainReliefIngestion.label>
-  <!-- EN: A sustained analgesic effect from ingested b-ration. -->
-  <USAC_PainReliefIngestion.description>由近期摄取B口粮所触发的缓释镇痛阶段。在身体维持行动能力的同时，痛觉会於数小时内降低。</USAC_PainReliefIngestion.description>
-  <!-- EN: analgesic effect from ingested meal -->
+  <!-- EN: A slow-release analgesic phase triggered by a recently eaten B-ration. Pain is dulled for several hours while the body stays fully able to act. -->
+  <USAC_PainReliefIngestion.description>由近期食用B口粮所触发的缓释镇痛阶段。在身体保持行动能力的同时，痛觉会在数小时内降低。</USAC_PainReliefIngestion.description>
+  <!-- EN: an analgesic effect from a B-ration -->
   <USAC_PainReliefIngestion.labelNoun>一项来自B口粮的镇痛作用</USAC_PainReliefIngestion.labelNoun>
   
 </LanguageData>

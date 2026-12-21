@@ -4,8 +4,8 @@
   <!-- EN: 35mm APDS round -->
   <USAC_Bullet_35mmAPDS.label>35mm APDS round</USAC_Bullet_35mmAPDS.label>
   
-  <!-- EN: 35mm chain round -->
-  <USAC_Bullet_BushmasterRound.label>35mm chain round</USAC_Bullet_BushmasterRound.label>
+  <!-- EN: 35mm chain gun round -->
+  <USAC_Bullet_BushmasterRound.label>35mm chain gun round</USAC_Bullet_BushmasterRound.label>
   
   <!-- EN: heavy autocannon round -->
   <USAC_Bullet_HeavyAutoCannon.label>heavy autocannon round</USAC_Bullet_HeavyAutoCannon.label>
@@ -33,8 +33,8 @@
   
   <!-- EN: Torchwood recoilless rifle -->
   <USAC_Gun_TorchwoodRR.label>Torchwood recoilless rifle</USAC_Gun_TorchwoodRR.label>
-  <!-- EN: The M40A3 "Torchwood", a heavy recoilless rifle with an automatic loading system. Recoilless operation keeps it light for its caliber, and its explosive fragmentation shell makes it a superb anti-fortification weapon - devastating against massed infantry and structures alike. -->
-  <USAC_Gun_TorchwoodRR.description>The M40A3 "Torchwood", a heavy recoilless rifle with an automatic loading system. Recoilless operation keeps it light for its caliber, and its explosive fragmentation shell makes it a superb anti-fortification weapon - devastating against massed infantry and structures alike.</USAC_Gun_TorchwoodRR.description>
+  <!-- EN: The M40A3 "Torchwood", a recoilless weapon system with an automatic loader. Recoilless operation keeps it light, which makes it a highly effective weapon against fortifications and infantry. Its explosive fragmentation shells devastate infantry and destroy structures. -->
+  <USAC_Gun_TorchwoodRR.description>The M40A3 "Torchwood", a recoilless weapon system with an automatic loader. Recoilless operation keeps it light, which makes it a highly effective weapon against fortifications and infantry. Its explosive fragmentation shells devastate infantry and destroy structures.</USAC_Gun_TorchwoodRR.description>
   <!-- EN: stock -->
   <USAC_Gun_TorchwoodRR.tools.stock.label>stock</USAC_Gun_TorchwoodRR.tools.stock.label>
   <!-- EN: barrel -->

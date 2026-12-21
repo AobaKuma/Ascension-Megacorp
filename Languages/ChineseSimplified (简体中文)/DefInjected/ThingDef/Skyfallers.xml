@@ -4,7 +4,7 @@
   <!-- EN: crate (incoming) -->
   <USAC_CrateIncoming.label>箱子(下落中)</USAC_CrateIncoming.label>
   
-  <!-- EN: USAC orbital drill shell -->
+  <!-- EN: orbital drill shell (incoming) -->
   <USAC_DrillShellProjectile.label>轨道钻地弹(下落中)</USAC_DrillShellProjectile.label>
   
   <!-- EN: orbital gripper (incoming) -->
@@ -12,8 +12,8 @@
   
   <!-- EN: mech (incoming) -->
   <USAC_MechIncoming.label>机兵(下落中)</USAC_MechIncoming.label>
-  
-  <!-- EN: orbital transport (incoming) -->
+
+  <!-- EN: orbital transport clamp (incoming) -->
   <USAC_TransportIncoming.label>轨道运输夹(下落中)</USAC_TransportIncoming.label>
   
 </LanguageData>

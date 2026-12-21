@@ -3,8 +3,8 @@
   
   <!-- EN: mechlink serum -->
   <USAC_TempMechlink.label>mechlink serum</USAC_TempMechlink.label>
-  <!-- EN: A neuro-augment serum that forms a temporary neural interface, linking the user to the USAC satellite network for mech control on a subscription basis. It functions only while brain activity continues. -->
-  <USAC_TempMechlink.description>A neuro-augment serum that forms a temporary neural interface, linking the user to the USAC satellite network for mech control on a subscription basis. It functions only while brain activity continues.</USAC_TempMechlink.description>
+  <!-- EN: A neuro-augment serum. The neural nanomachines it contains form an interface in the brain and establish a psychic link with the USAC satellite network in orbit, providing mech control and bandwidth VPN proxy services on a quarterly subscription. Further doses taken during the service period extend it. Note that if the user's brain activity stops, the service ends at once and any remaining subscription time is lost. -->
+  <USAC_TempMechlink.description>A neuro-augment serum. The neural nanomachines it contains form an interface in the brain and establish a psychic link with the USAC satellite network in orbit, providing mech control and bandwidth VPN proxy services on a quarterly subscription. Further doses taken during the service period extend it. Note that if the user's brain activity stops, the service ends at once and any remaining subscription time is lost.</USAC_TempMechlink.description>
   <!-- EN: Inject {0_label} to become a mechanitor -->
   <USAC_TempMechlink.comps.CompUsableImplant.useLabel>Inject {0_label} to become a mechanitor</USAC_TempMechlink.comps.CompUsableImplant.useLabel>
   

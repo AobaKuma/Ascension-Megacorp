@@ -10,8 +10,8 @@
   
   <!-- EN: neural enhancement -->
   <USAC_NeuroBoosterHigh.label>neural enhancement</USAC_NeuroBoosterHigh.label>
-  <!-- EN: Nanomachines are enhancing the neural pathways, raising bandwidth and awareness at the cost of constant pain. -->
-  <USAC_NeuroBoosterHigh.description>Nanomachines are enhancing the neural pathways, raising bandwidth and awareness at the cost of constant pain.</USAC_NeuroBoosterHigh.description>
+  <!-- EN: Nanomachines are enhancing the neural pathways, raising bandwidth and awareness at the cost of pain. -->
+  <USAC_NeuroBoosterHigh.description>Nanomachines are enhancing the neural pathways, raising bandwidth and awareness at the cost of pain.</USAC_NeuroBoosterHigh.description>
   <!-- EN: layer 1 -->
   <USAC_NeuroBoosterHigh.stages.layer_1.label>layer 1</USAC_NeuroBoosterHigh.stages.layer_1.label>
   <!-- EN: layer 2 -->

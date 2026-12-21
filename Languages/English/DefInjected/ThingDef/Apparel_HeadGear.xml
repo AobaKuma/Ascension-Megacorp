@@ -1,24 +1,24 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
   
-  <!-- EN: Assault helmet -->
-  <USAC_Apparel_AssaultHelmet.label>assault helmet</USAC_Apparel_AssaultHelmet.label>
+  <!-- EN: advanced assault helmet -->
+  <USAC_Apparel_AssaultHelmet.label>advanced assault helmet</USAC_Apparel_AssaultHelmet.label>
   <!-- EN: A lightweight tactical helmet built around a composite plasteel shell. Beyond its integrated ear protection, it takes a range of optional attachments. -->
   <USAC_Apparel_AssaultHelmet.description>A lightweight tactical helmet built around a composite plasteel shell. Beyond its integrated ear protection, it takes a range of optional attachments.</USAC_Apparel_AssaultHelmet.description>
   
-  <!-- EN: Heavy helmet -->
-  <USAC_Apparel_HeavyHelmet.label>heavy helmet</USAC_Apparel_HeavyHelmet.label>
-  <!-- EN: A full-coverage composite plasteel helmet with reinforced frontal fragment protection. Machine gunners and heavy infantry wear it wherever the fighting on the contact line is heaviest. -->
-  <USAC_Apparel_HeavyHelmet.description>A full-coverage composite plasteel helmet with reinforced frontal fragment protection. Machine gunners and heavy infantry wear it wherever the fighting on the contact line is heaviest.</USAC_Apparel_HeavyHelmet.description>
+  <!-- EN: advanced ballistic helmet -->
+  <USAC_Apparel_HeavyHelmet.label>advanced ballistic helmet</USAC_Apparel_HeavyHelmet.label>
+  <!-- EN: A composite plasteel helmet with reinforced frontal fragment protection. It is widely worn by support infantry who fight in plain view on the contact line, such as machine gunners and heavy infantry. -->
+  <USAC_Apparel_HeavyHelmet.description>A composite plasteel helmet with reinforced frontal fragment protection. It is widely worn by support infantry who fight in plain view on the contact line, such as machine gunners and heavy infantry.</USAC_Apparel_HeavyHelmet.description>
   
-  <!-- EN: Gladiator helmet -->
-  <USAC_Apparel_MeleeHelmet.label>gladiator helmet</USAC_Apparel_MeleeHelmet.label>
+  <!-- EN: advanced close-combat helmet -->
+  <USAC_Apparel_MeleeHelmet.label>advanced close-combat helmet</USAC_Apparel_MeleeHelmet.label>
   <!-- EN: A tactical helmet meant for fighting indoors. Its ballistic eyepieces shield the eyes from fragments and burns, though at some angles their reflections make aiming harder. -->
   <USAC_Apparel_MeleeHelmet.description>A tactical helmet meant for fighting indoors. Its ballistic eyepieces shield the eyes from fragments and burns, though at some angles their reflections make aiming harder.</USAC_Apparel_MeleeHelmet.description>
   
-  <!-- EN: Night vision helmet -->
-  <USAC_Apparel_NightVisionHelmet.label>night vision helmet</USAC_Apparel_NightVisionHelmet.label>
-  <!-- EN: A lightweight tactical helmet fitted with night vision goggles, which sharply improves shooting in the dark. Its forward center of gravity does slow the wearer's reactions at close range. -->
-  <USAC_Apparel_NightVisionHelmet.description>A lightweight tactical helmet fitted with night vision goggles, which sharply improves shooting in the dark. Its forward center of gravity does slow the wearer's reactions at close range.</USAC_Apparel_NightVisionHelmet.description>
+  <!-- EN: advanced night vision helmet -->
+  <USAC_Apparel_NightVisionHelmet.label>advanced night vision helmet</USAC_Apparel_NightVisionHelmet.label>
+  <!-- EN: A lightweight tactical helmet fitted with a modular night vision device, which improves shooting ability and accuracy. Its forward center of gravity, however, slows the wearer's reactions in close combat. -->
+  <USAC_Apparel_NightVisionHelmet.description>A lightweight tactical helmet fitted with a modular night vision device, which improves shooting ability and accuracy. Its forward center of gravity, however, slows the wearer's reactions in close combat.</USAC_Apparel_NightVisionHelmet.description>
   
 </LanguageData>

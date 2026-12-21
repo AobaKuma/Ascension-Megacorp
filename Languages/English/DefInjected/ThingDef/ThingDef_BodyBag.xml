@@ -1,9 +1,9 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
   
-  <!-- EN: bodybag -->
+  <!-- EN: body bag -->
   <USAC_CorpseBag.label>body bag</USAC_CorpseBag.label>
-  <!-- EN: A fabric bag for sealing and transporting wetware material. It keeps large numbers of bodies stored hygienically and stacked tight through cold-chain transport. It also serves as a substitute for currency when dealing with armed companies engaged in peaceful development and scientific research. -->
-  <USAC_CorpseBag.description>A fabric bag for sealing and transporting wetware material. It keeps large numbers of bodies stored hygienically and stacked tight through cold-chain transport. It also serves as a substitute for currency when dealing with armed companies engaged in peaceful development and scientific research.</USAC_CorpseBag.description>
+  <!-- EN: A fabric bag for sealing and transporting corpses, used to store large numbers of bodies hygienically and to stack them tightly in cold-chain transport. It can be used as a substitute for currency when trading with armed groups, who put it to peaceful development and scientific research. -->
+  <USAC_CorpseBag.description>A fabric bag for sealing and transporting corpses, used to store large numbers of bodies hygienically and to stack them tightly in cold-chain transport. It can be used as a substitute for currency when trading with armed groups, who put it to peaceful development and scientific research.</USAC_CorpseBag.description>
   
 </LanguageData>

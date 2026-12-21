@@ -1,24 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
   
-  <!-- EN: Assault helmet -->
+  <!-- EN: advanced assault helmet -->
   <USAC_Apparel_AssaultHelmet.label>先进突击头盔</USAC_Apparel_AssaultHelmet.label>
-  <!-- EN: A lightweight tactical helmet made with a composite plasteel shell, which can be fitted with different additional components in addition to earmuffs as needed. -->
-  <USAC_Apparel_AssaultHelmet.description>使用复合塑钢外壳制成的轻量化战术头盔，除了耳罩外还能够根据需求加装不同的附加组件。</USAC_Apparel_AssaultHelmet.description>
+  <!-- EN: A lightweight tactical helmet built around a composite plasteel shell. Beyond its integrated ear protection, it takes a range of optional attachments. -->
+  <USAC_Apparel_AssaultHelmet.description>以复合玻璃钢外壳制成的轻量化战术头盔，除耳罩外还能根据需求加装不同的附加组件。</USAC_Apparel_AssaultHelmet.description>
   
-  <!-- EN: Heavy helmet -->
+  <!-- EN: advanced ballistic helmet -->
   <USAC_Apparel_HeavyHelmet.label>先进防弹头盔</USAC_Apparel_HeavyHelmet.label>
-  <!-- EN: Composite plasteel protective helmets with enhanced frontal shrapnel protection are widely used by machine gunners and heavy infantry support infantry units engaged in high-profile combat on the battlefield contact line. -->
-  <USAC_Apparel_HeavyHelmet.description>强化正面破片防护能力的复合塑钢防护头盔，被广泛用於机枪手以及重装步兵等在战场接触线上高调战斗的支援步兵单位。</USAC_Apparel_HeavyHelmet.description>
+  <!-- EN: A composite plasteel helmet with reinforced frontal fragment protection. It is widely worn by support infantry who fight in plain view on the contact line, such as machine gunners and heavy infantry. -->
+  <USAC_Apparel_HeavyHelmet.description>强化正面破片防护能力的复合玻璃钢防护头盔，被广泛用于机枪手、重装步兵等在战场接触线上正面作战的支援步兵单位。</USAC_Apparel_HeavyHelmet.description>
   
-  <!-- EN: Gladiator helmet -->
+  <!-- EN: advanced close-combat helmet -->
   <USAC_Apparel_MeleeHelmet.label>先进格斗头盔</USAC_Apparel_MeleeHelmet.label>
-  <!-- EN: A tactical helmet for use in indoor environments features bulletproof eyepieces that protect the eyes from shrapnel and burns, but its reflectivity at certain angles can hinder aiming during firing. -->
-  <USAC_Apparel_MeleeHelmet.description>一种用於在室内环境中作战用的战术头盔，具有能够保护眼睛免受破片与灼伤伤害的防弹目镜，但由於在特定角度反光的原因而在长距离瞄准时会有瞄准阻碍。</USAC_Apparel_MeleeHelmet.description>
+  <!-- EN: A tactical helmet meant for fighting indoors. Its ballistic eyepieces shield the eyes from fragments and burns, though at some angles their reflections make aiming harder. -->
+  <USAC_Apparel_MeleeHelmet.description>一种用于室内作战的战术头盔，配有能够保护眼睛免受破片与灼伤伤害的防弹目镜，但特定角度的反光会妨碍远距离瞄准。</USAC_Apparel_MeleeHelmet.description>
   
-  <!-- EN: Night vision helmet -->
+  <!-- EN: advanced night vision helmet -->
   <USAC_Apparel_NightVisionHelmet.label>先进夜视头盔</USAC_Apparel_NightVisionHelmet.label>
-  <!-- EN: A lightweight tactical helmet with added night vision goggles can improve shooting ability and accuracy. However, the forward center of gravity reduces reaction time in close-range combat. -->
-  <USAC_Apparel_NightVisionHelmet.description>加挂模块化夜视装置的轻型战术头盔，能够提升射击能力与精确度。然而较为靠前的重心会使得在近距离的格斗反应能力下降。</USAC_Apparel_NightVisionHelmet.description>
+  <!-- EN: A lightweight tactical helmet fitted with a modular night vision device, which improves shooting ability and accuracy. Its forward center of gravity, however, slows the wearer's reactions in close combat. -->
+  <USAC_Apparel_NightVisionHelmet.description>加挂模块化夜视装置的轻型战术头盔，能够提升射击能力与精确度。然而较为靠前的重心会降低近距离格斗时的反应能力。</USAC_Apparel_NightVisionHelmet.description>
   
 </LanguageData>

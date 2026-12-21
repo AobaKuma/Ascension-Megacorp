@@ -3,7 +3,7 @@
   
   <!-- EN: M88 "Rocky" -->
   <USAC_Mech_Rocky.label>M88「洛基」</USAC_Mech_Rocky.label>
-  <!-- EN: A USAC Marine Corps synthetic infantry unit. Designed to use standard infantry weapons and can wear human armor. Provides basic infantry support with moderate protection. -->
+  <!-- EN: A second-generation humanoid synthetic mech used by the dominant North American military power on old Earth. It is based on the S-1, a synthetic mech technology prototype developed by Nara Heavy Industries, and was refined with the combat experience of a great many veterans. A proven, mass-produced wetware computing core and excellent human bionics give it the edge in stealth and intelligence in all kinds of small-scale operations. It is compatible with a wide range of combat gear and cheap to buy, so mercenaries and armed groups on the rim often field it as a special operations unit. -->
   <USAC_Mech_Rocky.description>一種在舊地球上由北美軍事霸權國家所使用的第二代人形合成機兵，基於奈良重工所研製的合成機兵技術原型機S-1為基礎，並透過大量退伍軍人的作戰經驗優化改進而成。使用先進且成功量產的濕件計算核心與優異的人類仿生學設計，使其在各類小規模軍事行動具備隱蔽性與智能優勢。由於優秀的作戰裝備兼容性以及低廉的購買成本，在邊緣世界中的雇傭兵與武裝集團中經常能見到其被作為特種作戰單位使用。</USAC_Mech_Rocky.description>
   <!-- EN: head -->
   <USAC_Mech_Rocky.tools.head.label>頭部</USAC_Mech_Rocky.tools.head.label>

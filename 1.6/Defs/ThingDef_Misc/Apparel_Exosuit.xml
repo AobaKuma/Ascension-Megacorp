@@ -2,8 +2,8 @@
 <Defs>
   <ThingDef ParentName="ApparelBase">
     <defName>USAC_Apparel_ExoSkeleton</defName>
-    <label>hardiman powered unit</label>
-    <description>A powered exoskeleton suit driven by an electric motor. It lets its wearer lift and operate heavy weapons and equipment, and features bulletproof plate mounting points for protection. The design traces back to the Cold War on ancient Earth, and may be the earliest known prototype of a powered exoskeleton.</description>
+    <label>Hardiman powered exoskeleton</label>
+    <description>A powered exoskeleton suit driven by an electric motor. It lets its wearer lift and operate heavy weapons and equipment, and carries quick-release plates for protection. The design traces back to the Cold War on ancient Earth.</description>
     <techLevel>Industrial</techLevel>
     <costList>
       <Plasteel>150</Plasteel>

@@ -12,7 +12,7 @@
   <USAC_MiningRaid.label>突擊鑽機</USAC_MiningRaid.label>
   <!-- EN: USAC mining raid -->
   <USAC_MiningRaid.letterLabel>軌道突擊鑽機</USAC_MiningRaid.letterLabel>
-  <!-- EN: USAC has detected valuable deep resources on your map and is sending an assault mining rig to extract them, with a light mech escort on board.\n\nLeft alone, the rig will fly off once the vein is exhausted. If you attack it or its escort, it will call for reinforcements, which arrive in two waves. Destroying the rig cancels any wave that has not yet landed, and the supply crates on board are yours. -->
+  <!-- EN: USAC has detected valuable deep resources on your map and is sending an assault mining rig to extract them, with a light mech escort on board.\n\nLeft alone, the rig will fly off once the vein is exhausted. If you attack it or its escort, the defense system will call for reinforcements.\n\nDestroying the rig cancels any reinforcements that have not yet arrived, and the supply crates left behind are yours. -->
   <USAC_MiningRaid.letterText>USAC偵測到你的地圖上有珍貴的深層資源，派出突擊鑽機前來開採，機上載有少量機兵護衛。\n\n若置之不理則會在礦脈採盡後自行撤離。一旦攻擊鑽機或護衛防禦系統就會呼叫增援。\n\n摧毀鑽機可終止尚未抵達的增援，而遺留的物資箱也歸你所有。</USAC_MiningRaid.letterText>
   
 </LanguageData>

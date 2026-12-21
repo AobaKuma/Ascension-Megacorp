@@ -5,7 +5,7 @@
   <USAC_MechSupplierArrival.label>USAC mech supplier arrival</USAC_MechSupplierArrival.label>
   <!-- EN: USAC mech supplier -->
   <USAC_MechSupplierArrival.letterLabel>USAC mech supplier</USAC_MechSupplierArrival.letterLabel>
-  <!-- EN: A USAC mech supplier ship has entered orbit. They are willing to trade mechs and weapons for corpse bags, mech wrecks, components, and hemogen packs.\n\nUse the comms console to contact them. -->
+  <!-- EN: USAC mining raid -->
   <USAC_MechSupplierArrival.letterText>A USAC mech supplier ship has entered orbit. They are willing to trade mechs and weapons for corpse bags, mech wrecks, components, and hemogen packs.
 
 Use the comms console to contact them.</USAC_MechSupplierArrival.letterText>
@@ -14,7 +14,7 @@ Use the comms console to contact them.</USAC_MechSupplierArrival.letterText>
   <USAC_MiningRaid.label>USAC mining raid</USAC_MiningRaid.label>
   <!-- EN: USAC mining raid -->
   <USAC_MiningRaid.letterLabel>USAC mining raid</USAC_MiningRaid.letterLabel>
-  <!-- EN: USAC has detected valuable deep resources on your map and is sending an assault mining rig to extract them, with a light mech escort on board.\n\nLeft alone, the rig will fly off once the vein is exhausted. If you attack it or its escort, it will call for reinforcements, which arrive in two waves. Destroying the rig cancels any wave that has not yet landed, and the supply crates on board are yours. -->
-  <USAC_MiningRaid.letterText>USAC has detected valuable deep resources on your map and is sending an assault mining rig to extract them, with a light mech escort on board.\n\nLeft alone, the rig will fly off once the vein is exhausted. If you attack it or its escort, it will call for reinforcements, which arrive in two waves. Destroying the rig cancels any wave that has not yet landed, and the supply crates on board are yours.</USAC_MiningRaid.letterText>
+  <!-- EN: USAC has detected valuable deep resources on your map and is sending an assault mining rig to extract them, with a light mech escort on board.\n\nLeft alone, the rig will fly off once the vein is exhausted. If you attack it or its escort, the defense system will call for reinforcements.\n\nDestroying the rig cancels any reinforcements that have not yet arrived, and the supply crates left behind are yours. -->
+  <USAC_MiningRaid.letterText>USAC has detected valuable deep resources on your map and is sending an assault mining rig to extract them, with a light mech escort on board.\n\nLeft alone, the rig will fly off once the vein is exhausted. If you attack it or its escort, the defense system will call for reinforcements.\n\nDestroying the rig cancels any reinforcements that have not yet arrived, and the supply crates left behind are yours.</USAC_MiningRaid.letterText>
   
 </LanguageData>

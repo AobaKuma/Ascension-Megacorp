@@ -8,16 +8,16 @@
 
   
   <!-- EN:
-    <li>questDescription->[asker_faction_leaderTitle] [asker_nameFull] of [asker_faction_name] needs extra hands to help [dutyDescription].\n\n[asker_pronoun] is asking you to lend [colonistCountToLend] for [lendForDays] days.\n\n[willSendShuttle]</li>
+    <li>questDescription->[asker_faction_leaderTitle] [asker_nameFull] of [asker_faction_name] needs some temporary labor to [dutyDescription] for a corporate branch office.\n\n[asker_pronoun] is asking whether you have [colonistCountToLend] willing to work off-site for [lendForDays] days.\n\n[willSendShuttle]</li>
     <li>disease->flu</li>
-    <li>disease->plague</li>
-    <li>disease->malaria</li>
-    <li>disease->infection</li>
-    <li>colonistCountToLend(colonistsToLendCount==1)->1 colonist[minAgeOrOlder]</li>
-    <li>colonistCountToLend(colonistsToLendCount>1)->[colonistsToLendCount] colonists[minAgeOrOlder]</li>
-    <li>willSendShuttle->[asker_pronoun] will send a shuttle to pick up the [colonists].</li>
-    <li>colonists(colonistsToLendCount==1)->colonist</li>
-    <li>colonists(colonistsToLendCount>1)->colonists</li>
+    <li>disease->smallpox</li>
+    <li>disease->pulmonary fibrosis</li>
+    <li>disease->acute metal poisoning</li>
+    <li>colonistCountToLend(colonistsToLendCount==1)->1 laborer[minAgeOrOlder]</li>
+    <li>colonistCountToLend(colonistsToLendCount>1)->[colonistsToLendCount] laborers[minAgeOrOlder]</li>
+    <li>willSendShuttle->[asker_pronoun] will send a shuttle to pick up the [colonists]. You pay no commuting or shuttle maintenance costs.</li>
+    <li>colonists(colonistsToLendCount==1)->laborer</li>
+    <li>colonists(colonistsToLendCount>1)->laborers</li>
     <li>minAgeOrOlder(minAge==0)-></li>
     <li>minAgeOrOlder(minAge>0)-> [minAge] years old or older</li>
     <li>pawnListHaveConjugation(colonistsToLendCount==1)->has</li>
@@ -74,7 +74,7 @@
   <USAC_PawnLend.root.nodes.Set.value.slateRef>{PAWNS} [pawnListHaveConjugation] 在完成[asker_faction_name]的[asker_nameFull]所指定的[dutyDescription]工作後返回。</USAC_PawnLend.root.nodes.Set.value.slateRef>
   <!-- EN: Shuttle arrived -->
   <USAC_PawnLend.root.nodes.ShuttleDelay.node.nodes.Letter.label.slateRef>穿梭機已抵達</USAC_PawnLend.root.nodes.ShuttleDelay.node.nodes.Letter.label.slateRef>
-  <!-- EN: The shuttle has arrived to collect [colonistsToLendCount] of your colonists. -->
+  <!-- EN: The shuttle has arrived and is waiting for your [colonistsToLendCount] laborers. -->
   <USAC_PawnLend.root.nodes.ShuttleDelay.node.nodes.Letter.text.slateRef>穿梭機已抵達並等待你的[colonistsToLendCount]位勞工。</USAC_PawnLend.root.nodes.ShuttleDelay.node.nodes.Letter.text.slateRef>
   <!-- EN: Shuttle destroyed -->
   <USAC_PawnLend.root.nodes.pickupShipThingDestroyed.node.nodes.Letter.label.slateRef>穿梭機被摧毀</USAC_PawnLend.root.nodes.pickupShipThingDestroyed.node.nodes.Letter.label.slateRef>

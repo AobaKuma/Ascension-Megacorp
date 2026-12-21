@@ -3,8 +3,8 @@
   
   <!-- EN: assault mining rig -->
   <USAC_HeavyMiningRig.label>轨道突击钻机</USAC_HeavyMiningRig.label>
-  <!-- EN: A heavy-duty vertical excavation platform, deployed via orbital drop, is powered by an internal radioactive nuclear battery and possesses vertical take-off and landing capabilities for flexible redeployment and return to orbit. It achieves highly automated excavation efficiency and effectively prevents pest infestations by pressurizing and pumping shallow groundwater into deep ore veins to fracture them and extracting the ore-mixed mud. However, contaminated wastewater containing heavy metals and radioactivity is discharged in large quantities during the ore screening process, causing severe environmental pollution. -->
-  <USAC_HeavyMiningRig.description>一种透过轨道空降部署的重型垂直挖掘平台，透过内置的放射性核电池来提供能源，同时具备垂直起降的能力来灵活重新部署与返回轨道。\n\n透过将探钻浅层的地下水加压泵入深层矿脉使其压裂并将混合了矿石的泥浆抽取出来，其挖掘效率高度自动化并且也能有效的避免虫害发生。然而夹带重金属物质与放射性的污染废水会在抽取过程中随着矿石筛选过程被大量排放出来，因此会对周遭环境造成严重的污染。</USAC_HeavyMiningRig.description>
+  <!-- EN: A heavy vertical excavation platform delivered by orbital drop. An internal nuclear battery powers it, and vertical take-off and landing let it redeploy freely or return to orbit on its own.\n\nIt mines by pumping pressurized shallow groundwater into deep veins to fracture them, then drawing up the ore-laden slurry - highly automated, and thorough enough that infestations never take hold. Screening that slurry, however, discharges enormous volumes of wastewater laced with heavy metals and radioactive material, and the surrounding land pays for it. -->
+  <USAC_HeavyMiningRig.description>一种通过轨道空降部署的重型垂直挖掘平台，由内置的放射性核电池提供能源，同时具备垂直起降的能力，可灵活重新部署或返回轨道。\n\n它将浅层地下水加压泵入深层矿脉使其压裂，再将混合了矿石的泥浆抽取出来，挖掘过程高度自动化，也能有效避免虫灾发生。然而，夹带重金属与放射性物质的污染废水会在矿石筛选过程中被大量排放出来，对周遭环境造成严重污染。</USAC_HeavyMiningRig.description>
   
   <!-- EN: mining rig (incoming) -->
   <USAC_MiningRigIncoming.label>采矿机（降落中）</USAC_MiningRigIncoming.label>

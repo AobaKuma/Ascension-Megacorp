@@ -33,7 +33,7 @@
 
   <BodyPartDef>
     <defName>USAC_HeavyChassis</defName>
-    <label>chassis</label>
+    <label>heavy chassis</label>
     <hitPoints>150</hitPoints>
     <frostbiteVulnerability>0</frostbiteVulnerability>
     <permanentInjuryChanceFactor>0</permanentInjuryChanceFactor>

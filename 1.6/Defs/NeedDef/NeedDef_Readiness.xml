@@ -21,7 +21,7 @@
     <defName>USAC_LowReadiness</defName>
     <hediffClass>HediffWithComps</hediffClass>
     <label>low readiness</label>
-    <description>This mechanoid is running low on operational supplies, and its combat effectiveness has suffered for it.</description>
+    <description>This mech has nearly run out of operational supplies. Its combat effectiveness has dropped, and it needs maintenance with components to restore its readiness.</description>
     <isBad>true</isBad>
     <defaultLabelColor>(0.8, 0.6, 0.2)</defaultLabelColor>
     <stages>

@@ -1,101 +1,101 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
   
-  <!-- EN: Since [PAWN_nameDef] grew up in a gravity-free environment, [PAWN_pronoun] childhood was spent undergoing rehabilitation and gravity exposure treatments. Although these treatments have allowed [PAWN_pronoun] to move regularly in a normal gravity environment, [PAWN_pronoun] physical condition is still far inferior compared to other children of the same age. -->
+  <!-- EN: [PAWN_nameDef] grew up without gravity, so [PAWN_possessive] childhood was one long course of rehabilitation and gravity exposure therapy. The treatments left [PAWN_objective] able to move normally under full gravity, but [PAWN_possessive] body is still far weaker than those of other children [PAWN_possessive] age. -->
   <USAC_CivilianChild01.description>由於[PAWN_nameDef]在失重環境中長大，[PAWN_pronoun]的童年是在進行康復和重力暴露治療中度過的。雖然這些治療使[PAWN_pronoun]能夠在正常重力環境中規律地活動，但[PAWN_pronoun]的身體狀況仍然遠低於同齡兒童。</USAC_CivilianChild01.description>
-  <!-- EN: Low G Adjuster -->
+  <!-- EN: low-G adjuster -->
   <USAC_CivilianChild01.title>低重力調整者</USAC_CivilianChild01.title>
-  <!-- EN: Adjuster -->
+  <!-- EN: adjuster -->
   <USAC_CivilianChild01.titleShort>調整者</USAC_CivilianChild01.titleShort>
   
-  <!-- EN: [PAWN_nameDef]'s family was unable to repay their loans and were forced to come to the rimworld with [PAWN_pronoun] parents. The harsh rimworld mercilessly took the lives of [PAWN_nameDef]'s parents. [PAWN_nameDef] also found [PAWN_pronoun]self inexplicably inheriting the family's debt. -->
+  <!-- EN: [PAWN_nameDef]'s family could not repay their loans and were shipped out to the rimworld to work. The rimworld killed [PAWN_nameDef]'s parents without ceremony, and [PAWN_nameDef] found [PAWN_objective]self the heir to a family debt that could hardly ever be paid off. -->
   <USAC_CivilianChild05.description>[PAWN_nameDef]的家族無法償還貸款，並被迫來到邊緣世界務工。殘酷的邊緣世界無情地奪走了[PAWN_nameDef]父母的生命。[PAWN_nameDef]還發現[PAWN_pronoun]自己繼承了一筆難以付清的家族債務。</USAC_CivilianChild05.description>
-  <!-- EN: Debt Inheritor -->
+  <!-- EN: debt inheritor -->
   <USAC_CivilianChild05.title>債務繼承者</USAC_CivilianChild05.title>
-  <!-- EN: Debt Child -->
+  <!-- EN: debt child -->
   <USAC_CivilianChild05.titleShort>債二代</USAC_CivilianChild05.titleShort>
   
-  <!-- EN: [PAWN_nameDef] signed an organ donation contract early on, stipulating donation of healthy organs upon adulthood. But clever [PAWN_nameDef] quickly used the contract money to establish connections and joined a frontier project to escape to the rimworld and evade the donation contract. -->
+  <!-- EN: [PAWN_nameDef] signed an organ donation contract early in life, promising healthy organs on reaching adulthood. Being clever, [PAWN_pronoun] spent the contract money on the right connections, talked [PAWN_objective]self onto a frontier project, and fled to the rimworld before anyone came to collect. -->
   <USAC_CivilianChild06.description>[PAWN_nameDef]早年簽署了器官捐獻合同，規定成年後捐獻健康器官。但聰慧的[PAWN_nameDef]很快利用合同款項建立關係，加入邊疆計畫逃往邊緣世界躲避捐獻合同。</USAC_CivilianChild06.description>
-  <!-- EN: Organ Dodger -->
+  <!-- EN: organ dodger -->
   <USAC_CivilianChild06.title>器官逃避者</USAC_CivilianChild06.title>
-  <!-- EN: Dodger -->
+  <!-- EN: dodger -->
   <USAC_CivilianChild06.titleShort>逃避者</USAC_CivilianChild06.titleShort>
   
-  <!-- EN: [PAWN_nameDef] is the descendant of a colonial fleet that settled the rimworld. After the colonial fleet departed, the influence brought by megacorporations intensified [PAWN_nameDef]'s safe living costs. [PAWN_pronoun] was forced to learn how to shoot guns at an early age. -->
+  <!-- EN: [PAWN_nameDef] descends from a colonial fleet that settled this rimworld. After the fleet moved on, the megacorporations moved in, and the price of simply staying alive climbed year after year. [PAWN_pronoun] was taught to shoot before [PAWN_pronoun] was taught much else. -->
   <USAC_CivilianChild07.description>[PAWN_nameDef]是定居邊緣世界的殖民艦隊的後代。殖民艦隊撤離後，巨型企業帶來的影響加劇了[PAWN_nameDef]的安全生活成本。因此[PAWN_pronoun]被迫在很小的年紀就學會了如何開槍。</USAC_CivilianChild07.description>
-  <!-- EN: Colonist Descendant -->
+  <!-- EN: colonist descendant -->
   <USAC_CivilianChild07.title>殖民者後代</USAC_CivilianChild07.title>
-  <!-- EN: Colonist Child -->
+  <!-- EN: colonist child -->
   <USAC_CivilianChild07.titleShort>殖民兒童</USAC_CivilianChild07.titleShort>
   
-  <!-- EN: [PAWN_nameDef] grew up under excellent family conditions and received a fine education. However, talent saturation and blocked advancement paths forced [PAWN_nameDef] to seek opportunities in the distant rimworld. -->
+  <!-- EN: [PAWN_nameDef] grew up comfortable and well educated. Even so, there were far more qualified people than there were positions, and every path upward was already blocked - so [PAWN_pronoun] went looking for opportunity out on the rim instead. -->
   <USAC_CivilianChild08.description>[PAWN_nameDef]的家庭條件十分優渥，讓[PAWN_pronoun]接受良好的教育。然而人才飽和以及被封閉的晉升途徑迫使[PAWN_nameDef]不得不加入邊疆計畫在遙遠的邊緣世界尋求機會。</USAC_CivilianChild08.description>
-  <!-- EN: Middle-Class Child -->
+  <!-- EN: middle-class child -->
   <USAC_CivilianChild08.title>中產階級兒童</USAC_CivilianChild08.title>
-  <!-- EN: Privileged Child -->
+  <!-- EN: privileged child -->
   <USAC_CivilianChild08.titleShort>特權兒童</USAC_CivilianChild08.titleShort>
   
-  <!-- EN: Young [PAWN_nameDef] pursued the dream of being an adventurer, secretly participating in a frontier project to come to the rimworld without telling anyone. [PAWN_pronoun] quickly learned how cruel the reality behind [PAWN_pronoun]'s dreams truly was. -->
+  <!-- EN: Young [PAWN_nameDef] dreamed of being an adventurer, and signed onto a frontier project bound for the rimworld without telling anyone. It did not take long to learn what that dream actually cost. -->
   <USAC_CivilianChild09.description>年輕的[PAWN_nameDef]追求冒險家的夢想，沒有告訴任何人就私自參加了邊疆計畫來到邊緣世界。[PAWN_pronoun]很快就明白了[PAWN_pronoun]夢想背後的現實是多麼殘酷。</USAC_CivilianChild09.description>
-  <!-- EN: Young Adventurer -->
+  <!-- EN: young adventurer -->
   <USAC_CivilianChild09.title>年輕的冒險家</USAC_CivilianChild09.title>
-  <!-- EN: Adventurer -->
+  <!-- EN: adventurer -->
   <USAC_CivilianChild09.titleShort>冒險家</USAC_CivilianChild09.titleShort>
   
-  <!-- EN: [PAWN_nameDef] was born out of wedlock in the colonial fleet stationed on the planet's surface, and his biological father is unknown. Fortunately, the soldiers stationed in the camp treated [PAWN_pronoun] as one of their own, allowing [PAWN_pronoun] to have a relatively complete childhood -->
+  <!-- EN: Nobody knows who [PAWN_nameDef]'s biological father was. The soldiers at the garrison treated [PAWN_objective] as one of their own children, which gave [PAWN_objective] something close to a whole childhood. -->
   <USAC_MilitaryChild01.description>[PAWN_nameDef]的生父身份不詳。軍事駐地的士兵將[PAWN_pronoun]視作自己的孩子對待，讓[PAWN_pronoun]擁有了相對完整的童年</USAC_MilitaryChild01.description>
-  <!-- EN: Bastard Child -->
+  <!-- EN: camp bastard -->
   <USAC_MilitaryChild01.title>私生子</USAC_MilitaryChild01.title>
-  <!-- EN: Child -->
+  <!-- EN: camp child -->
   <USAC_MilitaryChild01.titleShort>兒童</USAC_MilitaryChild01.titleShort>
   
-  <!-- EN: [PAWN_nameDef] spent childhood searching for survival materials during the day, and shelted in an abandoned mobile dragoon wreck shell in the war zone until [PAWN_pronoun] body grew too large to fit inside. -->
+  <!-- EN: [PAWN_nameDef] spent childhood days scavenging for anything worth keeping, and childhood nights sheltering inside the gutted shell of a mobile dragoon in the war zone - right up until [PAWN_possessive] body grew too big to fit inside it. -->
   <USAC_MilitaryChild04.description>[PAWN_nameDef]童年時期圍繞著在白天尋找生存物資，以及晚上在戰區的廢棄龍騎兵殘骸中避難，這一直持續到[PAWN_pronoun]的身體長得太大而無法再容納其中。</USAC_MilitaryChild04.description>
-  <!-- EN: Dragoon Shell Refugee -->
+  <!-- EN: dragoon shell refugee -->
   <USAC_MilitaryChild04.title>龍騎庇護之子</USAC_MilitaryChild04.title>
-  <!-- EN: Wreck Refugee -->
+  <!-- EN: wreck refugee -->
   <USAC_MilitaryChild04.titleShort>殘骸難民</USAC_MilitaryChild04.titleShort>
   
-  <!-- EN: [PAWN_nameDef] was born in a conflict zone where nationalism was rising. Due to the exceptional combat talent [PAWN_pronoun] displayed, [PAWN_nameDef] eventually became a mercenary. [PAWN_pronoun] rarely thinks about anything beyond combat. -->
+  <!-- EN: [PAWN_nameDef] was born in a conflict zone in the middle of a nationalist surge. An outstanding talent for fighting made [PAWN_objective] a mercenary, and one who lived to see the end of the war in one piece. The battlefield was cruel enough that [PAWN_pronoun] rarely thinks about anything beyond combat. -->
   <USAC_MilitaryChild05.description>[PAWN_nameDef]出生在民族主義興起的衝突地帶。並靠著表現出的卓越才能成為一位完整活到戰爭結束的傭兵。由於戰場的殘酷現實，[PAWN_pronoun]很少思考戰鬥以外的任何事情。</USAC_MilitaryChild05.description>
-  <!-- EN: Child of War -->
+  <!-- EN: child of war -->
   <USAC_MilitaryChild05.title>戰爭之子</USAC_MilitaryChild05.title>
-  <!-- EN: War Child -->
+  <!-- EN: war child -->
   <USAC_MilitaryChild05.titleShort>戰爭兒童</USAC_MilitaryChild05.titleShort>
   
-  <!-- EN: Due to his outstanding performance in the Colonial Military Academy, [PAWN_nameDef] was trained as an Officer Cadet during his childhood. [PAWN_nameDef] achieved the rank of Warrant Officer upon reaching adulthood. -->
+  <!-- EN: [PAWN_nameDef] was trained as an officer cadet while still a child. Unable to repay the military academy's student loans, [PAWN_nameDef] was assigned to a frontier project. -->
   <USAC_OfficerChild01.description>，[PAWN_nameDef]在童年時期被培訓為軍官學員。由於無法償還軍事學院的學貸[PAWN_nameDef]被分配到了邊疆計畫當中。</USAC_OfficerChild01.description>
-  <!-- EN: Officer Cadet -->
+  <!-- EN: officer cadet -->
   <USAC_OfficerChild01.title>軍官學員</USAC_OfficerChild01.title>
-  <!-- EN: Cadet -->
+  <!-- EN: officer cadet -->
   <USAC_OfficerChild01.titleFemale>軍官學員</USAC_OfficerChild01.titleFemale>
-  <!-- EN: Cadet -->
+  <!-- EN: cadet -->
   <USAC_OfficerChild01.titleShort>學員</USAC_OfficerChild01.titleShort>
-  <!-- EN: Cadet -->
+  <!-- EN: cadet -->
   <USAC_OfficerChild01.titleShortFemale>學員</USAC_OfficerChild01.titleShortFemale>
   
-  <!-- EN: [PAWN_nameDef] grew up on a colonial planet full of turmoil and used [PAWN_pronoun] flexible skills as messenger on the frontline battlefields full of electromagnetic interference and hostile fire. After the war, [PAWN_pronoun] was able to return to school for an education. -->
+  <!-- EN: [PAWN_nameDef] grew up on a colonial planet in permanent turmoil, running messages across front lines thick with jamming and hostile fire because nothing else could get through. Once the war ended, [PAWN_pronoun] finally got to go back to school. -->
   <USAC_OfficerChild02.description>[PAWN_nameDef]在殖民行星的動盪年代長大，在充滿電磁干擾和敵對火力的前線戰場上以[PAWN_pronoun]靈活的技能充當信使。戰爭結束後[PAWN_pronoun]能夠回到學校接受教育。</USAC_OfficerChild02.description>
-  <!-- EN: Child Orderly -->
+  <!-- EN: child orderly -->
   <USAC_OfficerChild02.title>兒童勤務兵</USAC_OfficerChild02.title>
-  <!-- EN: Orderly -->
+  <!-- EN: orderly -->
   <USAC_OfficerChild02.titleShort>勤務兵</USAC_OfficerChild02.titleShort>
   
-  <!-- EN: [PAWN_nameDef]'s parents were declared Missing in Action during their deployment while they were very young. Due to the Military Martyrdom Clause of the Colonial Fleet, they received a scholarship to support them through the Officer Academy Course. -->
+  <!-- EN: [PAWN_nameDef]'s parents went missing on a mission while [PAWN_pronoun] was very young. With no way to prove their deaths, [PAWN_pronoun] was left to pay off the rental fees on their military equipment. -->
   <USAC_OfficerChild03.description>[PAWN_nameDef]的父母在[PAWN_pronoun]還很小的時候在任務中失蹤。由於無法證明死亡，[PAWN_pronoun]不得不背負債務償還雙親的軍事裝備租借費用。</USAC_OfficerChild03.description>
-  <!-- EN: Son of Martyrs -->
+  <!-- EN: son of martyrs -->
   <USAC_OfficerChild03.title>烈士之子</USAC_OfficerChild03.title>
-  <!-- EN: Daughter of Martyrs -->
+  <!-- EN: daughter of martyrs -->
   <USAC_OfficerChild03.titleFemale>烈士之女</USAC_OfficerChild03.titleFemale>
-  <!-- EN: Martyrs' Child -->
+  <!-- EN: martyrs' child -->
   <USAC_OfficerChild03.titleShort>烈士之子</USAC_OfficerChild03.titleShort>
   
-  <!-- EN: [PAWN_nameDef] thought Automatroids were cool from childhood and eagerly studied Automatroid-related knowledge despite difficult circumstances. Eventually, [PAWN_nameDef]'s performance earned an invitation letter from the academic faction. -->
+  <!-- EN: [PAWN_nameDef] thought automatroids were the coolest thing in existence, and studied everything about them that could be scraped together under difficult circumstances. That work eventually earned [PAWN_objective] an internship offer from the academic faction. -->
   <USAC_OfficerChild06.description>[PAWN_nameDef]從童年起就認為機兵很酷，儘管環境困難，[PAWN_pronoun]仍然積極學習機兵相關知識。最終[PAWN_nameDef]的表現為[PAWN_pronoun]贏得了來自學術派系的實習邀請信。</USAC_OfficerChild06.description>
-  <!-- EN: Automatroid Enthusiast -->
+  <!-- EN: automatroid enthusiast -->
   <USAC_OfficerChild06.title>機兵愛好者</USAC_OfficerChild06.title>
-  <!-- EN: Tech Enthusiast -->
+  <!-- EN: tech enthusiast -->
   <USAC_OfficerChild06.titleShort>機兵宅</USAC_OfficerChild06.titleShort>
   
 </LanguageData>

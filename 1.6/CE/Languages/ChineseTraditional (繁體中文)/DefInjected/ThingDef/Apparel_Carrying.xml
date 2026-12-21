@@ -3,7 +3,7 @@
   
   <!-- EN: field backpack -->
   <USAC_Apparel_Backpack.label>行軍背包</USAC_Apparel_Backpack.label>
-  <!-- EN: A large field backpack designed for long-distance marches, capable of holding a large number of items but offering no load-bearing capacity. -->
+  <!-- EN: A large field pack built for long marches. It holds a great deal, but does nothing to help the wearer bear the weight. -->
   <USAC_Apparel_Backpack.description>一種用於長距離行軍的大型野戰背包，能夠裝入大量的物品但並不提供任何負重能力的支持。</USAC_Apparel_Backpack.description>
   
 </LanguageData>

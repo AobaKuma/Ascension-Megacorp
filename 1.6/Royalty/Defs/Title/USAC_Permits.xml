@@ -47,7 +47,7 @@
     <RoyalTitlePermitDef ParentName="USAC_DropResourcesBase">
         <defName>USAC_CommandSupplyDrop</defName>
         <label>command supply drop</label>
-        <description>Request high-value command supplies including advanced components and USAC bonds.</description>
+        <description>Request high-value command supplies including advanced components and credit bonds.</description>
         <minTitle>USAC_Corporal</minTitle>
         <prerequisite>USAC_LogisticSupplyDrop</prerequisite>
         <uiPosition>(2,1)</uiPosition>
@@ -65,7 +65,7 @@
     <RoyalTitlePermitDef>
         <defName>USAC_CallRifleSquad</defName>
         <label>call rifle squad</label>
-        <description>Call in a four-person rifle squad to support combat operations.</description>
+        <description>Call in a four-person fireteam to support combat operations.</description>
         <workerClass>RoyalTitlePermitWorker_CallAid</workerClass>
         <faction>USAC_Faction</faction>
         <minTitle>USAC_Corporal</minTitle>
@@ -83,7 +83,7 @@
     <RoyalTitlePermitDef>
         <defName>USAC_CallHeavyTeam</defName>
         <label>call heavy team</label>
-        <description>Call in a four-person heavy fireteam equipped for entrenched targets.</description>
+        <description>Call in a four-person heavy fireteam to suppress hardened targets.</description>
         <workerClass>RoyalTitlePermitWorker_CallAid</workerClass>
         <faction>USAC_Faction</faction>
         <minTitle>USAC_Corporal</minTitle>
@@ -140,7 +140,7 @@
     <RoyalTitlePermitDef>
         <defName>USAC_Call_CAS</defName>
         <label>close air strafing</label>
-        <description>Request close air support from the nearest USAC aerial carrier, comprising a 20mm explosive chaingun strafing run and four Hydra rockets.</description>
+        <description>Request close air support from the nearest USAC aerial carrier. An attack jet will make one cannon strafing run and fire one salvo of Hydra rockets at the designated area.</description>
         <workerClass>Fortified.RoyalTitlePermitWorker_CallAirSupport</workerClass>
         <faction>USAC_Faction</faction>
         <minTitle>USAC_Corporal</minTitle>
@@ -161,8 +161,8 @@
 
     <RoyalTitlePermitDef>
         <defName>USAC_Call_CAB</defName>
-        <label>close air bombard</label>
-        <description>Request close air support from the nearest USAC aerial carrier; an attack jet will drop one anti-fortification guided bomb on the designated location.</description>
+        <label>close air bombardment</label>
+        <description>Request close air support from the nearest USAC aerial carrier. An attack jet will drop an anti-fortification guided bomb on the designated area.</description>
         <workerClass>Fortified.RoyalTitlePermitWorker_CallAirSupport</workerClass>
         <faction>USAC_Faction</faction>
         <minTitle>USAC_Corporal</minTitle>

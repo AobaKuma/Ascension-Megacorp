@@ -6,7 +6,7 @@
   <ThingDef ParentName="USAC_BaseHumanoidMech">
     <defName>USAC_Mech_Rocky</defName>
     <label>M88 "Rocky"</label>
-    <description>A USAC Marine Corps synthetic infantry unit. It handles standard infantry weapons and wears human armor, giving reliable infantry support behind moderate protection.</description>
+    <description>A second-generation humanoid synthetic mech used by the dominant North American military power on old Earth. It is based on the S-1, a synthetic mech technology prototype developed by Nara Heavy Industries, and was refined with the combat experience of a great many veterans. A proven, mass-produced wetware computing core and excellent human bionics give it the edge in stealth and intelligence in all kinds of small-scale operations. It is compatible with a wide range of combat gear and cheap to buy, so mercenaries and armed groups on the rim often field it as a special operations unit.</description>
     <thingClass>Fortified.HumanlikeMech</thingClass>
     <statBases>
       <MoveSpeed>4.2</MoveSpeed>

@@ -3,9 +3,9 @@
   
   <!-- EN: mechlink serum -->
   <USAC_TempMechlink.label>机控神经药剂</USAC_TempMechlink.label>
-  <!-- EN: A neuro-augment serum that forms a temporary neural interface. Connects the user to the USAC satellite network for mechanoid control via a subscription model. Only active while brain activity is sustained. -->
-  <USAC_TempMechlink.description>一种神经增强药剂，透过内含的神经元奈米机械於大脑中形成脑基接口，并透过灵能方式与轨道上的USAC卫星网路建立通讯，透过季度订阅制提供对机械体的控制与带宽VPN代理服务，可以在服务期间施打来扩充服务期限，但应注意一旦使用者脑活动停止则机控服务将同步中止并清空剩余的订阅服务时间。</USAC_TempMechlink.description>
-  <!-- EN: Inject {0_label} to become mechanitor -->
-  <USAC_TempMechlink.comps.CompUsableImplant.useLabel>注射 {0_label} 成为御械士</USAC_TempMechlink.comps.CompUsableImplant.useLabel>
+  <!-- EN: A neuro-augment serum. The neural nanomachines it contains form an interface in the brain and establish a psychic link with the USAC satellite network in orbit, providing mech control and bandwidth VPN proxy services on a quarterly subscription. Further doses taken during the service period extend it. Note that if the user's brain activity stops, the service ends at once and any remaining subscription time is lost. -->
+  <USAC_TempMechlink.description>一种神经增强药剂，通过内含的神经元纳米机械在大脑中形成脑基接口，并以心灵方式与轨道上的USAC卫星网络建立通讯，以季度订阅制提供对机械族的控制与带宽VPN代理服务。服务期间可再次注射以延长服务期限，但请注意，一旦使用者的脑活动停止，机控服务将同步中止并清空剩余的订阅服务时间。</USAC_TempMechlink.description>
+  <!-- EN: Inject {0_label} to become a mechanitor -->
+  <USAC_TempMechlink.comps.CompUsableImplant.useLabel>注射 {0_label} 成为机械师</USAC_TempMechlink.comps.CompUsableImplant.useLabel>
   
 </LanguageData>

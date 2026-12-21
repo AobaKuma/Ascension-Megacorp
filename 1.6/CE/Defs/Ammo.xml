@@ -4,7 +4,7 @@
 		<defName>USAC_DU</defName>
 		<label>Depleted uranium</label>
 		<labelShort>DU</labelShort>
-		<description>Uses a depleted uranium penetrator core. Chemically toxic and slightly radioactive, but far better at defeating armor.</description>
+		<description>Uses depleted uranium for its penetrator core. Chemically toxic and radioactive, with excellent armor penetration.</description>
 		<advanced>true</advanced>
 	</CombatExtended.AmmoCategoryDef>
 

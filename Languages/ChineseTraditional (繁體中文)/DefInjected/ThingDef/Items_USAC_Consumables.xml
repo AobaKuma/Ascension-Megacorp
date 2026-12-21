@@ -3,26 +3,26 @@
   
   <!-- EN: disposable battery -->
   <USAC_DisposableBattery.label>一次性充電電池</USAC_DisposableBattery.label>
-  <!-- EN: A disposable battery designed to rapidly charge mechanoids. To prevent safety hazards from unauthorized modification, it is designed to short-circuit and self-destruct after a single use. -->
+  <!-- EN: A round single-use battery that rapidly brings a mechanoid to full charge. To keep users from modifying the charging unit for reuse and creating a safety hazard, it is designed to short-circuit and melt down once discharged. -->
   <USAC_DisposableBattery.description>一種圓形的一次性電池，能夠快速為機械體充滿電，為避免用戶將充電裝置私自改造重復使用造成安全隱患，該電池被設計為在放電結束後自動短路熔毀。</USAC_DisposableBattery.description>
   <!-- EN: Use battery to charge mechanoid -->
   <USAC_DisposableBattery.comps.CompUsable.useLabel>使用電池為機械體充電</USAC_DisposableBattery.comps.CompUsable.useLabel>
   
   <!-- EN: disposable repair tool -->
   <USAC_DisposableRepairTool.label>一次性維修工具</USAC_DisposableRepairTool.label>
-  <!-- EN: A square nano-storage container that releases nanomachines to analyze and repair damaged structures. Designed for single-use to ensure safety and corporate compliance. -->
+  <!-- EN: A square nano-storage container that releases nanomachines to analyze the target's structure and repair damaged areas automatically. To prevent safety hazards from unauthorized modification, it is designed for single use. -->
   <USAC_DisposableRepairTool.description>一種方形的奈米儲存容器，能夠釋放奈米機器並自動分析目標結構來修補受損部位，為避免用戶私自改造造成安全隱患，因此該工具被設計為一次性使用。</USAC_DisposableRepairTool.description>
   <!-- EN: Use kit to repair mechanoid -->
   <USAC_DisposableRepairTool.comps.CompUsable.useLabel>使用工具組修復機械體</USAC_DisposableRepairTool.comps.CompUsable.useLabel>
   
-  <!-- EN: B-Ration -->
+  <!-- EN: B-ration -->
   <USAC_MealSurvivalPack.label>B口糧</USAC_MealSurvivalPack.label>
-  <!-- EN: A military meal made from a soft split bun, compressed protein patty, and some sharp sauce. Its patented sealed packaging allows it to remain viable for decades when heated unopened. Along with stable calories, it contains a sustained-release analgesic formula that reduces bodily pain for about half a day. -->
+  <!-- EN: A military meal: a soft split bun, a compressed protein patty and a sharp sauce. Its patented sealed packaging keeps it edible for decades, and it can be heated unopened. Alongside its reliable calorie count, it carries a slow-release analgesic that dulls pain for about half a day. -->
   <USAC_MealSurvivalPack.description>一種軍用餐食，由柔軟的對切麵包、壓縮蛋白肉餅與辛辣醬組成。其專利密封包裝在未開封加熱時可維持數十年的可食用性。除提供穩定熱量外，還含有緩釋鎮痛配方，可在約半天內降低身體疼痛感。</USAC_MealSurvivalPack.description>
 
   <!-- EN: heated B-ration -->
   <USAC_MealSurvivalPackHeated.label>加熱B口糧</USAC_MealSurvivalPackHeated.label>
-  <!-- EN: A B-ration heated before serving. The warmed bun and sauce make it less unpleasant, while the sustained-release analgesic formula still provides temporary pain relief. -->
+  <!-- EN: A B-ration heated before serving. The warmed bun and sauce make it less unpleasant, while the sustained-release analgesic formula still provides temporary pain relief. The USAC insurance department rejects all claims for spoilage, decay, or food poisoning caused by heated products. -->
   <USAC_MealSurvivalPackHeated.description>一種在食用前加熱過的B口糧。加熱後的麵包與醬料讓它沒那麼難吃，而緩釋鎮痛配方仍能提供短暫止痛效果。對於因加熱產品導致的變質、腐壞或食物中毒，USAC保險部門一律拒絕理賠。</USAC_MealSurvivalPackHeated.description>
   
 </LanguageData>

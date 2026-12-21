@@ -14,7 +14,7 @@
   <USAC_Gun_AssaultRifle.tools.barrel.label>barrel</USAC_Gun_AssaultRifle.tools.barrel.label>
   <USAC_Gun_AssaultRifle.verbs.Verb_Shoot.label>advanced auto rifle</USAC_Gun_AssaultRifle.verbs.Verb_Shoot.label>
   
-  <!-- EN: Advanced LMG -->
+  <!-- EN: advanced LMG -->
   <USAC_Gun_LightMachinegun.label>advanced LMG</USAC_Gun_LightMachinegun.label>
   <!-- EN: A precision rifle rebuilt for sustained fire, with an air-cooled barrel and belt feed. Its full-power rounds punch through conventional ballistic protection, but the weapon is bulky enough that its user needs the rest of the squad covering them. -->
   <USAC_Gun_LightMachinegun.description>A precision rifle rebuilt for sustained fire, with an air-cooled barrel and belt feed. Its full-power rounds punch through conventional ballistic protection, but the weapon is bulky enough that its user needs the rest of the squad covering them.</USAC_Gun_LightMachinegun.description>
@@ -26,8 +26,8 @@
   
   <!-- EN: advanced marksman rifle -->
   <USAC_Gun_MarksmanRifle.label>advanced marksman rifle</USAC_Gun_MarksmanRifle.label>
-  <!-- EN: A precision rifle modified for rapid follow-up shots at long range. Its full-power ammunition still defeats conventional ballistic protection at distance, which makes it an ideal marksman's weapon. -->
-  <USAC_Gun_MarksmanRifle.description>A precision rifle modified for rapid follow-up shots at long range. Its full-power ammunition still defeats conventional ballistic protection at distance, which makes it an ideal marksman's weapon.</USAC_Gun_MarksmanRifle.description>
+  <!-- EN: A precision rifle modified for rapid follow-up shots at long range. Its full-power ammunition still defeats conventional ballistic protection at distance, which makes it an ideal marksman's rifle for security forces. -->
+  <USAC_Gun_MarksmanRifle.description>A precision rifle modified for rapid follow-up shots at long range. Its full-power ammunition still defeats conventional ballistic protection at distance, which makes it an ideal marksman's rifle for security forces.</USAC_Gun_MarksmanRifle.description>
   <!-- EN: stock -->
   <USAC_Gun_MarksmanRifle.tools.stock.label>stock</USAC_Gun_MarksmanRifle.tools.stock.label>
   <!-- EN: barrel -->

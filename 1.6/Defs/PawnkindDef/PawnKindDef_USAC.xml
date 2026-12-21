@@ -65,8 +65,8 @@
     <!-- USAC 重装兵 -->
     <PawnKindDef ParentName="USAC_Base">
         <defName>USAC_Heavy</defName>
-        <label>exo infantry</label>
-        <labelPlural>exo infantry</labelPlural>
+        <label>heavy infantry</label>
+        <labelPlural>heavy infantry</labelPlural>
         <combatPower>140</combatPower>
         <gearHealthRange>0.8~2.5</gearHealthRange>
         <apparelTags>

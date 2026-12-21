@@ -108,7 +108,7 @@
   <ThingDef ParentName="USAC_BaseMechOrder" MayRequire="Ludeon.Rimworld.Biotech">
     <defName>USAC_MechOrder_Omaha</defName>
     <label>M110 "Omaha" order</label>
-    <description>A USAC military contract for one M110 "Omaha" amphibious assault mech. Once purchased, an inactive mech is delivered by drop pod.</description>
+    <description>A USAC military contract for one M110 "Omaha" super-heavy anti-fortification mech. Once purchased, an inactive mech is delivered by drop pod.</description>
     <graphicData>
       <texPath>Things/Mech/omaha_south</texPath>
       <graphicClass>Graphic_Single</graphicClass>
