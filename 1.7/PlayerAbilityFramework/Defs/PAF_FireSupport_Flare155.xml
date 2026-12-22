@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+
+	<ThingDef ParentName="BaseEccentricFlareThing" MayRequire="Aelanna.EccentricTech.Flares2">
+		<defName>PAF_SkyFlare_155mm</defName>
+		<label>155mm illumination flare</label>
+		<altitudeLayer>MoteOverhead</altitudeLayer>
+		<comps>
+			<li Class="EccentricFlares.CompProperties_FlareOverlay">
+				<duration>15000</duration>
+				<heightRange>3~12</heightRange>
+				<drawSize>(4,0,4)</drawSize>
+				<glowFleck>Eccentric_BlueFireGlow</glowFleck>
+				<castTexturePath>Eccentric/Effects/SkyFlareBlue_Cast</castTexturePath>
+				<castDrawSize>(24,0,24)</castDrawSize>
+				<texturePaths>
+					<li>Eccentric/Effects/SkyFlareBlue_0</li>
+					<li>Eccentric/Effects/SkyFlareBlue_1</li>
+					<li>Eccentric/Effects/SkyFlareBlue_2</li>
+					<li>Eccentric/Effects/SkyFlareBlue_3</li>
+					<li>Eccentric/Effects/SkyFlareBlue_4</li>
+					<li>Eccentric/Effects/SkyFlareBlue_5</li>
+					<li>Eccentric/Effects/SkyFlareBlue_6</li>
+					<li>Eccentric/Effects/SkyFlareBlue_7</li>
+					<li>Eccentric/Effects/SkyFlareBlue_8</li>
+					<li>Eccentric/Effects/SkyFlareBlue_9</li>
+					<li>Eccentric/Effects/SkyFlareBlue_10</li>
+					<li>Eccentric/Effects/SkyFlareBlue_11</li>
+				</texturePaths>
+			</li>
+			<li Class="CompProperties_Glower">
+				<glowRadius>30</glowRadius>
+				<glowColor>(99,136,230,0)</glowColor>
+			</li>
+			<li Class="CompProperties_Lifespan">
+				<lifespanTicks>15000</lifespanTicks>
+			</li>
+		</comps>
+	</ThingDef>
+
+	<!-- BREAK BREAK BREAK -->
+	<ThingDef ParentName="BaseBullet" MayRequire="Aelanna.EccentricTech.Flares2">
+		<defName>PAF_Shell_SkyFlare</defName>
+		<label>155mm illumination shell</label>
+		<thingClass>Projectile_Explosive</thingClass>
+		<graphicData>
+			<texPath>Things/Projectile/ShellHighExplosive</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<shaderType>TransparentPostLight</shaderType>
+		</graphicData>
+		<projectile>
+			<damageDef>Extinguish</damageDef>
+			<damageAmountBase>0</damageAmountBase>
+			<speed>45</speed>
+			<explosionRadius>0.9</explosionRadius>
+			<flyOverhead>true</flyOverhead>
+			<postExplosionSpawnThingDef>PAF_SkyFlare_155mm</postExplosionSpawnThingDef>
+			<postExplosionSpawnChance>1</postExplosionSpawnChance>
+			<postExplosionSpawnThingCount>1</postExplosionSpawnThingCount>
+			<soundExplode>Eccentric_FlareHit</soundExplode>
+			<soundImpactAnticipate>MortarRound_PreImpact</soundImpactAnticipate>
+			<soundAmbient>MortarRound_Ambient</soundAmbient>
+			<shadowSize>0.6</shadowSize>
+		</projectile>
+	</ThingDef>
+
+</Defs>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationSequence">
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>Defs/MainButtonDef[defName="PAF_Abilities"]/label</xpath>
+        <value>
+          <label>Fire Support</label>
+        </value>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/MainButtonDef[defName="PAF_Abilities"]/iconPath</xpath>
+        <match Class="PatchOperationReplace">
+          <xpath>Defs/MainButtonDef[defName="PAF_Abilities"]/iconPath</xpath>
+          <value>
+            <iconPath>UI/Abilities/PAF_FireSupport/Toolbar_FireSupport</iconPath>
+          </value>
+        </match>
+        <nomatch Class="PatchOperationAdd">
+          <xpath>Defs/MainButtonDef[defName="PAF_Abilities"]</xpath>
+          <value>
+            <iconPath>UI/Abilities/PAF_FireSupport/Toolbar_FireSupport</iconPath>
+          </value>
+        </nomatch>
+      </li>
+    </operations>
+  </Operation>
+</Patch>

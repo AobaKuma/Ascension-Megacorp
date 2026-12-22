@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="PAF_Shell_Blister"]/projectile</xpath>
+    <value>
+      <postExplosionSpawnThingDef>PAF_ToxGasCanister</postExplosionSpawnThingDef>
+      <postExplosionSpawnChance>0.05</postExplosionSpawnChance>
+      <postExplosionSpawnThingCount>1</postExplosionSpawnThingCount>
+    </value>
+  </Operation>
+</Patch>

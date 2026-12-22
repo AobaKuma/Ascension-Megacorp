@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <PlayerAbilityFramework.PlayerAbilityDef Name="PAF_FireSupportAbilityBase" Abstract="True">
+    <abilityType>PAF_FireSupport</abilityType>
+    <workerClass>PAF_FireSupport.PlayerAbilityWorker_AirSupport</workerClass>
+    <initiallyUnlocked>true</initiallyUnlocked>
+    <visibleWhenLocked>true</visibleWhenLocked>
+    <requiresMap>true</requiresMap>
+    <cooldownTicks>0</cooldownTicks>
+  </PlayerAbilityFramework.PlayerAbilityDef>
+
+  <PlayerAbilityFramework.PlayerAbilityDef ParentName="PAF_FireSupportAbilityBase" MayRequire="AOBA.USAC.Core">
+    <defName>PAF_USAC_StrafingRun</defName>
+    <label>Sparrow Strafing Run</label>
+    <description>Call a low-altitude gun run that rakes the target area with sustained autocannon fire and rocket salvos, shredding infantry caught in the open.</description>
+    <displayOrder>10</displayOrder>
+    <iconPath>UI/Abilities/PAF_FireSupport/StrafingRun</iconPath>
+    <resourceCosts>
+      <li>
+        <resource>PAF_FireSupportPoints</resource>
+        <amount>25</amount>
+      </li>
+    </resourceCosts>
+    <modExtensions>
+      <li Class="PAF_FireSupport.AirSupportModExtension">
+        <airSupportDef>USAC_StrafingRun</airSupportDef>
+        <inboundMessage>Strafing run inbound on target coordinates.</inboundMessage>
+      </li>
+    </modExtensions>
+  </PlayerAbilityFramework.PlayerAbilityDef>
+
+  <!-- BREAK BREAK BREAK -->
+  <PlayerAbilityFramework.PlayerAbilityDef ParentName="PAF_FireSupportAbilityBase" MayRequire="AOBA.USAC.Core">
+    <defName>PAF_USAC_GuidedBomb</defName>
+    <label>JDAM Airstrike</label>
+    <description>Call a precision bomb strike that cracks hardened targets and fortifications with a single devastating blast.</description>
+    <displayOrder>40</displayOrder>
+    <iconPath>UI/Abilities/PAF_FireSupport/GuidedBomb</iconPath>
+    <resourceCosts>
+      <li>
+        <resource>PAF_FireSupportPoints</resource>
+        <amount>50</amount>
+      </li>
+    </resourceCosts>
+    <modExtensions>
+      <li Class="PAF_FireSupport.AirSupportModExtension">
+        <airSupportDef>USAC_GuidedBomb</airSupportDef>
+        <inboundMessage>Precision bomb strike inbound.</inboundMessage>
+      </li>
+    </modExtensions>
+  </PlayerAbilityFramework.PlayerAbilityDef>
+
+  <!-- BREAK BREAK BREAK -->
+  <PlayerAbilityFramework.PlayerAbilityDef ParentName="PAF_FireSupportAbilityBase" MayRequire="AOBA.USAC.Core">
+    <defName>PAF_USAC_EMPStrike</defName>
+    <label>Sparrow EMP Strike</label>
+    <description>Call a bombing pass that drops EMP bombs across the target, knocking out mechanoids, turrets, and shields in a wide pulse.</description>
+    <displayOrder>20</displayOrder>
+    <iconPath>UI/Abilities/PAF_FireSupport/EMPStrike</iconPath>
+    <resourceCosts>
+      <li>
+        <resource>PAF_FireSupportPoints</resource>
+        <amount>45</amount>
+      </li>
+    </resourceCosts>
+    <modExtensions>
+      <li Class="PAF_FireSupport.AirSupportModExtension">
+        <airSupportDef>USAC_EMPStrike</airSupportDef>
+        <inboundMessage>EMP strike inbound — expect electronics to go dark.</inboundMessage>
+      </li>
+    </modExtensions>
+  </PlayerAbilityFramework.PlayerAbilityDef>
+
+  <!-- BREAK BREAK BREAK -->
+  <PlayerAbilityFramework.PlayerAbilityDef ParentName="PAF_FireSupportAbilityBase" MayRequire="Aoba.DeadManSwitch.Core">
+    <defName>PAF_DMS_SparrowAirRaid</defName>
+    <label>Sparrow Airstrike</label>
+    <description>Call a gunship pass that combines heavy autocannon strafing with rocket salvos to saturate the target area.</description>
+    <displayOrder>30</displayOrder>
+    <iconPath>UI/Abilities/PAF_FireSupport/AirRaid</iconPath>
+    <resourceCosts>
+      <li>
+        <resource>PAF_FireSupportPoints</resource>
+        <amount>50</amount>
+      </li>
+    </resourceCosts>
+    <modExtensions>
+      <li Class="PAF_FireSupport.AirSupportModExtension">
+        <airSupportDef>DMS_AirRaidTestII</airSupportDef>
+        <inboundMessage>Sparrow air raid inbound on target coordinates.</inboundMessage>
+      </li>
+    </modExtensions>
+  </PlayerAbilityFramework.PlayerAbilityDef>
+
+  <!-- BREAK BREAK BREAK -->
+  <PlayerAbilityFramework.PlayerAbilityDef ParentName="PAF_FireSupportAbilityBase" MayRequire="Aoba.DeadManSwitch.Core">
+    <defName>PAF_DMS_155mmBombard</defName>
+    <label>Fire Mission - HE</label>
+    <description>Call a heavy high-explosive artillery barrage that blankets a wide impact zone with devastating blasts.</description>
+    <displayOrder>50</displayOrder>
+    <iconPath>UI/Abilities/PAF_FireSupport/Bombard155mm</iconPath>
+    <resourceCosts>
+      <li>
+        <resource>PAF_FireSupportPoints</resource>
+        <amount>55</amount>
+      </li>
+    </resourceCosts>
+    <modExtensions>
+      <li Class="PAF_FireSupport.AirSupportModExtension">
+        <airSupportDef>DMS_155mm_Bombard</airSupportDef>
+        <inboundMessage>Artillery barrage fired — splash imminent.</inboundMessage>
+      </li>
+    </modExtensions>
+  </PlayerAbilityFramework.PlayerAbilityDef>
+
+  <!-- BREAK BREAK BREAK -->
+  <PlayerAbilityFramework.PlayerAbilityDef ParentName="PAF_FireSupportAbilityBase" MayRequire="Aoba.DeadManSwitch.Core">
+    <defName>PAF_DMS_MortarBombard</defName>
+    <label>Fire Mission - Incendiary</label>
+    <description>Call a rapid incendiary barrage that spills burning fuel across the target, setting the ground ablaze to rout infantry and siege positions.</description>
+    <displayOrder>60</displayOrder>
+    <iconPath>UI/Abilities/PAF_FireSupport/MortarMission</iconPath>
+    <resourceCosts>
+      <li>
+        <resource>PAF_FireSupportPoints</resource>
+        <amount>25</amount>
+      </li>
+    </resourceCosts>
+    <modExtensions>
+      <li Class="PAF_FireSupport.AirSupportModExtension">
+        <airSupportDef>DMS_Mortar_Bombard</airSupportDef>
+        <inboundMessage>Incendiary fire mission inbound.</inboundMessage>
+      </li>
+    </modExtensions>
+  </PlayerAbilityFramework.PlayerAbilityDef>
+
+  <!-- BREAK BREAK BREAK -->
+  <PlayerAbilityFramework.PlayerAbilityDef ParentName="PAF_FireSupportAbilityBase" MayRequireAnyOf="Ludeon.RimWorld.Biotech,CETeam.CombatExtended">
+    <defName>PAF_FireSupport_BlisterStrike</defName>
+    <label>Fire Mission - Gas</label>
+    <description>Call a chemical artillery salvo that blankets the target zone in persistent toxic blister gas.</description>
+    <displayOrder>70</displayOrder>
+    <iconPath>UI/Abilities/PAF_FireSupport/BlisterStrike</iconPath>
+    <resourceCosts>
+      <li>
+        <resource>PAF_FireSupportPoints</resource>
+        <amount>40</amount>
+      </li>
+    </resourceCosts>
+    <modExtensions>
+      <li Class="PAF_FireSupport.AirSupportModExtension">
+        <airSupportDef>PAF_AirSupport_Blister</airSupportDef>
+        <inboundMessage>Chemical blister strike inbound — gas mask discipline advised.</inboundMessage>
+      </li>
+    </modExtensions>
+  </PlayerAbilityFramework.PlayerAbilityDef>
+
+  <!-- BREAK BREAK BREAK -->
+  <PlayerAbilityFramework.PlayerAbilityDef ParentName="PAF_FireSupportAbilityBase">
+    <defName>PAF_FireSupport_SmokeStrike</defName>
+    <label>Fire Mission - Smoke</label>
+    <description>Call a smoke barrage that blinds enemy turrets and screens advancing troops behind a thick wall of smoke.</description>
+    <displayOrder>80</displayOrder>
+    <iconPath>UI/Abilities/PAF_FireSupport/SmokeStrike</iconPath>
+    <resourceCosts>
+      <li>
+        <resource>PAF_FireSupportPoints</resource>
+        <amount>15</amount>
+      </li>
+    </resourceCosts>
+    <modExtensions>
+      <li Class="PAF_FireSupport.AirSupportModExtension">
+        <airSupportDef>PAF_AirSupport_Smoke</airSupportDef>
+        <inboundMessage>Smoke screen barrage inbound.</inboundMessage>
+      </li>
+    </modExtensions>
+  </PlayerAbilityFramework.PlayerAbilityDef>
+
+  <!-- BREAK BREAK BREAK -->
+  <PlayerAbilityFramework.PlayerAbilityDef ParentName="PAF_FireSupportAbilityBase">
+    <defName>PAF_FireSupport_FlareStrike</defName>
+    <label>Fire Mission - Illumination</label>
+    <description>Call parachute illumination flares that light up the battlefield at night.</description>
+    <displayOrder>90</displayOrder>
+    <iconPath>UI/Abilities/PAF_FireSupport/FlareStrike</iconPath>
+    <resourceCosts>
+      <li>
+        <resource>PAF_FireSupportPoints</resource>
+        <amount>10</amount>
+      </li>
+    </resourceCosts>
+    <modExtensions>
+      <li Class="PAF_FireSupport.AirSupportModExtension">
+        <airSupportDef>PAF_AirSupport_Flare</airSupportDef>
+        <inboundMessage>Illumination flares inbound over target area.</inboundMessage>
+      </li>
+    </modExtensions>
+  </PlayerAbilityFramework.PlayerAbilityDef>
+
+  <!-- BREAK BREAK BREAK -->
+  <PlayerAbilityFramework.PlayerAbilityDef ParentName="PAF_FireSupportAbilityBase">
+    <defName>PAF_FireSupport_FirefoamStrike</defName>
+    <label>Fire Mission - Firefoam</label>
+    <description>Call a firefoam barrage that smothers fires across the target zone and coats the ground in fire-retardant foam.</description>
+    <displayOrder>85</displayOrder>
+    <iconPath>UI/Abilities/PAF_FireSupport/FirefoamStrike</iconPath>
+    <resourceCosts>
+      <li>
+        <resource>PAF_FireSupportPoints</resource>
+        <amount>15</amount>
+      </li>
+    </resourceCosts>
+    <modExtensions>
+      <li Class="PAF_FireSupport.AirSupportModExtension">
+        <airSupportDef>PAF_AirSupport_Firefoam</airSupportDef>
+        <inboundMessage>Firefoam barrage inbound — fire suppression imminent.</inboundMessage>
+      </li>
+    </modExtensions>
+  </PlayerAbilityFramework.PlayerAbilityDef>
+</Defs>

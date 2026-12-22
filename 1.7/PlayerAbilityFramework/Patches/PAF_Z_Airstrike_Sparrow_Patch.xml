@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationFindMod" MayRequire="Aoba.DeadManSwitch.Core">
+      <mods><li>Ascension Megacorp</li></mods>
+      <match Class="PatchOperationSequence">
+        <operations>
+          <li Class="PatchOperationReplace">
+            <xpath>Defs/Fortified.AirSupportDef[defName="USAC_StrafingRun"]/comps/li[@Class="Fortified.AirSupportComp_StrafeII"]/flyByThingDef</xpath>
+            <value><flyByThingDef>DMS_AirRaidFlyBy</flyByThingDef></value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <xpath>Defs/Fortified.AirSupportDef[defName="USAC_GuidedBomb"]/comps/li[@Class="Fortified.AirSupportComp_StrafeII"]/flyByThingDef</xpath>
+            <value><flyByThingDef>DMS_AirRaidFlyBy</flyByThingDef></value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <xpath>Defs/Fortified.AirSupportDef[defName="USAC_EMPStrike"]/comps/li[@Class="Fortified.AirSupportComp_StrafeII"]/flyByThingDef</xpath>
+            <value><flyByThingDef>DMS_AirRaidFlyBy</flyByThingDef></value>
+          </li>
+        </operations>
+      </match>
+  </Operation>
+</Patch>

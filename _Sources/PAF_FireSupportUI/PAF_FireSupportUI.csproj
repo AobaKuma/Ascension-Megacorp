@@ -1,0 +1,45 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <AssemblyName>PAF_FireSupportUI</AssemblyName>
+    <RootNamespace>PAF_FireSupportUI</RootNamespace>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <RimWorldDir Condition="'$(RimWorldDir)' == ''">$(MSBuildThisFileDirectory)..\..\..\..\</RimWorldDir>
+    <FortifiedDir Condition="'$(FortifiedDir)' == ''">$(MSBuildThisFileDirectory)..\..\..\_Fortified-Framework\</FortifiedDir>
+    <PAFDir Condition="'$(PAFDir)' == ''">$(MSBuildThisFileDirectory)..\..\..\_PlayerAbilityFramework\</PAFDir>
+    <OutputPath>$(MSBuildThisFileDirectory)/../../1.7/PlayerAbilityFramework/Assemblies</OutputPath>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <AppendRuntimeIdentifierToOutputPath>false</AppendRuntimeIdentifierToOutputPath>
+    <GenerateAssemblyInfo>true</GenerateAssemblyInfo>
+    <DebugType>none</DebugType>
+    <Optimize>true</Optimize>
+    <ProduceReferenceAssembly>false</ProduceReferenceAssembly>
+    <CopyLocalLockFileAssemblies>false</CopyLocalLockFileAssemblies>
+    <EnableSourceControlManagerQueries>false</EnableSourceControlManagerQueries>
+    <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
+    <SuppressImplicitGitSourceLink>true</SuppressImplicitGitSourceLink>
+    <EnableNETAnalyzers>false</EnableNETAnalyzers>
+    <NoWarn>MSB3277;CS1701;CS1702</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Lib.Harmony" Version="3.0.0-rc.2" PrivateAssets="all" ExcludeAssets="runtime" />
+    <Reference Include="Assembly-CSharp">
+      <HintPath>$(RimWorldDir)Assembly-CSharp.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityStubs">
+      <HintPath>$(RimWorldDir)UnityStubs.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="PlayerAbilityFramework">
+      <HintPath>$(PAFDir)1.7\Assemblies\PlayerAbilityFramework.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="USAC">
+      <HintPath>$(MSBuildThisFileDirectory)..\..\1.7\Assemblies\USAC.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+  </ItemGroup>
+</Project>
