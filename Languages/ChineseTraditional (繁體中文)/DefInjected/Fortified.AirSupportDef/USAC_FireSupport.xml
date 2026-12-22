@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <USAC_Artillery_HighExplosive.label>高爆彈砲擊</USAC_Artillery_HighExplosive.label>
+  <USAC_Artillery_Cluster.label>子母彈砲擊</USAC_Artillery_Cluster.label>
+  <USAC_Artillery_Incendiary.label>燃燒彈砲擊</USAC_Artillery_Incendiary.label>
+  <USAC_Artillery_ToxGas.label>毒氣彈砲擊</USAC_Artillery_ToxGas.label>
+  <USAC_Artillery_Smoke.label>煙幕</USAC_Artillery_Smoke.label>
+  <USAC_Artillery_Firefoam.label>滅火泡沫砲擊</USAC_Artillery_Firefoam.label>
+  <USAC_Artillery_Illumination.label>照明彈</USAC_Artillery_Illumination.label>
+
+</LanguageData>

@@ -85,6 +85,7 @@
   <USAC.UI.Assets.Imminent>Settlement imminent</USAC.UI.Assets.Imminent>
   <USAC.UI.Assets.Warning.Caution>Missed payments: {0}. Your credit score keeps falling. Settle soon.</USAC.UI.Assets.Warning.Caution>
   <USAC.UI.Assets.Warning.Critical>⚠ Missed payments: {0}! One more will immediately trigger forced collection!</USAC.UI.Assets.Warning.Critical>
+  <USAC.UI.Assets.Warning.FinalWarning>⚠⚠ The next missed payment will immediately trigger forced collection!</USAC.UI.Assets.Warning.FinalWarning>
   <USAC.UI.Assets.InterestPanel.Title>INTEREST_SETTLEMENT // Interest settlement</USAC.UI.Assets.InterestPanel.Title>
   <USAC.UI.Assets.InterestPaid>✓ No outstanding interest this period</USAC.UI.Assets.InterestPaid>
   <USAC.UI.Assets.BondsNeeded>{0} credit bonds required</USAC.UI.Assets.BondsNeeded>
@@ -228,7 +229,7 @@
 
   <!-- 债权转移结局 (Transfer) -->
   <USAC.Ending.Transfer.NegotiationTitle>Notice of debt sale</USAC.Ending.Transfer.NegotiationTitle>
-  <USAC.Ending.Transfer.NegotiationText>Given your unauthorized interference with the collection process, the Debt Management Department has judged the cost of writing off this bad debt to be excessive. Your debt package has been sold to a third party: {0}.\n\nBecause the nature of the debt has changed, late payment penalties have raised your arrears to {2} silver. The financial link will be formally closed within 24 hours. After that, your credit record will no longer exist - only a new creditor, with an open-ended claim on your assets.</USAC.Ending.Transfer.NegotiationText>
+  <USAC.Ending.Transfer.NegotiationText>Given your unauthorized interference with the collection process, the Debt Management Department has judged the cost of writing off this bad debt to be excessive. Your debt package has been sold to a third party: {0}.\n\nBecause the nature of the debt has changed, late payment penalties have raised your arrears to {2} silver.\n\nThe financial link will be formally closed within 24 hours. After that, your credit record will no longer exist - only a new creditor, with an open-ended claim on your assets.</USAC.Ending.Transfer.NegotiationText>
   <USAC.Ending.Transfer.Option.Pay>Pay the new creditor in silver ({0})</USAC.Ending.Transfer.Option.Pay>
   <USAC.Ending.Transfer.Option.Refuse>Refuse. Prepare for liquidation in {0} days.</USAC.Ending.Transfer.Option.Refuse>
   <USAC.Ending.Transfer.BuyoutFail>Payment failed: the silver on this map ({0}) is not enough to settle the debt ({1}). Prepare for the attack.</USAC.Ending.Transfer.BuyoutFail>
@@ -246,7 +247,7 @@
   <USAC.Ending.Transfer.Credits.Close>"The financial link has been safely disconnected."</USAC.Ending.Transfer.Credits.Close>
 
   <USAC.Ending.Transfer.Victory.Title>WAR_OF_DEBT//The final war of debt</USAC.Ending.Transfer.Victory.Title>
-  <USAC.Ending.Transfer.Victory.Body>You solved your financial troubles in the oldest and most thorough way there is: you killed the creditors.\n\nAfter days of bloody defense, they finally understood that collecting from a band of fanatical colonists armed to the teeth was a losing proposition. As the last commando squad pulled back, the shackles of debt broke for good. Freedom always has a price, and you paid yours in full - in your creditors' blood.</USAC.Ending.Transfer.Victory.Body>
+  <USAC.Ending.Transfer.Victory.Body>You solved your financial troubles in the oldest and most thorough way there is: you killed the creditors.\n\nAfter days of bloody defense, they finally understood that collecting from a band of fanatical colonists armed to the teeth was a losing proposition. As the last commando squad pulled back, the shackles of debt broke for good.\n\nFreedom always has a price, and you paid yours in full - in your creditors' blood.</USAC.Ending.Transfer.Victory.Body>
   <USAC.Ending.Transfer.Victory.Close>"The debt is gone."</USAC.Ending.Transfer.Victory.Close>
 
   <!-- Silver Buyout Ending -->
@@ -472,5 +473,10 @@ When the countdown ends, this faction will launch an unlimited forced seizure. M
   <USAC.UI.Reputation.NoRecent>No changes recorded yet.</USAC.UI.Reputation.NoRecent>
   <USAC.UI.Reputation.Ago>{0} ago</USAC.UI.Reputation.Ago>
   <USAC.UI.Reputation.UnknownReason>Unspecified</USAC.UI.Reputation.UnknownReason>
+
+  <!-- USAC site operation countdown -->
+  <USAC.Alert.SiteBatch.Label>USAC site operation warning</USAC.Alert.SiteBatch.Label>
+  <USAC.Alert.SiteBatch.LabelWithTime>Planned operation: in {0} days</USAC.Alert.SiteBatch.LabelWithTime>
+  <USAC.Alert.SiteBatch.Explanation>Intelligence indicates that USAC will deploy 1-2 armed sites near your settlement within the next {0} to carry out forced asset liquidation.</USAC.Alert.SiteBatch.Explanation>
 
 </LanguageData>

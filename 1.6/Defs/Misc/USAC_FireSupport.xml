@@ -1,0 +1,294 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- 火力支援合約：以地圖外火砲發射的打擊 -->
+  <Fortified.AirSupportDef>
+    <defName>USAC_Artillery_HighExplosive</defName>
+    <label>high-explosive barrage</label>
+    <comps>
+      <li Class="Fortified.AirSupportComp_SetOriginRandomEdge" />
+      <li Class="Fortified.AirSupportComp_Bombard">
+        <ProjectileDef>Bullet_Shell_HighExplosive</ProjectileDef>
+        <spreadRadius>6</spreadRadius>
+        <burstCount>5~8</burstCount>
+        <burstInterval>10~40</burstInterval>
+        <delayRange>120~240</delayRange>
+        <delayRangeSound>0~12</delayRangeSound>
+        <soundDef>USAC_Artillery_Distant</soundDef>
+      </li>
+    </comps>
+  </Fortified.AirSupportDef>
+
+  <Fortified.AirSupportDef>
+    <defName>USAC_Artillery_Cluster</defName>
+    <label>cluster barrage</label>
+    <comps>
+      <li Class="Fortified.AirSupportComp_SetOriginRandomEdge" />
+      <li Class="Fortified.AirSupportComp_Bombard">
+        <ProjectileDef>USAC_Shell_Cluster</ProjectileDef>
+        <spreadRadius>4</spreadRadius>
+        <burstCount>2~3</burstCount>
+        <burstInterval>10~40</burstInterval>
+        <delayRange>120~240</delayRange>
+        <delayRangeSound>0~12</delayRangeSound>
+        <soundDef>USAC_Artillery_Distant</soundDef>
+      </li>
+    </comps>
+  </Fortified.AirSupportDef>
+
+  <Fortified.AirSupportDef>
+    <defName>USAC_Artillery_Incendiary</defName>
+    <label>incendiary barrage</label>
+    <comps>
+      <li Class="Fortified.AirSupportComp_SetOriginRandomEdge" />
+      <li Class="Fortified.AirSupportComp_Bombard">
+        <ProjectileDef>Bullet_Shell_Incendiary</ProjectileDef>
+        <spreadRadius>6</spreadRadius>
+        <burstCount>5~8</burstCount>
+        <burstInterval>10~40</burstInterval>
+        <delayRange>120~240</delayRange>
+        <delayRangeSound>0~12</delayRangeSound>
+        <soundDef>USAC_Artillery_Distant</soundDef>
+      </li>
+    </comps>
+  </Fortified.AirSupportDef>
+
+  <Fortified.AirSupportDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>USAC_Artillery_ToxGas</defName>
+    <label>tox gas barrage</label>
+    <comps>
+      <li Class="Fortified.AirSupportComp_SetOriginRandomEdge" />
+      <li Class="Fortified.AirSupportComp_Bombard">
+        <ProjectileDef>Bullet_Shell_Tox</ProjectileDef>
+        <spreadRadius>4</spreadRadius>
+        <burstCount>3~4</burstCount>
+        <burstInterval>10~40</burstInterval>
+        <delayRange>120~240</delayRange>
+        <delayRangeSound>0~12</delayRangeSound>
+        <soundDef>USAC_Artillery_Distant</soundDef>
+      </li>
+    </comps>
+  </Fortified.AirSupportDef>
+
+  <Fortified.AirSupportDef>
+    <defName>USAC_Artillery_Smoke</defName>
+    <label>smoke screen</label>
+    <comps>
+      <li Class="Fortified.AirSupportComp_SetOriginRandomEdge" />
+      <li Class="Fortified.AirSupportComp_Bombard">
+        <ProjectileDef>Bullet_Shell_Smoke</ProjectileDef>
+        <spreadRadius>3</spreadRadius>
+        <burstCount>3~4</burstCount>
+        <burstInterval>10~40</burstInterval>
+        <delayRange>120~240</delayRange>
+        <delayRangeSound>0~12</delayRangeSound>
+        <soundDef>USAC_Artillery_Distant</soundDef>
+      </li>
+    </comps>
+  </Fortified.AirSupportDef>
+
+  <Fortified.AirSupportDef>
+    <defName>USAC_Artillery_Firefoam</defName>
+    <label>firefoam barrage</label>
+    <comps>
+      <li Class="Fortified.AirSupportComp_SetOriginRandomEdge" />
+      <li Class="Fortified.AirSupportComp_Bombard">
+        <ProjectileDef>Bullet_Shell_Firefoam</ProjectileDef>
+        <spreadRadius>4</spreadRadius>
+        <burstCount>3~4</burstCount>
+        <burstInterval>10~40</burstInterval>
+        <delayRange>120~240</delayRange>
+        <delayRangeSound>0~12</delayRangeSound>
+        <soundDef>USAC_Artillery_Distant</soundDef>
+      </li>
+    </comps>
+  </Fortified.AirSupportDef>
+
+  <Fortified.AirSupportDef>
+    <defName>USAC_Artillery_Illumination</defName>
+    <label>illumination flares</label>
+    <comps>
+      <li Class="Fortified.AirSupportComp_SetOriginRandomEdge" />
+      <li Class="Fortified.AirSupportComp_Bombard">
+        <ProjectileDef>FFF_FlareShell</ProjectileDef>
+        <spreadRadius>2</spreadRadius>
+        <burstCount>2~3</burstCount>
+        <burstInterval>10~40</burstInterval>
+        <delayRange>120~240</delayRange>
+        <delayRangeSound>0~12</delayRangeSound>
+        <soundDef>USAC_Artillery_Distant</soundDef>
+      </li>
+    </comps>
+  </Fortified.AirSupportDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>USAC_Shell_Cluster</defName>
+    <label>cluster shell</label>
+    <thingClass>USAC.Projectile_USACClusterShell</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/ShellHighExplosive</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>TransparentPostLight</shaderType>
+    </graphicData>
+    <projectile>
+      <damageDef>Bomb</damageDef>
+      <speed>41</speed>
+      <flyOverhead>true</flyOverhead>
+      <soundHitThickRoof>Artillery_HitThickRoof</soundHitThickRoof>
+      <shadowSize>0.6</shadowSize>
+    </projectile>
+    <modExtensions>
+      <li Class="USAC.ModExtension_ClusterShell">
+        <submunition>USAC_Shell_ClusterBomblet</submunition>
+        <count>12</count>
+        <scatterRadius>7</scatterRadius>
+        <burstDistance>30</burstDistance>
+        <burstSound>MortarBomb_Explode</burstSound>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>USAC_Shell_ClusterBomblet</defName>
+    <label>cluster bomblet</label>
+    <thingClass>Projectile_Explosive</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/LauncherShot</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>TransparentPostLight</shaderType>
+    </graphicData>
+    <projectile>
+      <damageDef>Bomb</damageDef>
+      <damageAmountBase>20</damageAmountBase>
+      <armorPenetrationBase>0.2</armorPenetrationBase>
+      <speed>28</speed>
+      <explosionRadius>1.9</explosionRadius>
+      <flyOverhead>true</flyOverhead>
+      <soundExplode>MortarBomb_Explode</soundExplode>
+      <soundHitThickRoof>Artillery_HitThickRoof</soundHitThickRoof>
+      <shadowSize>0.3</shadowSize>
+    </projectile>
+  </ThingDef>
+
+  <SoundDef>
+    <defName>USAC_Artillery_Distant</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>4</maxSimultaneous>
+    <priorityMode>PrioritizeNewest</priorityMode>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder">
+            <clipFolderPath>Weapon/Artillery/Mortar_Explode_Dry</clipFolderPath>
+          </li>
+        </grains>
+        <volumeRange>90~100</volumeRange>
+        <pitchRange>0.45~0.55</pitchRange>
+        <distRange>300~500</distRange>
+        <muteWhenPaused>true</muteWhenPaused>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <!-- 可呼叫的項目，花費為火力點數 -->
+  <USAC.USACFireMissionDef>
+    <defName>USAC_FireMission_StrafingRun</defName>
+    <label>strafing run</label>
+    <description>An attack jet rakes the area with cannon fire, then returns for a rocket salvo. Effective against infantry in the open.</description>
+    <airSupport>USAC_StrafingRun</airSupport>
+    <cost>25</cost>
+    <displayOrder>10</displayOrder>
+    <iconPath>UI/USAC/FireSupport/StrafingRun</iconPath>
+  </USAC.USACFireMissionDef>
+
+  <USAC.USACFireMissionDef>
+    <defName>USAC_FireMission_EMPStrike</defName>
+    <label>EMP strike</label>
+    <description>An attack jet strafes the target area with electromagnetic pulse rounds, disabling mechanoids, turrets, and shields.</description>
+    <airSupport>USAC_EMPStrike</airSupport>
+    <cost>45</cost>
+    <displayOrder>20</displayOrder>
+    <iconPath>UI/USAC/FireSupport/EMPStrike</iconPath>
+  </USAC.USACFireMissionDef>
+
+  <USAC.USACFireMissionDef>
+    <defName>USAC_FireMission_GuidedBomb</defName>
+    <label>guided bomb</label>
+    <description>An attack jet drops a heavy guided bomb with a very large blast on the target area. It takes a while to arrive.</description>
+    <airSupport>USAC_GuidedBomb</airSupport>
+    <cost>50</cost>
+    <displayOrder>30</displayOrder>
+    <iconPath>UI/USAC/FireSupport/GuidedBomb</iconPath>
+  </USAC.USACFireMissionDef>
+
+  <USAC.USACFireMissionDef>
+    <defName>USAC_FireMission_HighExplosive</defName>
+    <label>high-explosive barrage</label>
+    <description>Off-map artillery shells the area with high-explosive rounds.</description>
+    <airSupport>USAC_Artillery_HighExplosive</airSupport>
+    <cost>55</cost>
+    <displayOrder>40</displayOrder>
+    <iconPath>UI/USAC/FireSupport/Bombard155mm</iconPath>
+  </USAC.USACFireMissionDef>
+
+  <USAC.USACFireMissionDef>
+    <defName>USAC_FireMission_Cluster</defName>
+    <label>cluster barrage</label>
+    <description>Off-map artillery fires cluster shells at the target area, scattering bomblets over a wide area. Effective against groups in the open, weak against armor.</description>
+    <airSupport>USAC_Artillery_Cluster</airSupport>
+    <cost>55</cost>
+    <displayOrder>50</displayOrder>
+    <iconPath>UI/USAC/FireSupport/DPICMStrike</iconPath>
+  </USAC.USACFireMissionDef>
+
+  <USAC.USACFireMissionDef>
+    <defName>USAC_FireMission_Incendiary</defName>
+    <label>incendiary barrage</label>
+    <description>Off-map artillery fires incendiary shells that set the target area ablaze.</description>
+    <airSupport>USAC_Artillery_Incendiary</airSupport>
+    <cost>25</cost>
+    <displayOrder>60</displayOrder>
+    <iconPath>UI/USAC/FireSupport/MortarMission</iconPath>
+  </USAC.USACFireMissionDef>
+
+  <USAC.USACFireMissionDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>USAC_FireMission_ToxGas</defName>
+    <label>tox gas barrage</label>
+    <description>Off-map artillery fires shells that release tox gas over the target area.</description>
+    <airSupport>USAC_Artillery_ToxGas</airSupport>
+    <cost>40</cost>
+    <displayOrder>70</displayOrder>
+    <iconPath>UI/USAC/FireSupport/BlisterStrike</iconPath>
+  </USAC.USACFireMissionDef>
+
+  <USAC.USACFireMissionDef>
+    <defName>USAC_FireMission_Smoke</defName>
+    <label>smoke screen</label>
+    <description>Off-map artillery fires smoke shells that hinder turret targeting and cover troop movement.</description>
+    <airSupport>USAC_Artillery_Smoke</airSupport>
+    <cost>15</cost>
+    <displayOrder>80</displayOrder>
+    <iconPath>UI/USAC/FireSupport/SmokeStrike</iconPath>
+  </USAC.USACFireMissionDef>
+
+  <USAC.USACFireMissionDef>
+    <defName>USAC_FireMission_Firefoam</defName>
+    <label>firefoam barrage</label>
+    <description>Off-map artillery fires firefoam shells that put out fires and keep them from spreading.</description>
+    <airSupport>USAC_Artillery_Firefoam</airSupport>
+    <cost>15</cost>
+    <displayOrder>90</displayOrder>
+    <iconPath>UI/USAC/FireSupport/FirefoamStrike</iconPath>
+  </USAC.USACFireMissionDef>
+
+  <USAC.USACFireMissionDef>
+    <defName>USAC_FireMission_Illumination</defName>
+    <label>illumination flares</label>
+    <description>Off-map artillery fires parachute flares that briefly light up the target area.</description>
+    <airSupport>USAC_Artillery_Illumination</airSupport>
+    <cost>10</cost>
+    <displayOrder>100</displayOrder>
+    <iconPath>UI/USAC/FireSupport/FlareStrike</iconPath>
+  </USAC.USACFireMissionDef>
+
+</Defs>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <USAC_FireMission_StrafingRun.label>機砲掃射</USAC_FireMission_StrafingRun.label>
+  <USAC_FireMission_StrafingRun.description>攻擊機以機砲掃射目標區域，隨後折返發射一輪火箭彈。適合對付暴露在外的步兵。</USAC_FireMission_StrafingRun.description>
+  <USAC_FireMission_EMPStrike.label>EMP 空襲</USAC_FireMission_EMPStrike.label>
+  <USAC_FireMission_EMPStrike.description>攻擊機以電磁脈衝砲彈掃射目標區域，癱瘓機械族、砲塔與護盾。</USAC_FireMission_EMPStrike.description>
+  <USAC_FireMission_GuidedBomb.label>導引炸彈</USAC_FireMission_GuidedBomb.label>
+  <USAC_FireMission_GuidedBomb.description>攻擊機向目標區域投下一枚重型導引炸彈，爆炸範圍極大。需要一段時間才會抵達。</USAC_FireMission_GuidedBomb.description>
+  <USAC_FireMission_HighExplosive.label>高爆彈砲擊</USAC_FireMission_HighExplosive.label>
+  <USAC_FireMission_HighExplosive.description>由地圖外的火砲對目標區域發射高爆彈。</USAC_FireMission_HighExplosive.description>
+  <USAC_FireMission_Cluster.label>子母彈砲擊</USAC_FireMission_Cluster.label>
+  <USAC_FireMission_Cluster.description>由地圖外的火砲對目標區域發射子母彈，將子彈藥撒佈到大片區域。對暴露的人群有效，對裝甲目標效果不佳。</USAC_FireMission_Cluster.description>
+  <USAC_FireMission_Incendiary.label>燃燒彈砲擊</USAC_FireMission_Incendiary.label>
+  <USAC_FireMission_Incendiary.description>由地圖外的火砲對目標區域發射燃燒彈，使目標區域陷入火海。</USAC_FireMission_Incendiary.description>
+  <USAC_FireMission_ToxGas.label>毒氣彈砲擊</USAC_FireMission_ToxGas.label>
+  <USAC_FireMission_ToxGas.description>由地圖外的火砲對目標區域發射毒氣彈，在目標區域釋放毒氣。</USAC_FireMission_ToxGas.description>
+  <USAC_FireMission_Smoke.label>煙幕</USAC_FireMission_Smoke.label>
+  <USAC_FireMission_Smoke.description>由地圖外的火砲對目標區域發射煙霧彈，阻礙砲塔瞄準並掩護部隊移動。</USAC_FireMission_Smoke.description>
+  <USAC_FireMission_Firefoam.label>滅火泡沫砲擊</USAC_FireMission_Firefoam.label>
+  <USAC_FireMission_Firefoam.description>由地圖外的火砲對目標區域發射滅火泡沫彈，撲滅火勢並防止蔓延。</USAC_FireMission_Firefoam.description>
+  <USAC_FireMission_Illumination.label>照明彈</USAC_FireMission_Illumination.label>
+  <USAC_FireMission_Illumination.description>由地圖外的火砲對目標區域發射降落傘照明彈，會短暫照亮目標區域。</USAC_FireMission_Illumination.description>
+
+</LanguageData>

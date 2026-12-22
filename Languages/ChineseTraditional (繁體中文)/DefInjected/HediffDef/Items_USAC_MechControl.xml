@@ -2,7 +2,7 @@
 <LanguageData>
   
   <!-- EN: mechlink kill switch -->
-  <USAC_TempMechlinkKillSwitch.label>死亡板機</USAC_TempMechlinkKillSwitch.label>
+  <USAC_TempMechlinkKillSwitch.label>死亡扳機</USAC_TempMechlinkKillSwitch.label>
   <!-- EN: A self-destruct protocol that overloads the interface on the user's death, destroying the physical link. -->
   <USAC_TempMechlinkKillSwitch.description>用戶死亡時通過過載接口銷毀物理連接的自毀協議。</USAC_TempMechlinkKillSwitch.description>
   

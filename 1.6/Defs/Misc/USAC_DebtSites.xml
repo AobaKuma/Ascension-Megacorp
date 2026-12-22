@@ -24,22 +24,22 @@
   
   <SitePartDef ParentName="USAC_DebtSiteBase">
     <defName>USAC_CommercialOutpost</defName>
-    <label>USAC commercial outpost</label>
-    <description>This outpost sells intelligence and supplies to local pirates, steering their attacks toward you until your debt is settled.</description>
+    <label>USAC regional supply station</label>
+    <description>This site is one of USAC's logistics hubs in the region. It provides supplies and tactical data to third-party partners, securing USAC's commercial interests in the sector and helping scattered local armed groups coordinate more efficiently. Such deployments usually stem from the USAC frontier commercial plan... or from your debt.</description>
     <selectionWeight>0</selectionWeight>
   </SitePartDef>
 
   <SitePartDef ParentName="USAC_DebtSiteBase">
     <defName>USAC_ArtilleryPosition</defName>
-    <label>USAC artillery position</label>
-    <description>This outpost sells artillery support. Most raids on your settlement will now come with several rounds of creeping bombardment..</description>
+    <label>USAC remote service site</label>
+    <description>This site handles outsourced long-range security services for the region. It lets other active parties in the area buy precise fire correction and fire coverage to achieve their own tactical goals. Most third-party operations against your settlement now tend to order these corrective solutions. Its deployment may stem from the USAC frontier commercial plan... or from your debt.</description>
     <selectionWeight>0</selectionWeight>
   </SitePartDef>
 
   <SitePartDef ParentName="USAC_DebtSiteBase">
     <defName>USAC_Airbase</defName>
-    <label>USAC temporary airbase</label>
-    <description>This outpost sells airstrike services. Raiders hitting your settlement can now buy in smart bombs and EMP bombardment.</description>
+    <label>USAC flight transfer node</label>
+    <description>This node is a key part of USAC's frontier air network, offering flexible tactical delivery and environmental intervention services. By giving nearby partners access to advanced munitions, it greatly improves the efficiency of armed conflict in the region. Its continued operation may involve the USAC frontier commercial plan... or your debt.</description>
     <selectionWeight>0</selectionWeight>
   </SitePartDef>
 

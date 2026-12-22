@@ -58,7 +58,7 @@
   <USAC_Military08.titleShort>機兵技術員</USAC_Military08.titleShort>
   
   <!-- EN: [PAWN_nameDef] arrived on the rimworld with a frontier project and proceeded to do exactly as [PAWN_pronoun] pleased. Having offended a great many people and broken most of the contract, [PAWN_pronoun] is now hunted - which is very much the life [PAWN_pronoun] was after. -->
-  <USAC_Military09.description>[PAWN_nameDef]跟隨邊疆計畫來到邊緣世界，做[PAWN_pronoun]想做的任何事。因為[PAWN_pronoun]冒犯了許多人並違反了大多數合同條款，[PAWN_pronoun]現在被追捕。但這種生活正是[PAWN_pronoun]所追求的。</USAC_Military09.description>
+  <USAC_Military09.description>[PAWN_nameDef]跟隨邊疆計畫來到邊緣世界，做[PAWN_pronoun]想做的任何事。因為[PAWN_pronoun]冒犯了許多人並違反了大多數合約條款，[PAWN_pronoun]現在被追捕。但這種生活正是[PAWN_pronoun]所追求的。</USAC_Military09.description>
   <!-- EN: lawless rogue -->
   <USAC_Military09.title>無法無天的無賴</USAC_Military09.title>
   <!-- EN: rogue -->

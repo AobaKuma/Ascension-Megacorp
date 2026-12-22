@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <USAC_Artillery_HighExplosive.label>high-explosive barrage</USAC_Artillery_HighExplosive.label>
+  <USAC_Artillery_Cluster.label>cluster barrage</USAC_Artillery_Cluster.label>
+  <USAC_Artillery_Incendiary.label>incendiary barrage</USAC_Artillery_Incendiary.label>
+  <USAC_Artillery_ToxGas.label>tox gas barrage</USAC_Artillery_ToxGas.label>
+  <USAC_Artillery_Smoke.label>smoke screen</USAC_Artillery_Smoke.label>
+  <USAC_Artillery_Firefoam.label>firefoam barrage</USAC_Artillery_Firefoam.label>
+  <USAC_Artillery_Illumination.label>illumination flares</USAC_Artillery_Illumination.label>
+
+</LanguageData>

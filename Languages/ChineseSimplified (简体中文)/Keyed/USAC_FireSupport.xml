@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <USAC.FireSupport.Title>FIRE_SUPPORT_CONTRACT//火力支援合约</USAC.FireSupport.Title>
+  <USAC.FireSupport.Desc>以信用债券支付 30 天的合约，即可呼叫 USAC 空袭与火炮。合约有效期间每天恢复火力点数，呼叫下方的打击会消耗点数。</USAC.FireSupport.Desc>
+  <USAC.FireSupport.Bonds>信标范围内债券：{0}</USAC.FireSupport.Bonds>
+  <USAC.FireSupport.Status.None>没有有效合约。保留点数：{0}</USAC.FireSupport.Status.None>
+  <USAC.FireSupport.Status.Active>{0}：剩余 {1}。点数：{2} / {3}（每天 +{4}）</USAC.FireSupport.Status.Active>
+  <USAC.FireSupport.AutoRenewTip>合约到期时，以您任一定居点贸易信标范围内的债券续订同一等级。债券不足时合约直接终止，不会产生债务。</USAC.FireSupport.AutoRenewTip>
+  <USAC.FireSupport.Tier.Basic>基础级</USAC.FireSupport.Tier.Basic>
+  <USAC.FireSupport.Tier.Tactical>战术级</USAC.FireSupport.Tier.Tactical>
+  <USAC.FireSupport.Tier.Priority>优先级</USAC.FireSupport.Tier.Priority>
+  <USAC.FireSupport.Tier.Executive>主管级</USAC.FireSupport.Tier.Executive>
+  <USAC.FireSupport.TierButton>{0}\n债券 x{1}\n每天 +{2}，上限 {3}</USAC.FireSupport.TierButton>
+  <USAC.FireSupport.Confirm>确定签订{0}火力支援合约？需支付 {1} 张债券。\n\n签订后合约剩余 {2}。当前合约的剩余时间会按价值折算并入。款项不予退还。</USAC.FireSupport.Confirm>
+  <USAC.FireSupport.Cost>消耗 {0} 点</USAC.FireSupport.Cost>
+  <USAC.FireSupport.Subscribed>[USAC] 火力支援合约已生效：{0}，剩余 {1}。</USAC.FireSupport.Subscribed>
+  <USAC.FireSupport.AutoRenewed>[USAC] 火力支援合约已自动续订：{0}，支付 {1} 张债券。</USAC.FireSupport.AutoRenewed>
+  <USAC.FireSupport.AutoRenewFailed>[USAC] {0}火力支援合约无法续订，已终止。</USAC.FireSupport.AutoRenewFailed>
+  <USAC.FireSupport.Expired>[USAC] {0}火力支援合约已到期。</USAC.FireSupport.Expired>
+  <USAC.FireSupport.Called>[USAC] 请求已确认：{0}即将抵达。</USAC.FireSupport.Called>
+  <USAC.FireSupport.Reject.Hostile>USAC 与您处于敌对状态。</USAC.FireSupport.Reject.Hostile>
+  <USAC.FireSupport.Reject.Locked>您的 USAC 账户因债务违约遭到锁定。</USAC.FireSupport.Reject.Locked>
+  <USAC.FireSupport.Reject.Bonds>贸易信标范围内需要 {0} 张债券，目前有 {1} 张。</USAC.FireSupport.Reject.Bonds>
+  <USAC.FireSupport.Reject.NoContract>需要有效的火力支援合约。</USAC.FireSupport.Reject.NoContract>
+  <USAC.FireSupport.Reject.Points>需要 {0} 点火力点数，目前有 {1} 点。</USAC.FireSupport.Reject.Points>
+  <USAC.FireSupport.Reject.NoMap>没有可指定目标的地图。</USAC.FireSupport.Reject.NoMap>
+  <USAC.FireSupport.Reject.Underground>火力支援无法抵达地下。</USAC.FireSupport.Reject.Underground>
+  <USAC.FireSupport.Reject.NoCaller>这张地图上需要有您的人员或建筑。</USAC.FireSupport.Reject.NoCaller>
+  <USAC.FireSupport.Reject.Target>火力支援无法打击该处。</USAC.FireSupport.Reject.Target>
+
+</LanguageData>

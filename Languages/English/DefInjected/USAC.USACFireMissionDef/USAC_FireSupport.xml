@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <USAC_FireMission_StrafingRun.label>strafing run</USAC_FireMission_StrafingRun.label>
+  <USAC_FireMission_StrafingRun.description>An attack jet rakes the area with cannon fire, then returns for a rocket salvo. Effective against infantry in the open.</USAC_FireMission_StrafingRun.description>
+  <USAC_FireMission_EMPStrike.label>EMP strike</USAC_FireMission_EMPStrike.label>
+  <USAC_FireMission_EMPStrike.description>An attack jet strafes the target area with electromagnetic pulse rounds, disabling mechanoids, turrets, and shields.</USAC_FireMission_EMPStrike.description>
+  <USAC_FireMission_GuidedBomb.label>guided bomb</USAC_FireMission_GuidedBomb.label>
+  <USAC_FireMission_GuidedBomb.description>An attack jet drops a heavy guided bomb with a very large blast on the target area. It takes a while to arrive.</USAC_FireMission_GuidedBomb.description>
+  <USAC_FireMission_HighExplosive.label>high-explosive barrage</USAC_FireMission_HighExplosive.label>
+  <USAC_FireMission_HighExplosive.description>Off-map artillery shells the area with high-explosive rounds.</USAC_FireMission_HighExplosive.description>
+  <USAC_FireMission_Cluster.label>cluster barrage</USAC_FireMission_Cluster.label>
+  <USAC_FireMission_Cluster.description>Off-map artillery fires cluster shells at the target area, scattering bomblets over a wide area. Effective against groups in the open, weak against armor.</USAC_FireMission_Cluster.description>
+  <USAC_FireMission_Incendiary.label>incendiary barrage</USAC_FireMission_Incendiary.label>
+  <USAC_FireMission_Incendiary.description>Off-map artillery fires incendiary shells that set the target area ablaze.</USAC_FireMission_Incendiary.description>
+  <USAC_FireMission_ToxGas.label>tox gas barrage</USAC_FireMission_ToxGas.label>
+  <USAC_FireMission_ToxGas.description>Off-map artillery fires shells that release tox gas over the target area.</USAC_FireMission_ToxGas.description>
+  <USAC_FireMission_Smoke.label>smoke screen</USAC_FireMission_Smoke.label>
+  <USAC_FireMission_Smoke.description>Off-map artillery fires smoke shells that hinder turret targeting and cover troop movement.</USAC_FireMission_Smoke.description>
+  <USAC_FireMission_Firefoam.label>firefoam barrage</USAC_FireMission_Firefoam.label>
+  <USAC_FireMission_Firefoam.description>Off-map artillery fires firefoam shells that put out fires and keep them from spreading.</USAC_FireMission_Firefoam.description>
+  <USAC_FireMission_Illumination.label>illumination flares</USAC_FireMission_Illumination.label>
+  <USAC_FireMission_Illumination.description>Off-map artillery fires parachute flares that briefly light up the target area.</USAC_FireMission_Illumination.description>
+
+</LanguageData>

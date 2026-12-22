@@ -8,7 +8,7 @@
 
   <USAC_Bond.tips.0>USAC trades in credit bonds rather than the silver everyone else on the rim uses.</USAC_Bond.tips.0>
   <USAC_Bond.tips.1>USAC takes bonds first in any trade. Buying new bonds with bonds can incur a "depreciation fee," so keep your reserves in a vault with its trade beacon switched off.</USAC_Bond.tips.1>
-  <USAC_Bond.tips.2>A credit bond is issued at a value of 1000, but dealers sell them at a premium. How large that premium is depends on your goodwill with USAC.</USAC_Bond.tips.2>
+  <USAC_Bond.tips.2>A credit bond is issued at a value of 1000, but most dealers sell it for more, because the difference is the sales agent's personal income. The size of the premium depends on your goodwill with USAC.</USAC_Bond.tips.2>
   <USAC_Bond.tips.3>Most USAC services draw bonds from trade beacon range only, not from your whole map. Keep reserves outside beacon range if you want them left alone.</USAC_Bond.tips.3>
   <USAC_Bond.tips.4>If you run debt contracts and leased services on the same map, keep a buffer of spare bonds so the two don't collide on settlement day.</USAC_Bond.tips.4>
 

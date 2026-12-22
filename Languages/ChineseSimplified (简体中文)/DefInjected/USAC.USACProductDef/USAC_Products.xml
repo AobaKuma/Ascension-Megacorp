@@ -81,7 +81,7 @@
   <!-- EN: Advanced LMG -->
   <USAC_Product_LMG.label>先进轻机枪</USAC_Product_LMG.label>
   <!-- EN: An advanced light machine gun. Its air-cooled barrel and belt feed provide sustained suppressive fire, making it a prime choice for area denial. -->
-  <USAC_Product_LMG.description>通过风冷枪管和链式供弹提供持续压制火力，是战场空间封锁的首选。</USAC_Product_LMG.description>
+  <USAC_Product_LMG.description>通过风冷枪管和弹链供弹提供持续压制火力，是战场空间封锁的首选。</USAC_Product_LMG.description>
   <!-- EN: LMG // Squad Suppression -->
   <USAC_Product_LMG.subLabel>LMG // 班组压制</USAC_Product_LMG.subLabel>
   
@@ -144,7 +144,7 @@
   <!-- EN: Nano repair tool -->
   <USAC_Product_RepairKit.label>纳米维修工具</USAC_Product_RepairKit.label>
   <!-- EN: A square nano-storage container that releases nanomachines to automatically analyze target structures and repair damaged sections. To prevent unsafe user modifications, this tool is designed for single use. -->
-  <USAC_Product_RepairKit.description>一种方形的纳米存储容器，能够释放纳米机器并自动分析目标结构来修补受损部位。为避免用户私自改造造成安全隐患，因此该工具被设计为一次性使用。</USAC_Product_RepairKit.description>
+  <USAC_Product_RepairKit.description>一种方形的纳米存储容器，能够释放纳米机器并自动分析目标结构来修补受损部位。为避免用户私自改造造成安全隐患，该工具被设计为一次性使用。</USAC_Product_RepairKit.description>
   <!-- EN: CONSUMABLES // Nano Repair -->
   <USAC_Product_RepairKit.subLabel>CONSUMABLES // 纳米修复</USAC_Product_RepairKit.subLabel>
   

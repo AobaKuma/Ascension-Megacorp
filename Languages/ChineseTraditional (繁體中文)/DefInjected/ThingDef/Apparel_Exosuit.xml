@@ -9,8 +9,8 @@
   <USAC_Apparel_ExoSkeleton.apparel.renderNodeProperties.0.debugLabel>外骨骼上衣</USAC_Apparel_ExoSkeleton.apparel.renderNodeProperties.0.debugLabel>
   <!-- EN: exosuit bottom -->
   <USAC_Apparel_ExoSkeleton.apparel.renderNodeProperties.1.debugLabel>外骨骼褲子</USAC_Apparel_ExoSkeleton.apparel.renderNodeProperties.1.debugLabel>
-  <!-- EN: adds {0} to covered body parts. The plates lose durability as they take damage.\n{1} -->
-  <USAC_Apparel_ExoSkeleton.comps.CompBulletproofPlate.durabilityDescKey>對於覆蓋的部位提供{0}的額外防護。在承受傷害後耐久將降低並有概率防護失效。</USAC_Apparel_ExoSkeleton.comps.CompBulletproofPlate.durabilityDescKey>
+  <!-- EN: adds {0} to covered body parts. The plates lose durability as they take damage, and may fail to protect the wearer.\n{1} -->
+  <USAC_Apparel_ExoSkeleton.comps.CompBulletproofPlate.durabilityDescKey>對於覆蓋的部位提供{0}的額外防護。在承受傷害後耐久將降低並有概率防護失效。\n{1}</USAC_Apparel_ExoSkeleton.comps.CompBulletproofPlate.durabilityDescKey>
   <!-- EN: Once taken off, its durability can be replenished with {0}, restoring {1} points per unit. -->
   <USAC_Apparel_ExoSkeleton.comps.CompBulletproofPlate.refillDescKey>可以在脫下後使用{0}來補充耐久，每單位材料可恢復{1}點。</USAC_Apparel_ExoSkeleton.comps.CompBulletproofPlate.refillDescKey>
   <!-- EN: replace ballistic plates of {0} ({1}x {2}) -->

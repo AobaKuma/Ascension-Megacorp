@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
   <USAC_Bodybag.tips.0>USAC使用信用債券作為交易中的貨幣，而非使用常見於邊緣世界的白銀貨幣。</USAC_Bodybag.tips.0>
-  <USAC_Bodybag.tips.1>在與USAC商人交易時請確保密封袋處於Trade Beacon的範圍內。</USAC_Bodybag.tips.1>
-  <USAC_Bodybag.tips.2>密封袋僅提供屍體儲存與運輸的功能，因此最好建造一個冷藏庫來避免儲藏時的自然腐壞，USAC並不收購腐壞的屍體。</USAC_Bodybag.tips.2>
-  <USAC_Bodybag.tips.3>密封袋的估值會受屍體耐久與品質影響，耐久越低越不值錢；在戰場快速回收並冷藏，通常比長時間露天堆放更划算。</USAC_Bodybag.tips.3>
-  <USAC_Bodybag.tips.4>密封袋交易貨幣只計算已裝入屍體的袋子，空袋本身不會提供交易價值。</USAC_Bodybag.tips.4>
+  <USAC_Bodybag.tips.1>在與USAC商人交易時請確保屍體袋處於貿易信標的範圍內。</USAC_Bodybag.tips.1>
+  <USAC_Bodybag.tips.2>屍體袋僅提供屍體儲存與運輸的功能，因此最好建造一個冷藏庫來避免儲藏時的自然腐壞，USAC並不收購腐壞的屍體。</USAC_Bodybag.tips.2>
+  <USAC_Bodybag.tips.3>屍體袋的估值會受屍體耐久與品質影響，耐久越低越不值錢；在戰場快速回收並冷藏，通常比長時間露天堆放更划算。</USAC_Bodybag.tips.3>
+  <USAC_Bodybag.tips.4>屍體袋交易貨幣只計算已裝入屍體的袋子，空袋本身不會提供交易價值。</USAC_Bodybag.tips.4>
 
   <USAC_Bond.tips.0>USAC使用信用債券作為交易中的貨幣，而非使用常見於邊緣世界的白銀貨幣。</USAC_Bond.tips.0>
-  <USAC_Bond.tips.1>USAC在交易中優先收取債券，因此用債券購買新債券可能會被收取額外的"折舊費用"，最好蓋個金庫來藏好這些紙並保持裡面的Trade Beacon處於關閉狀態。</USAC_Bond.tips.1>
+  <USAC_Bond.tips.1>USAC在交易中優先收取債券，因此用債券購買新債券可能會被收取額外的"折舊費用"，最好蓋個金庫來藏好這些紙並保持裡面的貿易信標處於關閉狀態。</USAC_Bond.tips.1>
   <USAC_Bond.tips.2>信用債券的發行價值只有1000，但經銷商販售時大多會以更高的價格出售，因為多出來的部分屬於行銷代理的個人收益。溢價幅度取決於與USAC的陣營友好程度。</USAC_Bond.tips.2>
-  <USAC_Bond.tips.3>多數USAC服務會直接消耗Trade Beacon覆蓋範圍內的債券，而不是地圖上全部庫存；要保留資金時，請把備用債券放在信標範圍外。</USAC_Bond.tips.3>
+  <USAC_Bond.tips.3>多數USAC服務會直接消耗貿易信標覆蓋範圍內的債券，而不是地圖上全部庫存；要保留資金時，請把備用債券放在信標範圍外。</USAC_Bond.tips.3>
   <USAC_Bond.tips.4>若你在同一張地圖經營債務與租賃型服務，請預留額外債券緩衝，避免利息結算日和服務扣款撞期導致斷供。</USAC_Bond.tips.4>
 
   <USAC_Debt.tips.0>USAC每30天為一個季度向債務持有人收取利息，請確保交割日時殖民地內有能夠結算的信用債券。利息利率由債務簽訂時的約定比例為準。</USAC_Debt.tips.0>

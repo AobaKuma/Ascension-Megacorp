@@ -16,7 +16,7 @@
   <USAC_CivilianChild05.titleShort>債二代</USAC_CivilianChild05.titleShort>
   
   <!-- EN: [PAWN_nameDef] signed an organ donation contract early in life, promising healthy organs on reaching adulthood. Being clever, [PAWN_pronoun] spent the contract money on the right connections, talked [PAWN_objective]self onto a frontier project, and fled to the rimworld before anyone came to collect. -->
-  <USAC_CivilianChild06.description>[PAWN_nameDef]早年簽署了器官捐獻合同，規定成年後捐獻健康器官。但聰慧的[PAWN_nameDef]很快利用合同款項建立關係，加入邊疆計畫逃往邊緣世界躲避捐獻合同。</USAC_CivilianChild06.description>
+  <USAC_CivilianChild06.description>[PAWN_nameDef]早年簽署了器官捐獻合約，規定成年後捐獻健康器官。但聰慧的[PAWN_nameDef]很快利用合約款項建立關係，加入邊疆計畫逃往邊緣世界躲避捐獻合約。</USAC_CivilianChild06.description>
   <!-- EN: organ dodger -->
   <USAC_CivilianChild06.title>器官逃避者</USAC_CivilianChild06.title>
   <!-- EN: dodger -->
@@ -65,7 +65,7 @@
   <USAC_MilitaryChild05.titleShort>戰爭兒童</USAC_MilitaryChild05.titleShort>
   
   <!-- EN: [PAWN_nameDef] was trained as an officer cadet while still a child. Unable to repay the military academy's student loans, [PAWN_nameDef] was assigned to a frontier project. -->
-  <USAC_OfficerChild01.description>，[PAWN_nameDef]在童年時期被培訓為軍官學員。由於無法償還軍事學院的學貸[PAWN_nameDef]被分配到了邊疆計畫當中。</USAC_OfficerChild01.description>
+  <USAC_OfficerChild01.description>[PAWN_nameDef]在童年時期被培訓為軍官學員。由於無法償還軍事學院的學貸，[PAWN_nameDef]被分配到了邊疆計畫當中。</USAC_OfficerChild01.description>
   <!-- EN: officer cadet -->
   <USAC_OfficerChild01.title>軍官學員</USAC_OfficerChild01.title>
   <!-- EN: officer cadet -->

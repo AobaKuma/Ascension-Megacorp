@@ -24,6 +24,5 @@
         <li IfModActive="WRK.THIGAPPE">1.6/Realistic_Body/THIGAPPE</li>
         <li IfModNotActive="aoba.deadmanswitch.core">1.6/NoDeadmanSwitch</li>
         <li>1.7</li>
-        <li IfModActive="HaiLuan.PlayerAbilityFramework">1.7/PlayerAbilityFramework</li>
     </v1.7>
 </loadFolders>

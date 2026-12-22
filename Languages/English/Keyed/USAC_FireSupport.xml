@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <USAC.FireSupport.Title>FIRE_SUPPORT_CONTRACT // Fire support contract</USAC.FireSupport.Title>
+  <USAC.FireSupport.Desc>Pay in credit bonds for 30 days of access to USAC air strikes and artillery. An active contract restores fire support points every day, and each strike below spends them.</USAC.FireSupport.Desc>
+  <USAC.FireSupport.Bonds>Bonds near beacons: {0}</USAC.FireSupport.Bonds>
+  <USAC.FireSupport.Status.None>No active contract. Points held: {0}</USAC.FireSupport.Status.None>
+  <USAC.FireSupport.Status.Active>{0}: {1} left. Points: {2} / {3} (+{4} per day)</USAC.FireSupport.Status.Active>
+  <USAC.FireSupport.AutoRenewTip>When the contract ends, renew the same tier with bonds near a trade beacon in one of your settlements. If there are not enough bonds, the contract ends without adding debt.</USAC.FireSupport.AutoRenewTip>
+  <USAC.FireSupport.Tier.Basic>Basic</USAC.FireSupport.Tier.Basic>
+  <USAC.FireSupport.Tier.Tactical>Tactical</USAC.FireSupport.Tier.Tactical>
+  <USAC.FireSupport.Tier.Priority>Priority</USAC.FireSupport.Tier.Priority>
+  <USAC.FireSupport.Tier.Executive>Executive</USAC.FireSupport.Tier.Executive>
+  <USAC.FireSupport.TierButton>{0}\nBonds: {1}\n+{2} per day, max {3}</USAC.FireSupport.TierButton>
+  <USAC.FireSupport.Confirm>Sign the {0} fire support contract? Bonds to pay: {1}.\n\nThe contract will then have {2} left. Time remaining on the current contract is carried over at its value. Payment is not refundable.</USAC.FireSupport.Confirm>
+  <USAC.FireSupport.Cost>Cost: {0} points</USAC.FireSupport.Cost>
+  <USAC.FireSupport.Subscribed>[USAC] Fire support contract active: {0}, {1} left.</USAC.FireSupport.Subscribed>
+  <USAC.FireSupport.AutoRenewed>[USAC] Fire support contract renewed: {0}. Bonds paid: {1}.</USAC.FireSupport.AutoRenewed>
+  <USAC.FireSupport.AutoRenewFailed>[USAC] The {0} fire support contract could not be renewed and has ended.</USAC.FireSupport.AutoRenewFailed>
+  <USAC.FireSupport.Expired>[USAC] The {0} fire support contract has ended.</USAC.FireSupport.Expired>
+  <USAC.FireSupport.Called>[USAC] Request confirmed: {0} inbound.</USAC.FireSupport.Called>
+  <USAC.FireSupport.Reject.Hostile>USAC is hostile to you.</USAC.FireSupport.Reject.Hostile>
+  <USAC.FireSupport.Reject.Locked>Your USAC account is locked over unpaid debt.</USAC.FireSupport.Reject.Locked>
+  <USAC.FireSupport.Reject.Bonds>Needs {0} bonds near trade beacons. You have {1}.</USAC.FireSupport.Reject.Bonds>
+  <USAC.FireSupport.Reject.NoContract>Requires an active fire support contract.</USAC.FireSupport.Reject.NoContract>
+  <USAC.FireSupport.Reject.Points>Needs {0} fire support points. You have {1}.</USAC.FireSupport.Reject.Points>
+  <USAC.FireSupport.Reject.NoMap>No map to target.</USAC.FireSupport.Reject.NoMap>
+  <USAC.FireSupport.Reject.Underground>Fire support cannot reach underground.</USAC.FireSupport.Reject.Underground>
+  <USAC.FireSupport.Reject.NoCaller>Requires one of your people or buildings on this map.</USAC.FireSupport.Reject.NoCaller>
+  <USAC.FireSupport.Reject.Target>Fire support cannot hit that spot.</USAC.FireSupport.Reject.Target>
+
+</LanguageData>

@@ -8,7 +8,7 @@
   <!-- EN: executive -->
   <USAC_Faction.leaderTitle>執行官</USAC_Faction.leaderTitle>
   <!-- EN: {0} from {1} are attacking your {2}. -->
-  <USAC_Faction.messageDefendersAttacking>來自{0}的{1}正在攻擊你的{2}。</USAC_Faction.messageDefendersAttacking>
+  <USAC_Faction.messageDefendersAttacking>來自{1}的{0}正在攻擊你的{2}。</USAC_Faction.messageDefendersAttacking>
   <!-- EN: operative -->
   <USAC_Faction.pawnSingular>特工</USAC_Faction.pawnSingular>
   <!-- EN: operatives -->

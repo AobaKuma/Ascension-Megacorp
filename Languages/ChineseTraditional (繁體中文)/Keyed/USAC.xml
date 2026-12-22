@@ -201,11 +201,11 @@ You are four survivors from different contract chains: debt inheritance, automat
   <USAC_DebtSite_CommercialRaid>USAC 資產保障行動</USAC_DebtSite_CommercialRaid>
   <USAC_DebtSite_CommercialRaid_Desc>來自 USAC 商業據點的情報顯示，該據點通過出售您的防禦漏洞信息，誘使一波海盜對您的殖民地發起了進攻。</USAC_DebtSite_CommercialRaid_Desc>
   
-  <USAC_DebtSite_ArtilleryStrike>檢測到來自 USAC 據點的火炮校射...</USAC_DebtSite_ArtilleryStrike>
+  <USAC_DebtSite_ArtilleryStrike>檢測到來自 USAC 據點的火砲校射...</USAC_DebtSite_ArtilleryStrike>
   <USAC_DebtSite_AirStrike>檢測到來自 USAC 機場的航空識別...</USAC_DebtSite_AirStrike>
 
-  <USAC_ArtillerySupport_LetterLabel>檢測到來襲炮火</USAC_ArtillerySupport_LetterLabel>
-  <USAC_ArtillerySupport_LetterText>一個臨近的 USAC 火炮陣地響應了當前對您殖民地的襲擊，並提供了遠程校射後的火炮轟炸支援。請立即進入掩體！</USAC_ArtillerySupport_LetterText>
+  <USAC_ArtillerySupport_LetterLabel>檢測到來襲砲火</USAC_ArtillerySupport_LetterLabel>
+  <USAC_ArtillerySupport_LetterText>一個臨近的 USAC 火砲陣地響應了當前對您殖民地的襲擊，並提供了遠程校射後的火砲轟炸支援。請立即進入掩體！</USAC_ArtillerySupport_LetterText>
   
   <USAC_AirbaseSupport_LetterLabel>檢測到來襲空襲</USAC_AirbaseSupport_LetterLabel>
   <USAC_AirbaseSupport_LetterText>一個臨近的 USAC 臨時機場已向您的座標派遣了戰術轟炸隊，以配合當前的地面攻勢。空襲即將抵達預定目標區！</USAC_AirbaseSupport_LetterText>

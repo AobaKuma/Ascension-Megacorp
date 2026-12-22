@@ -12,6 +12,7 @@ namespace USAC.InternalUI
     {
         public string Title => "USAC.UI.Services.Title".Translate();
         private Vector2 scrollPos;
+        private readonly FireSupportPanel fireSupport = new();
 
         // 租赁参数状态
         private int leaseDays = 3;
@@ -41,7 +42,7 @@ namespace USAC.InternalUI
 
             bool hasPending = serviceComp != null && serviceComp.traderArrivalTick > 0;
 
-            float viewH = 550f;
+            float viewH = 550f + FireSupportPanel.Height;
             if (mechnitors.Count > 0) viewH += mechnitors.Count * 85f + 60f;
             if (activeRigs.Count > 0) viewH += activeRigs.Count * 85f + 60f;
 
@@ -84,6 +85,9 @@ namespace USAC.InternalUI
             // 租赁申请区块
             string priceStr = $"₿{leaseDays * 1000} / {leaseDays} DAYS";
             DrawLeaseConfigCard(ref y, w, priceStr, () => StartLease(parent));
+
+            // 火力支援合约
+            fireSupport.Draw(ref y, w, parent);
 
             // 已投送资产监控
             if (activeRigs.Count > 0)

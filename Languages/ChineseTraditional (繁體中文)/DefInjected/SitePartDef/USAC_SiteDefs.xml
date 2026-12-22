@@ -11,5 +11,18 @@
   <USAC_NeutralOutpost.approachOrderString>突擊{0}</USAC_NeutralOutpost.approachOrderString>
   <!-- EN: There is an outpost in this area. -->
   <USAC_NeutralOutpost.arrivedLetter>這片區域存在一個前哨站。</USAC_NeutralOutpost.arrivedLetter>
-  
+
+  <!-- EN: USAC regional supply station -->
+  <USAC_CommercialOutpost.label>USAC 區域補給站</USAC_CommercialOutpost.label>
+  <!-- EN: This site is one of USAC's logistics hubs in the region. It provides supplies and tactical data to third-party partners, securing USAC's commercial interests in the sector and helping scattered local armed groups coordinate more efficiently. Such deployments usually stem from the USAC frontier commercial plan... or from your debt. -->
+  <USAC_CommercialOutpost.description>該據點是 USAC 在該地區的物流樞紐之一，致力於透過向第三方合作夥伴提供物資補給與戰術數據支援，以確保其在該星區的商業利益並使得原本分散的本地武裝能夠獲得更具效率的協調。這種部署行為的背景通常源於 USAC 邊疆商業計畫……或者由於您的債務。</USAC_CommercialOutpost.description>
+  <!-- EN: USAC remote service site -->
+  <USAC_ArtilleryPosition.label>USAC 遠程服務站點</USAC_ArtilleryPosition.label>
+  <!-- EN: This site handles outsourced long-range security services for the region. It lets other active parties in the area buy precise fire correction and fire coverage to achieve their own tactical goals. Most third-party operations against your settlement now tend to order these corrective solutions. Its deployment may stem from the USAC frontier commercial plan... or from your debt. -->
+  <USAC_ArtilleryPosition.description>該站點負責處理該區域的遠程安全外包服務。它允許本地其他活躍實體購買精準的校準引導與火力覆蓋，以實現其各自的戰術目標。大多數針對您定居點的第三方行動現在都傾向於訂購此類修正方案。其部署背景可能源於 USAC 邊疆商業計畫……或者由於您的債務。</USAC_ArtilleryPosition.description>
+  <!-- EN: USAC flight transfer node -->
+  <USAC_Airbase.label>USAC 飛行轉運節點</USAC_Airbase.label>
+  <!-- EN: This node is a key part of USAC's frontier air network, offering flexible tactical delivery and environmental intervention services. By giving nearby partners access to advanced munitions, it greatly improves the efficiency of armed conflict in the region. Its continued operation may involve the USAC frontier commercial plan... or your debt. -->
+  <USAC_Airbase.description>該節點是 USAC 邊疆航空網路的重要組成部分，提供靈活的戰術投放與環境干預服務。透過向周邊合作夥伴開放高級彈藥的採購權限，該節點能極大地提高區域內武裝衝突的效率。這種服務的持續存在可能涉及 USAC 邊疆商業計畫……或者由於您的債務。</USAC_Airbase.description>
+
 </LanguageData>

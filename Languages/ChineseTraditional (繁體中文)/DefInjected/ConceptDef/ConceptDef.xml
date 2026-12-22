@@ -7,9 +7,9 @@
   <USAC_AssaultRig.helpText>武裝集團透過在軌工業平台生產與投放這種能夠靈活部署的鑽機平台到地面上執行開採任務，所使用的開採方式會對地表造成嚴重的污染，你能夠將其摧毀來遏制污染的發生並避免礦藏的損失。也可以放任其開採完畢後自行離開。無論如何，武裝集團都會派駐部隊與物資來保護他們的財產不受他人侵犯。</USAC_AssaultRig.helpText>
   
   <!-- EN: Body bag -->
-  <USAC_Bodybag.label>裹屍袋</USAC_Bodybag.label>
+  <USAC_Bodybag.label>屍體袋</USAC_Bodybag.label>
   <!-- EN: A body bag is the standard container medical departments use to package organic material for trade. USAC has a long history of lawfully acquiring such unclaimed material for peaceful research, biological experimentation and medical aesthetics.\n\nBags containing samples must sit within trade beacon range to count. Material carrying drug resistance is worth more on the market.\n\nBear in mind that a body bag does nothing to stop environmental microbes from degrading its contents. For long-term storage at any scale, build proper cold storage - natural decay eats into value quickly. -->
-  <USAC_Bodybag.helpText>裹屍袋是武裝集團醫療部門用於在交易中包裹材料的指定包裝物。武裝集團長期收購這些無人認領的屍體用於和平研究、生物實驗與醫療美容。在交易中需要將裝有樣本的裹屍袋放置於交易信標的範圍內，此外具有藥物耐受性的材料可提供額外的販售價值。\n\n要注意裹屍袋無法阻止環境微生物對材料完整性的損壞，因此在大規模的長期保存時應考慮構築大型冷庫以防止材料自然腐壞對價值的損失。</USAC_Bodybag.helpText>
+  <USAC_Bodybag.helpText>屍體袋是武裝集團醫療部門用於在交易中包裹材料的指定包裝物。武裝集團長期收購這些無人認領的屍體用於和平研究、生物實驗與醫療美容。在交易中需要將裝有樣本的屍體袋放置於交易信標的範圍內，此外具有藥物耐受性的材料可提供額外的販售價值。\n\n要注意屍體袋無法阻止環境微生物對材料完整性的損壞，因此在大規模的長期保存時應考慮構築大型冷庫以防止材料自然腐壞對價值的損失。</USAC_Bodybag.helpText>
   
   <!-- EN: Credit bonds -->
   <USAC_CreditBonds.label>信用債券</USAC_CreditBonds.label>

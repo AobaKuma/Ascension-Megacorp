@@ -12,4 +12,16 @@
   <!-- EN: There is an outpost in this area. -->
   <USAC_NeutralOutpost.arrivedLetter>There is an outpost in this area.</USAC_NeutralOutpost.arrivedLetter>
   
+  <!-- EN: USAC regional supply station -->
+  <USAC_CommercialOutpost.label>USAC regional supply station</USAC_CommercialOutpost.label>
+  <!-- EN: This site is one of USAC's logistics hubs in the region. It provides supplies and tactical data to third-party partners, securing USAC's commercial interests in the sector and helping scattered local armed groups coordinate more efficiently. Such deployments usually stem from the USAC frontier commercial plan... or from your debt. -->
+  <USAC_CommercialOutpost.description>This site is one of USAC's logistics hubs in the region. It provides supplies and tactical data to third-party partners, securing USAC's commercial interests in the sector and helping scattered local armed groups coordinate more efficiently. Such deployments usually stem from the USAC frontier commercial plan... or from your debt.</USAC_CommercialOutpost.description>
+  <!-- EN: USAC remote service site -->
+  <USAC_ArtilleryPosition.label>USAC remote service site</USAC_ArtilleryPosition.label>
+  <!-- EN: This site handles outsourced long-range security services for the region. It lets other active parties in the area buy precise fire correction and fire coverage to achieve their own tactical goals. Most third-party operations against your settlement now tend to order these corrective solutions. Its deployment may stem from the USAC frontier commercial plan... or from your debt. -->
+  <USAC_ArtilleryPosition.description>This site handles outsourced long-range security services for the region. It lets other active parties in the area buy precise fire correction and fire coverage to achieve their own tactical goals. Most third-party operations against your settlement now tend to order these corrective solutions. Its deployment may stem from the USAC frontier commercial plan... or from your debt.</USAC_ArtilleryPosition.description>
+  <!-- EN: USAC flight transfer node -->
+  <USAC_Airbase.label>USAC flight transfer node</USAC_Airbase.label>
+  <!-- EN: This node is a key part of USAC's frontier air network, offering flexible tactical delivery and environmental intervention services. By giving nearby partners access to advanced munitions, it greatly improves the efficiency of armed conflict in the region. Its continued operation may involve the USAC frontier commercial plan... or your debt. -->
+  <USAC_Airbase.description>This node is a key part of USAC's frontier air network, offering flexible tactical delivery and environmental intervention services. By giving nearby partners access to advanced munitions, it greatly improves the efficiency of armed conflict in the region. Its continued operation may involve the USAC frontier commercial plan... or your debt.</USAC_Airbase.description>
 </LanguageData>

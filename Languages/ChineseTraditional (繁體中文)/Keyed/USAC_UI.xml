@@ -50,14 +50,14 @@
   <USAC.UI.Assets.NoAgreement>警告: 尚未建立合法的資產抵押協議</USAC.UI.Assets.NoAgreement>
   <USAC.UI.Assets.CreditScore>CREDIT_SCORE//信用評分: {0}</USAC.UI.Assets.CreditScore>
   <USAC.UI.Assets.TotalDebt>OUTSTANDING_BALANCE//待結算總額: ₿{0}</USAC.UI.Assets.TotalDebt>
-  <USAC.UI.Assets.ActiveContracts>ACTIVE_CONTRACTS//活動合同</USAC.UI.Assets.ActiveContracts>
+  <USAC.UI.Assets.ActiveContracts>ACTIVE_CONTRACTS//活動合約</USAC.UI.Assets.ActiveContracts>
   <USAC.UI.Assets.Apply.Title>RISK_PRICING_APPLICATION//風險定價申請</USAC.UI.Assets.Apply.Title>
   <USAC.UI.Assets.InterestRate>基礎方案利率</USAC.UI.Assets.InterestRate>
   <USAC.UI.Assets.GrowthRate>週期風險費率/手續費</USAC.UI.Assets.GrowthRate>
   <USAC.UI.Assets.Stat.GrowthMode>本金增長方式</USAC.UI.Assets.Stat.GrowthMode>
   <USAC.UI.Assets.Stat.ActualInterest>實際執行利率</USAC.UI.Assets.Stat.ActualInterest>
   <USAC.UI.Assets.Stat.CreditDiscount>信用折扣優惠</USAC.UI.Assets.Stat.CreditDiscount>
-  <USAC.UI.Assets.Apply.Confirm>確認簽署合同</USAC.UI.Assets.Apply.Confirm>
+  <USAC.UI.Assets.Apply.Confirm>確認簽署合約</USAC.UI.Assets.Apply.Confirm>
   <USAC.UI.Assets.Apply.Warning>警告: 您正在通過提高利率方案換取授信。請知悉，一旦簽署，債務管理部門將介入資產的實時評估。任何違約行為都將導致系統自動執行預設的風險對衝程序，其後果往往是不可逆且無法干預的。</USAC.UI.Assets.Apply.Warning>
   <USAC.UI.Assets.NextSettlement>距結算</USAC.UI.Assets.NextSettlement>
   <USAC.UI.Assets.MissedWarning>⚠ 已欠繳 {0} 次！再次欠繳將觸發強制徵收！</USAC.UI.Assets.MissedWarning>
@@ -71,8 +71,8 @@
   <USAC.UI.Assets.Stat.MaxAmount>最高評估額度</USAC.UI.Assets.Stat.MaxAmount>
   <USAC.UI.Assets.Stat.Growth>負債預測</USAC.UI.Assets.Stat.Growth>
   <USAC.UI.Assets.MaxAmount>授信額度: ₿{0}</USAC.UI.Assets.MaxAmount>
-  <USAC.UI.Assets.Contract.Details>CONTRACT_SPECIFICATIONS//合同細節</USAC.UI.Assets.Contract.Details>
-  <USAC.UI.Assets.Contract.ID>合同編號: {0}</USAC.UI.Assets.Contract.ID>
+  <USAC.UI.Assets.Contract.Details>CONTRACT_SPECIFICATIONS//合約細節</USAC.UI.Assets.Contract.Details>
+  <USAC.UI.Assets.Contract.ID>合約編號: {0}</USAC.UI.Assets.Contract.ID>
   <USAC.UI.Assets.Contract.Type>抵押模式: {0}</USAC.UI.Assets.Contract.Type>
   <USAC.UI.Assets.Contract.Status>執行狀態: [ IN_EFFECT / 運行中 ]</USAC.UI.Assets.Contract.Status>
   <USAC.UI.Assets.Contract.PaidQuarter>本季度已償還: ₿{0}</USAC.UI.Assets.Contract.PaidQuarter>
@@ -83,6 +83,7 @@
   <USAC.UI.Assets.Imminent>即將結算</USAC.UI.Assets.Imminent>
   <USAC.UI.Assets.Warning.Caution>已欠繳 {0} 次，信用評分持續下滑，請儘快繳納。</USAC.UI.Assets.Warning.Caution>
   <USAC.UI.Assets.Warning.Critical>⚠ 已欠繳 {0} 次！再次欠繳將立即觸發強制徵收程序！</USAC.UI.Assets.Warning.Critical>
+  <USAC.UI.Assets.Warning.FinalWarning>⚠⚠ 再次欠繳將立即觸發強制徵收程序！</USAC.UI.Assets.Warning.FinalWarning>
   <USAC.UI.Assets.InterestPanel.Title>INTEREST_SETTLEMENT//利息結算</USAC.UI.Assets.InterestPanel.Title>
   <USAC.UI.Assets.InterestPaid>✓ 本期無掛賬利息</USAC.UI.Assets.InterestPaid>
   <USAC.UI.Assets.BondsNeeded>需 {0} 張債券</USAC.UI.Assets.BondsNeeded>
@@ -113,18 +114,18 @@
   <USAC.UI.Legal.Clause01.Title>條款 01: 資產優先權</USAC.UI.Legal.Clause01.Title>
   <USAC.UI.Legal.Clause01.Desc>在任何違約情況下，USAC擁有對本地所有物質資產的絕對優先回收權。</USAC.UI.Legal.Clause01.Desc>
   <USAC.UI.Legal.Clause02.Title>條款 02: 自動化執行</USAC.UI.Legal.Clause02.Title>
-  <USAC.UI.Legal.Clause02.Desc>回收過程由軌道平臺自動引導，不接受任何形式的人工辯護或延期申請。</USAC.UI.Legal.Clause02.Desc>
+  <USAC.UI.Legal.Clause02.Desc>回收過程由軌道平台自動引導，不接受任何形式的人工辯護或延期申請。</USAC.UI.Legal.Clause02.Desc>
   <USAC.UI.Legal.Footer>警告：訪問本門戶即代表您已默認並簽署了上述所有協議。債務管理部門僅負責資產價值的強制性歸位，不對回收路徑上的任何環境阻礙或附帶損壞承擔責任。</USAC.UI.Legal.Footer>
   <USAC_PaymentSuccess>[USAC]{0}核銷完成，信用評分已上調。</USAC_PaymentSuccess>
   <USAC_InsufficientBonds>[USAC]支付失敗：軌道衛星未在該區域信標範圍內檢測到足夠的信用債券。</USAC_InsufficientBonds>
-  <USAC_LoanApproved>[USAC]合同簽署成功：{0}資產已通過軌道投放投遞至貿易信標附近。</USAC_LoanApproved>
+  <USAC_LoanApproved>[USAC]合約簽署成功：{0}資產已通過軌道投放投遞至貿易信標附近。</USAC_LoanApproved>
   <USAC_FunctionInProgress>[USAC]訪問受限：該功能模塊正在升級，或者您的信用等級尚未解鎖此權限。</USAC_FunctionInProgress>
   <USAC.UI.Error.404.Title>CONNECTION_LOST//連接中斷</USAC.UI.Error.404.Title>
   <USAC.UI.Error.404.Text>請求的資源未在USAC內網中註冊，或者您的訪問權限已被剝奪。</USAC.UI.Error.404.Text>
   <USAC.UI.Error.ProductNotFound>錯誤: 找不到指定產品</USAC.UI.Error.ProductNotFound>
   <USAC.UI.Services.Title>CORPORATE_SERVICES//企業服務</USAC.UI.Services.Title>
   <USAC.UI.Services.Lease.Title>LEASE_SERVICES//租賃服務</USAC.UI.Services.Lease.Title>
-  <USAC.UI.Services.Lease.Desc>USAC資產租賃方案。由軌道平臺投送重型突擊採礦機至指定區域。1,000信用點/24小時作業週期。支持動態週期配置與自動續期功能。</USAC.UI.Services.Lease.Desc>
+  <USAC.UI.Services.Lease.Desc>USAC資產租賃方案。由軌道平台投送重型突擊採礦機至指定區域。1,000信用點/24小時作業週期。支持動態週期配置與自動續期功能。</USAC.UI.Services.Lease.Desc>
   <USAC.UI.Services.Lease.Days>初始租賃時長：{0} 天</USAC.UI.Services.Lease.Days>
   <USAC.UI.Services.Lease.Btn>啟動租賃方案</USAC.UI.Services.Lease.Btn>
   <USAC_ActiveRigs>資產部署監控//投送中礦機</USAC_ActiveRigs>
@@ -148,7 +149,7 @@
   <USAC.Message.LeaseAutoRenewFailed>[USAC]續簽失敗：因軌道信標附近債券儲備不足，已停用該採礦機的自動續期功能並將按期回收。</USAC.Message.LeaseAutoRenewFailed>
   <USAC_LeaseDurationLeft>租期剩餘時間: {0}</USAC_LeaseDurationLeft>
   <USAC.UI.Drill.EmptyMinerals>清空礦倉</USAC.UI.Drill.EmptyMinerals>
-  <USAC.UI.Drill.EmptyMinerals.Desc>手動將已採集的礦物從密封艙中彈出。注意：如果在撤離前未清空，USAC軌道平臺將直接回收所有機內物資。</USAC.UI.Drill.EmptyMinerals.Desc>
+  <USAC.UI.Drill.EmptyMinerals.Desc>手動將已採集的礦物從密封艙中彈出。注意：如果在撤離前未清空，USAC軌道平台將直接回收所有機內物資。</USAC.UI.Drill.EmptyMinerals.Desc>
 
   <!-- 軌道商船呼叫服務 -->
   <USAC.UI.Services.Trader.Title>ORBITAL_TRADE_REQUEST//商船呼叫</USAC.UI.Services.Trader.Title>
@@ -165,8 +166,8 @@
   <USAC.Alert.DebtRepayment.Explanation.Header>信用評分：{0}\n信標範圍債券：{1}張\n\n</USAC.Alert.DebtRepayment.Explanation.Header>
   <USAC.Alert.DebtRepayment.Explanation.ContractEntry>▸ {0}\n 本金：₿{1} 預估利息：₿{2}\n 到期：{3}天 欠繳：{4}次\n\n</USAC.Alert.DebtRepayment.Explanation.ContractEntry>
   <USAC.Alert.DebtRepayment.Explanation.ContractEntryWithGrowth>▸ {0}\n 本金：₿{1} 預估利息：₿{2}\n 預計本金增長：+₿{5}\n 到期：{3}天 欠繳：{4}次\n\n</USAC.Alert.DebtRepayment.Explanation.ContractEntryWithGrowth>
-  <USAC.Alert.DebtRepayment.Explanation.ImminentWarning>⚠ 最近合同即將到期！請準備足夠USAC債券。</USAC.Alert.DebtRepayment.Explanation.ImminentWarning>
-  <USAC.Debt.Dialog.Repayment.Text>[USAC 金融節點] {0}審計完成\n\n本期應付利息：₿{1}（需 {2} 張債券）\n當前合同本金：₿{3}\n累計欠繳：{4} 次\n\n請確認是否使用貿易信標範圍內的“USAC信用債券”進行核銷。\n</USAC.Debt.Dialog.Repayment.Text>
+  <USAC.Alert.DebtRepayment.Explanation.ImminentWarning>⚠ 最近合約即將到期！請準備足夠USAC債券。</USAC.Alert.DebtRepayment.Explanation.ImminentWarning>
+  <USAC.Debt.Dialog.Repayment.Text>[USAC 金融節點] {0}審計完成\n\n本期應付利息：₿{1}（需 {2} 張債券）\n當前合約本金：₿{3}\n累計欠繳：{4} 次\n\n請確認是否使用貿易信標範圍內的“USAC信用債券”進行核銷。\n</USAC.Debt.Dialog.Repayment.Text>
   <USAC.Debt.Dialog.Repayment.Warning>⚠ 再次違約將導致信用評估系統判定常規回收失效，進而轉入自動化資產保全程序。</USAC.Debt.Dialog.Repayment.Warning>
   <USAC.Debt.Dialog.Repayment.Option.Pay>執行核銷（使用債券）</USAC.Debt.Dialog.Repayment.Option.Pay>
   <USAC.Debt.Dialog.Repayment.Option.Refuse>無力償還/拒絕</USAC.Debt.Dialog.Repayment.Option.Refuse>
@@ -174,11 +175,11 @@
   <USAC.Debt.Message.InterestPaid>[USAC]{0}利息繳納完成</USAC.Debt.Message.InterestPaid>
   <USAC.Debt.Message.ForceCollectPausedByShield>[USAC]目標殖民地處於軌道屏蔽區域，強制徵收程序已暫緩。</USAC.Debt.Message.ForceCollectPausedByShield>
   <USAC.Debt.Transaction.ForceCollect>{0} 強制徵收（第 {1} 次）</USAC.Debt.Transaction.ForceCollect>
-  <USAC.Debt.Transaction.SignContract>簽署 {0} 合同</USAC.Debt.Transaction.SignContract>
-  <USAC.Debt.Log.LegacyMigrated>[USAC]已遷移舊版債務數據至新合同系統</USAC.Debt.Log.LegacyMigrated>
+  <USAC.Debt.Transaction.SignContract>簽署 {0} 合約</USAC.Debt.Transaction.SignContract>
+  <USAC.Debt.Log.LegacyMigrated>[USAC]已遷移舊版債務數據至新合約系統</USAC.Debt.Log.LegacyMigrated>
   <USAC.Debt.Type.WholeMortgage>整體抵押貸款</USAC.Debt.Type.WholeMortgage>
   <USAC.Debt.Type.DynamicLoan>動態信貸</USAC.Debt.Type.DynamicLoan>
-  <USAC.Debt.Type.Unknown>未知合同</USAC.Debt.Type.Unknown>
+  <USAC.Debt.Type.Unknown>未知合約</USAC.Debt.Type.Unknown>
   <USAC.Debt.Transaction.PrincipalGrowth>{0} 本金增長（{1}%）</USAC.Debt.Transaction.PrincipalGrowth>
   <USAC.Debt.Transaction.CycleInterest>{0} 週期利息</USAC.Debt.Transaction.CycleInterest>
   <USAC.Debt.Message.CycleProcessed>[USAC] {0}：本金 +₿{1}，本期利息 ₿{2}</USAC.Debt.Message.CycleProcessed>
@@ -207,7 +208,7 @@
   <USAC.Debt.Message.CreditDanger>[USAC]信用等級已觸發風險警報，債務管理部門將對審批通道採取預防性凍結。</USAC.Debt.Message.CreditDanger>
   <USAC.Debt.Message.CreditPenalty>[USAC]信用貸欠繳，信用分 -25（當前：{0}）</USAC.Debt.Message.CreditPenalty>
   <USAC.UI.Assets.SurchargeHint>季度免費額 ₿{0}（剩餘 ₿{4}）  ▸  本次手續費 ₿{2}  →  實付 ₿{3}</USAC.UI.Assets.SurchargeHint>
-  <USAC.UI.Assets.AccessDenied>ACCESS_DENIED//拒絕訪問\n\n您的權限無法訪問此頁面。。</USAC.UI.Assets.AccessDenied>
+  <USAC.UI.Assets.AccessDenied>ACCESS_DENIED//拒絕訪問\n\n您的權限無法訪問此頁面。</USAC.UI.Assets.AccessDenied>
 
   <!-- 債務清償結局 (Settled) -->
   <USAC.Ending.Settled.Loading>正在生成結算報告...</USAC.Ending.Settled.Loading>
@@ -249,23 +250,23 @@
 
   <USAC.Ending.Transfer.Victory.Title>WAR_OF_DEBT//債務終戰</USAC.Ending.Transfer.Victory.Title>
   <USAC.Ending.Transfer.Victory.Body>您用最原始也最徹底的方式解決了財務問題：消滅債權人。\n\n在數日的血腥防禦後，債權持有者終於意識到，向一群武裝到牙齒的狂熱殖民者討債是一筆虧本買賣。隨著最後一支突擊隊的潰退，那些由於債務產生的枷鎖正式崩斷。\n\n自由是有代價的，而您已經在血泊中支付了全額。</USAC.Ending.Transfer.Victory.Body>
-  <USAC.Ending.Transfer.Victory.Close>”債務已消亡。”</USAC.Ending.Transfer.Victory.Close>
+  <USAC.Ending.Transfer.Victory.Close>“債務已消亡。”</USAC.Ending.Transfer.Victory.Close>
 
   <!-- 白銀贖買結局 -->
   <USAC.Ending.Transfer.SilverBuyout.Title>SILVER_SETTLEMENT//白銀清償報告</USAC.Ending.Transfer.SilverBuyout.Title>
-  <USAC.Ending.Transfer.SilverBuyout.Body>派系 {0} 已確認收到 {1} 白銀的全額支付。您的債務狀態已更新為”已核銷”。
+  <USAC.Ending.Transfer.SilverBuyout.Body>派系 {0} 已確認收到 {1} 白銀的全額支付。您的債務狀態已更新為“已核銷”。
 
 軌道結算網絡的數據流在這一刻陷入了短暫的停滯。債務管理部門的風控算法反覆驗證著這筆交易的合法性，卻始終無法理解其中的邏輯：您手握如此龐大的白銀儲備，本有無數種方式將其轉化為我們認可的支付手段，卻在數個結算週期內選擇按兵不動，反而死扛到債權轉移，然後用現金一次性買斷。
 
-白銀本身對USAC的軌道結算網絡毫無價值——我們的系統只認可特定的支付憑證。但 {0} 顯然不介意這一點。他們會將這批白銀投入本地貿易網絡，通過漫長而低效的轉手流程，最終回收成本。對於一個剛剛接手”不良資產”的派系來說，這筆意外之財足以讓他們的財務主管當場愣住三分鐘。
+白銀本身對USAC的軌道結算網絡毫無價值——我們的系統只認可特定的支付憑證。但 {0} 顯然不介意這一點。他們會將這批白銀投入本地貿易網絡，通過漫長而低效的轉手流程，最終回收成本。對於一個剛剛接手“不良資產”的派系來說，這筆意外之財足以讓他們的財務主管當場愣住三分鐘。
 
-這種操作在我們的歷史記錄中極為罕見。通常只有兩種人會這麼做：要麼是精於計算的金融天才，在債權轉移的灰色地帶中找到了套利空間；要麼是單純享受被追債刺激感的賭徒，用最昂貴的方式證明”只要錢夠多，規則就只是個建議”。
+這種操作在我們的歷史記錄中極為罕見。通常只有兩種人會這麼做：要麼是精於計算的金融天才，在債權轉移的灰色地帶中找到了套利空間；要麼是單純享受被追債刺激感的賭徒，用最昂貴的方式證明“只要錢夠多，規則就只是個建議”。
 
 無論您屬於哪一種，至少證明了一件事：在這片邊緣世界，總有人能用最離譜的方式達成目的。</USAC.Ending.Transfer.SilverBuyout.Body>
-  <USAC.Ending.Transfer.SilverBuyout.Close>債務管理部門已將此案例歸檔為”非典型清償行為”，並建議未來的風控模型增加”蓄意拖延但有支付能力”這一評估維度。
+  <USAC.Ending.Transfer.SilverBuyout.Close>債務管理部門已將此案例歸檔為“非典型清償行為”，並建議未來的風控模型增加“蓄意拖延但有支付能力”這一評估維度。
 
-塵埃落定。您的信貸記錄已從系統中抹除，取而代之的是一個標註著”已核銷（白銀買斷）”的冷冰冰的數據條目。</USAC.Ending.Transfer.SilverBuyout.Close>
-  <USAC.Ending.Transfer.SilverBuyout.Ending>”有錢，任性。”</USAC.Ending.Transfer.SilverBuyout.Ending>
+塵埃落定。您的信貸記錄已從系統中抹除，取而代之的是一個標註著“已核銷（白銀買斷）”的冷冰冰的數據條目。</USAC.Ending.Transfer.SilverBuyout.Close>
+  <USAC.Ending.Transfer.SilverBuyout.Ending>“有錢，任性。”</USAC.Ending.Transfer.SilverBuyout.Ending>
 
   <!-- 圍攻相關提示 -->
   <USAC.Alert.SiegeCountdown.Label>資產收繳倒計時</USAC.Alert.SiegeCountdown.Label>
@@ -474,5 +475,10 @@
   <USAC.UI.Reputation.NoRecent>尚無紀錄。</USAC.UI.Reputation.NoRecent>
   <USAC.UI.Reputation.Ago>{0}前</USAC.UI.Reputation.Ago>
   <USAC.UI.Reputation.UnknownReason>未註明原因</USAC.UI.Reputation.UnknownReason>
+
+  <!-- USAC 據點行動倒計時 -->
+  <USAC.Alert.SiteBatch.Label>USAC據點行動預警</USAC.Alert.SiteBatch.Label>
+  <USAC.Alert.SiteBatch.LabelWithTime>計畫行動：{0}天後</USAC.Alert.SiteBatch.LabelWithTime>
+  <USAC.Alert.SiteBatch.Explanation>根據情報，USAC將在接下來的 {0} 內在您的定居點附近部署 1~2 個武裝據點，用於強制資產清算。</USAC.Alert.SiteBatch.Explanation>
 
 </LanguageData>
